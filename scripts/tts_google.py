@@ -104,6 +104,8 @@ def jp_speech(c, readings):
         src = src.lstrip("○")
     if c.get("kind") == "song":
         src = re.sub(r"^一\s*", "", src)
+        src = src.replace("〻", "")  # repeat mark at verse ends: a singing cue, not a word
+    src = re.sub(r"(.)〻", r"\1\1", src)  # elsewhere 〻 repeats the previous character (めず〻ぐり → めずずぐり)
     # split into annotated / plain runs; plain runs get the dictionary readings (longest first)
     out, pos = [], 0
     keys = sorted(readings, key=len, reverse=True)
