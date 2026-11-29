@@ -1,6 +1,5 @@
 node_modules/
 dist/
-docs/
 audio_podcast/
 *.gcp-key.json
 *-key.json
