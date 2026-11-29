@@ -1,0 +1,14 @@
+{
+  "id": "tono-monogatari",
+  "title_en": "Tales of Tono",
+  "title_jp": "遠野物語",
+  "author_en": "Kunio Yanagita",
+  "author_jp": "柳田国男",
+  "byline": "柳田国男 (Kunio Yanagita) / Japanese original, 1910",
+  "hero_icon": null,
+  "cover_image": null,
+  "chapter_label": "episode",
+  "title_separator": " | ",
+  "description": "柳田国男「遠野物語」を日本語→英語の対訳で読む",
+  "credit": "日本語原文: 柳田国男「遠野物語」(1910年6月刊。著者は1962年没でパブリックドメイン)。青空文庫(作品ID 52504、底本: 岩波文庫『遠野物語・山の人生』、入力: Nana ohbe、校正: 阿部哲也)の新字新仮名の本文とルビを用いています。題目(索引)と図版は載せていません。英語は既存の訳を用いず、日本語原文から新たに翻訳したもの(Claude/iori)。"
+}
