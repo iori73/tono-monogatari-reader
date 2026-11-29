@@ -1,10 +1,11 @@
 [
  {
-  "jp": "五六〜六八",
-  "en": "Tales 56 to 68",
+  "jp": "河童とマヨイガ",
+  "en": "Kappa and the Mayoiga",
   "para_break": true,
   "kind": "title",
-  "tts_jp": "第56話から第68話"
+  "tts_jp": "河童とマヨイガ。第56話から第68話。",
+  "tts_en": "Kappa and the Mayoiga. Tales 56 to 68."
  },
  {
   "jp": "五六",
@@ -16,28 +17,28 @@
  },
  {
   "jp": "上郷村の何某の家にても川童らしき物の子を産みたることあり。",
-  "en": "",
+  "en": "In the house of So-and-so in Kamigo village too, a child of something like a kappa was once born.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "上郷村の何某の家にても川童らしき物の子を｜産《う》みたることあり。"
  },
  {
   "jp": "確なる証とてはなけれど、身内真赤にして口大きく、まことにいやな子なりき。",
-  "en": "",
+  "en": "There was no certain proof, but its whole body was bright red and its mouth large, and it was a truly unpleasant child.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜確《たしか》なる証とてはなけれど、｜身内《みうち》｜真赤《まっか》にして口大きく、まことにいやな子なりき。"
  },
  {
   "jp": "忌わしければ棄てんとてこれを携えて道ちがえに持ち行き、そこに置きて一間ばかりも離れたりしが、ふと思い直し、惜しきものなり、売りて見せ物にせば金になるべきにとて立ち帰りたるに、早取り隠されて見えざりきという。",
-  "en": "",
+  "en": "Finding it hateful, they decided to throw it away and carried it to a michichigae; they set it down there and went about one ken away, but then they suddenly thought again, \"What a waste; if we sold it to be shown at a sideshow it would bring money,\" and went back, but it had already been taken away and hidden and was nowhere to be seen, they say.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜忌《いま》わしければ｜棄《す》てんとてこれを携えて道ちがえに持ち行き、そこに置きて一間ばかりも離れたりしが、ふと思い直し、惜しきものなり、売りて見せ物にせば金になるべきにとて立ち帰りたるに、早取り隠されて見えざりきという。"
  },
  {
   "jp": "○道ちがえは道の二つに別かるるところすなわち追分なり。",
-  "en": "",
+  "en": "Note: A michichigae is a place where a road divides in two, that is, an oiwake (a fork in the road).",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○道ちがえは道の二つに別かるるところすなわち｜追分《おいわけ》なり。"
@@ -52,33 +53,33 @@
  },
  {
   "jp": "川の岸の砂の上には川童の足跡というものを見ること決して珍しからず。",
-  "en": "",
+  "en": "It is by no means rare to see what are called kappa footprints on the sand of the riverbanks.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "川の岸の｜砂《すな》の上には川童の｜足跡《あしあと》というものを見ること決して珍しからず。"
  },
  {
   "jp": "雨の日の翌日などはことにこの事あり。",
-  "en": "",
+  "en": "This happens especially on the day after a rainy day.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "猿の足と同じく親指は離れて人間の手の跡に似たり。",
-  "en": "",
+  "en": "As with a monkey's foot, the big toe stands apart, and the print resembles that of a human hand.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "猿の足と同じく｜親指《おやゆび》は離れて人間の手の｜跡《あと》に似たり。"
  },
  {
   "jp": "長さは三寸に足らず。",
-  "en": "",
+  "en": "It is less than three sun long.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "指先のあとは人ののように明らかには見えずという。",
-  "en": "",
+  "en": "It is said that the marks of the fingertips cannot be seen as clearly as a person's.",
   "para_break": false,
   "kind": "body"
  },
@@ -92,53 +93,53 @@
  },
  {
   "jp": "小烏瀬川の姥子淵の辺に、新屋の家という家あり。",
-  "en": "",
+  "en": "Near Obako Pool on the Kogarase River there is a house called the Shinya house.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜小烏瀬川《こがらせがわ》の｜姥子淵《おばこふち》の辺に、｜新屋《しんや》の｜家《うち》という｜家《いえ》あり。"
  },
  {
   "jp": "ある日淵へ馬を冷しに行き、馬曳の子は外へ遊びに行きし間に、川童出でてその馬を引き込まんとし、かえりて馬に引きずられて厩の前に来たり、馬槽に覆われてありき。",
-  "en": "",
+  "en": "One day they took a horse to the pool to cool it, and while the boy leading the horse went off elsewhere to play, a kappa came out and tried to drag the horse into the water, but instead it was dragged by the horse to the front of the stable, where it lay covered by the horse trough.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ある日｜淵《ふち》へ馬を｜冷《ひや》しに行き、｜馬曳《うまひき》の子は｜外《ほか》へ遊びに行きし間に、川童出でてその馬を引き込まんとし、かえりて馬に引きずられて｜厩《うまや》の前に来たり、｜馬槽《うまふね》に｜覆《おお》われてありき。"
  },
  {
   "jp": "家のもの馬槽の伏せてあるを怪しみて少しあけて見れば川童の手出でたり。",
-  "en": "",
+  "en": "The people of the house, thinking it strange that the trough was turned over, opened it a little to look, and a kappa's hand came out.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "村中のもの集まりて殺さんか宥さんかと評議せしが、結局今後は村中の馬に悪戯をせぬという堅き約束をさせてこれを放したり。",
-  "en": "",
+  "en": "Everyone in the village gathered and debated whether to kill it or let it go, and in the end they made it give a firm promise not to make mischief with any of the village's horses from then on, and released it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "村中のもの集まりて殺さんか｜宥《ゆる》さんかと評議せしが、結局｜今後《こんご》は村中の馬に｜悪戯《いたずら》をせぬという堅き約束をさせてこれを放したり。"
  },
  {
   "jp": "その川童今は村を去りて相沢の滝の淵に住めりという。",
-  "en": "",
+  "en": "It is said that this kappa has now left the village and lives in the pool of the Aizawa falls.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その川童今は村を去りて｜相沢《あいざわ》の滝の淵に住めりという。"
  },
  {
   "jp": "○この話などは類型全国に充満せり。",
-  "en": "",
+  "en": "Note: Stories of this type are found throughout the whole country.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "いやしくも川童のおるという国には必ずこの話あり。",
-  "en": "",
+  "en": "In any province where kappa are said to live, this story is always found.",
   "para_break": false,
   "kind": "note"
  },
  {
   "jp": "何の故にか。",
-  "en": "",
+  "en": "For what reason?",
   "para_break": false,
   "kind": "note"
  },
@@ -152,33 +153,33 @@
  },
  {
   "jp": "外の地にては川童の顔は青しというようなれど、遠野の川童は面の色赭きなり。",
-  "en": "",
+  "en": "In other places the kappa's face is said to be blue, but the kappa of Tono have red faces.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜外《ほか》の地にては川童の顔は青しというようなれど、遠野の川童は｜面《つら》の｜色《いろ》｜赭《あか》きなり。"
  },
  {
   "jp": "佐々木氏の曾祖母、穉かりしころ友だちと庭にて遊びてありしに、三本ばかりある胡桃の木の間より、真赤なる顔したる男の子の顔見えたり。",
-  "en": "",
+  "en": "When Mr. Sasaki's great-grandmother was a little girl, she was playing in the garden with her friends when, from among some three walnut trees, the face of a boy with a bright red face appeared.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "佐々木氏の｜曾祖母《そうそぼ》、｜穉《おさな》かりしころ友だちと庭にて遊びてありしに、三本ばかりある｜胡桃《くるみ》の木の間より、｜真赤《まっか》なる顔したる男の子の顔見えたり。"
  },
  {
   "jp": "これは川童なりしとなり。",
-  "en": "",
+  "en": "It is said that this was a kappa.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "今もその胡桃大木にてあり。",
-  "en": "",
+  "en": "Those walnut trees are still there, now grown large.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "この家の屋敷のめぐりはすべて胡桃の樹なり。",
-  "en": "",
+  "en": "All around the grounds of this house there are walnut trees.",
   "para_break": false,
   "kind": "body"
  },
@@ -192,28 +193,28 @@
  },
  {
   "jp": "和野村の嘉兵衛爺、雉子小屋に入りて雉子を待ちしに狐しばしば出でて雉子を追う。",
-  "en": "",
+  "en": "Old Kahei of Wano village went into a pheasant blind and was waiting for pheasants, but a fox kept coming out and chasing the pheasants away.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜和野《わの》村の｜嘉兵衛爺《かへえじい》、｜雉子小屋《きじごや》に入りて雉子を待ちしに｜狐《きつね》しばしば出でて雉子を追う。"
  },
  {
   "jp": "あまり憎ければこれを撃たんと思い狙いたるに、狐は此方を向きて何ともなげなる顔してあり。",
-  "en": "",
+  "en": "It was so hateful that he decided to shoot it and took aim, but the fox turned toward him and looked back with a face as if nothing were the matter.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "あまり｜憎《にく》ければこれを撃たんと思い｜狙《ねら》いたるに、狐は此方を向きて何ともなげなる顔してあり。"
  },
  {
   "jp": "さて引金を引きたれども火移らず。",
-  "en": "",
+  "en": "He pulled the trigger, but the powder did not catch fire.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "さて｜引金《ひきがね》を引きたれども火｜移《うつ》らず。"
  },
  {
   "jp": "胸騒ぎして銃を検せしに、筒口より手元のところまでいつのまにかことごとく土をつめてありたり。",
-  "en": "",
+  "en": "With a pounding heart he examined the gun, and found that at some point it had been packed full of earth all the way from the muzzle to the stock.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜胸騒《むなさわ》ぎして銃を検せしに、｜筒口《つつぐち》より｜手元《てもと》のところまでいつのまにかことごとく土をつめてありたり。"
@@ -228,28 +229,28 @@
  },
  {
   "jp": "同じ人六角牛に入りて白き鹿に逢えり。",
-  "en": "",
+  "en": "The same man went into Mount Rokkoushi and met a white deer.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "同じ人六角牛に入りて白き｜鹿《しか》に｜逢《あ》えり。"
  },
  {
   "jp": "白鹿は神なりという言い伝えあれば、もし傷つけて殺すこと能わずば、必ず祟あるべしと思案せしが、名誉の猟人なれば世間の嘲りをいとい、思い切りてこれを撃つに、手応えはあれども鹿少しも動かず。",
-  "en": "",
+  "en": "There is a saying handed down that a white deer is a god, so he reflected that if he wounded it and could not kill it, there would surely be a curse; but since he was a famous hunter he hated the thought of the world's ridicule, and making up his mind he shot it, and though he felt the shot strike, the deer did not move at all.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜白鹿《はくろく》は｜神《かみ》なりという｜言《い》い｜伝《つた》えあれば、もし｜傷《きず》つけて殺すこと｜能《あた》わずば、必ず｜祟《たたり》あるべしと｜思案《しあん》せしが、｜名誉《めいよ》の｜猟人《かりうど》なれば｜世間《せけん》の｜嘲《あざけ》りをいとい、思い切りてこれを｜撃《う》つに、｜手応《てごた》えはあれども鹿少しも動かず。"
  },
  {
   "jp": "この時もいたく胸騒ぎして、平生魔除けとして危急の時のために用意したる黄金の丸を取り出し、これに蓬を巻きつけて打ち放したれど、鹿はなお動かず、あまり怪しければ近よりて見るに、よく鹿の形に似たる白き石なりき。",
-  "en": "",
+  "en": "This time too his heart pounded badly, and he took out the golden bullet he always kept ready as a charm against evil for times of danger, wrapped mugwort around it, and fired it, but the deer still did not move; finding it too strange, he went closer and looked, and it was a white stone shaped very much like a deer.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この時もいたく｜胸騒《むなさわ》ぎして、｜平生《へいぜい》｜魔除《まよ》けとして｜危急《ききゅう》の時のために用意したる｜黄金《おうごん》の｜丸《たま》を取り出し、これに｜蓬《よもぎ》を巻きつけて打ち放したれど、鹿はなお動かず、あまり怪しければ近よりて見るに、よく鹿の形に似たる白き石なりき。"
  },
  {
   "jp": "数十年の間山中に暮せる者が、石と鹿とを見誤るべくもあらず、全く魔障の仕業なりけりと、この時ばかりは猟を止めばやと思いたりきという。",
-  "en": "",
+  "en": "A man who had lived in the mountains for decades could not mistake a stone for a deer; it was surely the work of some evil spirit, he thought, and it is said that this time, at least, he thought he would give up hunting.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "数十年の間山中に｜暮《くら》せる者が、石と鹿とを｜見誤《みあやま》るべくもあらず、全く｜魔障《ましょう》の｜仕業《しわざ》なりけりと、この時ばかりは猟を｜止《や》めばやと思いたりきという。"
@@ -264,27 +265,27 @@
  },
  {
   "jp": "また同じ人、ある夜山中にて小屋を作るいとまなくて、とある大木の下に寄り、魔除けのサンズ縄をおのれと木のめぐりに三囲引きめぐらし、鉄砲を竪に抱えてまどろみたりしに、夜深く物音のするに心づけば、大なる僧形の者赤き衣を羽のように羽ばたきして、その木の梢に蔽いかかりたり。",
-  "en": "",
+  "en": "Again, the same man was in the mountains one night without time to build a hut, so he went to the foot of a certain large tree, ran a sanzu rope, a charm against evil, three times around himself and the tree, and dozed holding his gun upright in his arms; deep in the night he became aware of a sound, and a large figure in the shape of a monk, flapping its red robe like wings, was hovering over the top of that tree.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "また同じ人、ある｜夜《よ》｜山中《さんちゅう》にて｜小屋《こや》を作るいとまなくて、とある大木の下に寄り、｜魔除《まよ》けのサンズ｜縄《なわ》をおのれと木のめぐりに｜三囲《みめぐり》引きめぐらし、鉄砲を｜竪《たて》に｜抱《かか》えてまどろみたりしに、夜深く物音のするに心づけば、大なる｜僧形《そうぎょう》の者赤き｜衣《ころも》を｜羽《はね》のように羽ばたきして、その木の梢に｜蔽《おお》いかかりたり。"
  },
  {
   "jp": "すわやと銃を打ち放せばやがてまた羽ばたきして中空を飛びかえりたり。",
-  "en": "",
+  "en": "\"Now!\" he thought, and fired his gun, and soon it flapped again and flew back through the middle of the sky.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "すわやと銃を打ち放せばやがてまた羽ばたきして｜中空《なかぞら》を飛びかえりたり。"
  },
  {
   "jp": "この時の恐ろしさも世の常ならず。",
-  "en": "",
+  "en": "His fear at this time too was beyond the ordinary.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "前後三たびまでかかる不思議に遭い、そのたびごとに鉄砲を止めんと心に誓い、氏神に願掛けなどすれど、やがて再び思い返して、年取るまで猟人の業を棄つること能わずとよく人に語りたり。",
-  "en": "",
+  "en": "He often told people that three times in all he met with such strange things, and each time he vowed in his heart to give up the gun and made prayers to his ujigami (the guardian god of his clan), but soon he would change his mind again, and he could not give up the hunter's trade until he grew old.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "前後三たびまでかかる不思議に｜遭《あ》い、そのたびごとに鉄砲を｜止《や》めんと心に誓い、｜氏神《うじがみ》に｜願掛《がんが》けなどすれど、やがて再び思い返して、年取るまで｜猟人《かりうど》の業を｜棄《す》つること｜能《あた》わずとよく人に語りたり。"
@@ -299,158 +300,158 @@
  },
  {
   "jp": "小国の三浦某というは村一の金持なり。",
-  "en": "",
+  "en": "A certain Miura of Oguni is the richest man in the village.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜小国《おぐに》の三浦某というは村一の｜金持《かねもち》なり。"
  },
  {
   "jp": "今より二三代前の主人、まだ家は貧しくして、妻は少しく魯鈍なりき。",
-  "en": "",
+  "en": "The head of the house two or three generations ago was still poor, and his wife was a little slow-witted.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "今より二三代前の主人、まだ家は貧しくして、妻は少しく｜魯鈍《ろどん》なりき。"
  },
  {
   "jp": "この妻ある日門の前を流るる小さき川に沿いて蕗を採りに入りしに、よき物少なければ次第に谷奥深く登りたり。",
-  "en": "",
+  "en": "One day this wife went up along the small stream that flowed in front of the gate to pick butterbur, and as there were few good ones, she climbed gradually deeper into the valley.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この妻ある日｜門《かど》の｜前《まえ》を流るる小さき川に沿いて｜蕗《ふき》を｜採《と》りに入りしに、よき物少なければ次第に谷奥深く登りたり。"
  },
  {
   "jp": "さてふと見れば立派なる黒き門の家あり。",
-  "en": "",
+  "en": "Then she suddenly saw a house with a splendid black gate.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "さてふと見れば立派なる黒き｜門《もん》の家あり。"
  },
  {
   "jp": "訝しけれど門の中に入りて見るに、大なる庭にて紅白の花一面に咲き鶏多く遊べり。",
-  "en": "",
+  "en": "She thought it strange, but when she went in through the gate to look, there was a large garden where red and white flowers were blooming everywhere and many chickens were wandering about.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜訝《いぶか》しけれど門の中に入りて見るに、大なる庭にて紅白の花一面に咲き｜鶏《にわとり》多く遊べり。"
  },
  {
   "jp": "その庭を裏の方へ廻れば、牛小屋ありて牛多くおり、馬舎ありて馬多くおれども、一向に人はおらず。",
-  "en": "",
+  "en": "When she went around the garden to the back, there was a cowshed with many cows and a stable with many horses, but there were no people at all.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その庭を｜裏《うら》の方へ｜廻《まわ》れば、牛小屋ありて牛多くおり、｜馬舎《うまや》ありて馬多くおれども、一向に人はおらず。"
  },
  {
   "jp": "ついに玄関より上りたるに、その次の間には朱と黒との膳椀をあまた取り出したり。",
-  "en": "",
+  "en": "At last she stepped up into the house from the entrance, and in the next room many red and black lacquered trays and bowls had been set out.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ついに玄関より｜上《あが》りたるに、その次の間には朱と黒との｜膳椀《ぜんわん》をあまた取り出したり。"
  },
  {
   "jp": "奥の座敷には火鉢ありて鉄瓶の湯のたぎれるを見たり。",
-  "en": "",
+  "en": "In the inner room there was a brazier, and she saw water boiling in an iron kettle.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "奥の座敷には｜火鉢《ひばち》ありて｜鉄瓶《てつびん》の湯のたぎれるを見たり。"
  },
  {
   "jp": "されどもついに人影はなければ、もしや山男の家ではないかと急に恐ろしくなり、駆け出して家に帰りたり。",
-  "en": "",
+  "en": "But since there was still no sign of anyone, she suddenly grew frightened that it might be the house of a mountain man, and ran out and went home.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "されどもついに人影はなければ、もしや山男の家ではないかと急に恐ろしくなり、｜駆《か》け｜出《だ》して家に帰りたり。"
  },
  {
   "jp": "この事を人に語れども実と思う者もなかりしが、また或る日わが家のカドに出でて物を洗いてありしに、川上より赤き椀一つ流れてきたり。",
-  "en": "",
+  "en": "She told people about this, but no one believed it was true; then one day, as she was out at the kado of her house washing things, a red bowl came floating down from upstream.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この事を人に語れども｜実《まこと》と思う者もなかりしが、また或る日わが家のカドに出でて物を洗いてありしに、川上より赤き椀一つ流れてきたり。"
  },
  {
   "jp": "あまり美しければ拾い上げたれど、これを食器に用いたらば汚しと人に叱られんかと思い、ケセネギツの中に置きてケセネを量る器となしたり。",
-  "en": "",
+  "en": "It was so beautiful that she picked it up, but thinking that people might scold her for using it as a dish because it was dirty, she put it in the kesene-gitsu and used it as a measure for the kesene.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "あまり美しければ拾い上げたれど、これを食器に用いたらば｜汚《きたな》しと人に｜叱《しか》られんかと思い、ケセネギツの中に置きてケセネを｜量《はか》る｜器《うつわ》となしたり。"
  },
  {
   "jp": "しかるにこの器にて量り始めてより、いつまで経ちてもケセネ尽きず。",
-  "en": "",
+  "en": "Yet from the time she began to measure with this bowl, the kesene never ran out, however long it went on.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "しかるにこの器にて量り始めてより、いつまで｜経《た》ちてもケセネ尽きず。"
  },
  {
   "jp": "家の者もこれを怪しみて女に問いたるとき、始めて川より拾い上げし由をば語りぬ。",
-  "en": "",
+  "en": "The people of the house, too, found this strange and asked the woman, and only then did she tell them that she had picked it up from the stream.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "家の者もこれを怪しみて女に問いたるとき、始めて川より拾い上げし｜由《よし》をば語りぬ。"
  },
  {
   "jp": "この家はこれより幸運に向い、ついに今の三浦家となれり。",
-  "en": "",
+  "en": "From then on this house turned toward good fortune, and at last it became the Miura house of today.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "遠野にては山中の不思議なる家をマヨイガという。",
-  "en": "",
+  "en": "In Tono a strange house in the mountains is called a Mayoiga.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "遠野にては山中の｜不思議《ふしぎ》なる家をマヨイガという。"
  },
  {
   "jp": "マヨイガに行き当りたる者は、必ずその家の内の什器家畜何にてもあれ持ち出でて来べきものなり。",
-  "en": "",
+  "en": "Anyone who comes upon a Mayoiga should always take away something from inside the house, whether furnishings or livestock or anything at all.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "マヨイガに行き当りたる者は、必ずその家の内の｜什器《じゅうき》家畜何にてもあれ持ち出でて来べきものなり。"
  },
  {
   "jp": "その人に授けんがためにかかる家をば見するなり。",
-  "en": "",
+  "en": "Such a house is shown to a person in order to give these things to them.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その人に｜授《さず》けんがためにかかる家をば見するなり。"
  },
  {
   "jp": "女が無慾にて何ものをも盗み来ざりしが故に、この椀自ら流れて来たりしなるべしといえり。",
-  "en": "",
+  "en": "It is said that because the woman was without greed and stole nothing, this bowl must have floated down to her of its own accord.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "○このカドは門にはあらず。",
-  "en": "",
+  "en": "Note: This kado is not a gate.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "川戸にて門前を流るる川の岸に水を汲み物を洗うため家ごとに設けたるところなり。",
-  "en": "",
+  "en": "It is a kawado, a place each house makes on the bank of the stream that flows past its front, for drawing water and washing things.",
   "para_break": false,
   "kind": "note",
   "jp_ruby": "川戸にて門前を流るる川の岸に水を｜汲《く》み物を洗うため家ごとに設けたるところなり。"
  },
  {
   "jp": "○ケセネは米稗その他の穀物をいう。",
-  "en": "",
+  "en": "Note: Kesene means rice, millet, and other grains.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○ケセネは米｜稗《ひえ》その他の｜穀物《こくもつ》をいう。"
  },
  {
   "jp": "キツはその穀物を容るる箱なり。",
-  "en": "",
+  "en": "A kitsu is a box for holding these grains.",
   "para_break": false,
   "kind": "note",
   "jp_ruby": "キツはその穀物を｜容《い》るる箱なり。"
  },
  {
   "jp": "大小種々のキツあり。",
-  "en": "",
+  "en": "There are kitsu of various sizes.",
   "para_break": false,
   "kind": "note"
  },
@@ -464,66 +465,66 @@
  },
  {
   "jp": "金沢村は白望の麓、上閉伊郡の内にてもことに山奥にて、人の往来する者少なし。",
-  "en": "",
+  "en": "Kanesawa village lies at the foot of Shiromi and is especially deep in the mountains even within Kamihei district, and few people come and go there.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜金沢村《かねさわむら》は｜白望《しろみ》の｜麓《ふもと》、上閉伊郡の内にてもことに山奥にて、人の往来する者少なし。"
  },
  {
   "jp": "六七年前この村より栃内村の山崎なる某かかが家に娘の婿を取りたり。",
-  "en": "",
+  "en": "Six or seven years ago, a daughter's husband was taken from this village into the house of a certain kaka in Yamazaki, Tochinai village.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "六七年前この村より栃内村の山崎なる｜某《なにがし》かかが家に娘の婿を取りたり。"
  },
  {
   "jp": "この婿実家に行かんとして山路に迷い、またこのマヨイガに行き当りぬ。",
-  "en": "",
+  "en": "This husband, on his way to visit his own family's home, lost his way on a mountain path and likewise came upon this Mayoiga.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "家のありさま、牛馬雞の多きこと、花の紅白に咲きたりしことなど、すべて前の話の通りなり。",
-  "en": "",
+  "en": "The look of the house, the great number of cows, horses, and chickens, the red and white flowers in bloom, and the rest were all just as in the story before.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "同じく玄関に入りしに、膳椀を取り出したる室あり。",
-  "en": "",
+  "en": "Likewise, when he went in at the entrance, there was a room where trays and bowls had been set out.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "座敷に鉄瓶の湯たぎりて、今まさに茶を煮んとするところのように見え、どこか便所などのあたりに人が立ちてあるようにも思われたり。",
-  "en": "",
+  "en": "In the inner room water was boiling in the iron kettle, so that it looked as if someone were just about to make tea, and it seemed to him too that someone might be standing somewhere near the privy.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "座敷に｜鉄瓶《てつびん》の湯たぎりて、今まさに茶を｜煮《に》んとするところのように見え、どこか便所などのあたりに人が立ちてあるようにも思われたり。"
  },
  {
   "jp": "茫然として後にはだんだん恐ろしくなり、引き返してついに小国の村里に出でたり。",
-  "en": "",
+  "en": "He stood dazed, and then grew more and more frightened, turned back, and at last came out at the village of Oguni.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜茫然《ぼうぜん》として後にはだんだん恐ろしくなり、引き返してついに｜小国《おぐに》の村里に出でたり。"
  },
  {
   "jp": "小国にてはこの話を聞きて実とする者もなかりしが、山崎の方にてはそはマヨイガなるべし、行きて膳椀の類を持ち来たり長者にならんとて、婿殿を先に立てて人あまたこれを求めに山の奥に入り、ここに門ありきというところに来たれども、眼にかかるものもなく空しく帰り来たりぬ。",
-  "en": "",
+  "en": "In Oguni, no one who heard this story believed it, but in Yamazaki they said, \"That must be a Mayoiga; let us go and bring back trays and bowls and become rich,\" and many people, with the husband leading the way, went deep into the mountains looking for it, but when they came to the place where he said the gate had been, there was nothing to be seen, and they came back empty-handed.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "小国にてはこの話を聞きて｜実《まこと》とする者もなかりしが、山崎の方にてはそはマヨイガなるべし、行きて膳椀の類を持ち｜来《き》たり長者にならんとて、｜婿殿《むこどの》を先に立てて人あまたこれを求めに山の奥に入り、ここに門ありきというところに来たれども、眼にかかるものもなく｜空《むな》しく帰り来たりぬ。"
  },
  {
   "jp": "その婿もついに金持になりたりということを聞かず。",
-  "en": "",
+  "en": "Nor has anyone heard that this husband ever became rich either.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "○上閉伊郡金沢村。",
-  "en": "",
+  "en": "Note: Kanesawa village, Kamihei district.",
   "para_break": true,
   "kind": "note"
  },
@@ -537,42 +538,42 @@
  },
  {
   "jp": "早池峯は御影石の山なり。",
-  "en": "",
+  "en": "Mount Hayachine is a mountain of granite.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜早池峯《はやちね》は｜御影石《みかげいし》の山なり。"
  },
  {
   "jp": "この山の小国に向きたる側に安倍ヶ城という岩あり。",
-  "en": "",
+  "en": "On the side of this mountain facing Oguni there is a rock called Abe-ga-jo (Abe's Castle).",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この山の小国に｜向《む》きたる｜側《かわ》に｜安倍ヶ城《あべがじょう》という岩あり。"
  },
  {
   "jp": "険しき崖の中ほどにありて、人などはとても行きうべきところにあらず。",
-  "en": "",
+  "en": "It is halfway up a steep cliff, a place no person could ever reach.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜険《けわ》しき｜崖《がけ》の中ほどにありて、人などはとても行きうべきところにあらず。"
  },
  {
   "jp": "ここには今でも安倍貞任の母住めりと言い伝う。",
-  "en": "",
+  "en": "It is handed down that even now the mother of Sadato Abe lives there.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ここには今でも｜安倍貞任《あべのさだとう》の母住めりと言い伝う。"
  },
  {
   "jp": "雨の降るべき夕方など、岩屋の扉を鎖す音聞ゆという。",
-  "en": "",
+  "en": "It is said that on evenings when rain is coming, the sound of the cave's door being shut can be heard.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜雨《あめ》の｜降《ふ》るべき夕方など、｜岩屋《いわや》の｜扉《とびら》を｜鎖《とざ》す音聞ゆという。"
  },
  {
   "jp": "小国、附馬牛の人々は、安倍ヶ城の錠の音がする、明日は雨ならんなどいう。",
-  "en": "",
+  "en": "The people of Oguni and Tsukumoushi say things like, \"There is the sound of the lock at Abe-ga-jo; it will rain tomorrow.\"",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "小国、｜附馬牛《つくもうし》の人々は、安倍ヶ城の｜錠《じょう》の音がする、｜明日《あす》は雨ならんなどいう。"
@@ -587,20 +588,20 @@
  },
  {
   "jp": "同じ山の附馬牛よりの登り口にもまた安倍屋敷という巌窟あり。",
-  "en": "",
+  "en": "At the trailhead of the same mountain from Tsukumoushi there is also a cave called Abe Yashiki (Abe's Mansion).",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "同じ山の附馬牛よりの登り口にもまた｜安倍屋敷《あべやしき》という巌窟あり。"
  },
  {
   "jp": "とにかく早池峯は安倍貞任にゆかりある山なり。",
-  "en": "",
+  "en": "In any case, Mount Hayachine is a mountain connected with Sadato Abe.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "小国より登る山口にも八幡太郎の家来の討死したるを埋めたりという塚三つばかりあり。",
-  "en": "",
+  "en": "At the foot of the trail that climbs from Oguni, too, there are some three mounds where, it is said, retainers of Hachiman Taro who died in battle were buried.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "小国より登る山口にも｜八幡太郎《はちまんたろう》の｜家来《けらい》の｜討死《うちじに》したるを埋めたりという塚三つばかりあり。"
@@ -615,40 +616,40 @@
  },
  {
   "jp": "安倍貞任に関する伝説はこのほかにも多し。",
-  "en": "",
+  "en": "There are many other legends about Sadato Abe besides these.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "土淵村と昔は橋野といいし栗橋村との境にて、山口よりは二三里も登りたる山中に、広く平なる原あり。",
-  "en": "",
+  "en": "On the border between Tsuchibuchi village and Kurihashi village, which was once called Hashino, in the mountains two or three ri above Yamaguchi, there is a broad, level moor.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "土淵村と昔は｜橋野《はしの》といいし栗橋村との境にて、山口よりは二三里も登りたる山中に、広く｜平《たいら》なる原あり。"
  },
  {
   "jp": "そのあたりの地名に貞任というところあり。",
-  "en": "",
+  "en": "Among the place names of that area there is a place called Sadato.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "沼ありて貞任が馬を冷せしところなりという。",
-  "en": "",
+  "en": "There is a marsh there, and it is said to be where Sadato cooled his horses.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "沼ありて貞任が馬を｜冷《ひや》せしところなりという。"
  },
  {
   "jp": "貞任が陣屋を構えし址とも言い伝う。",
-  "en": "",
+  "en": "It is also handed down as the site where Sadato set up his camp.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "貞任が｜陣屋《じんや》を｜構《かま》えし｜址《あと》とも言い伝う。"
  },
  {
   "jp": "景色よきところにて東海岸よく見ゆ。",
-  "en": "",
+  "en": "It is a place with a fine view, from which the eastern coast can be seen well.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜景色《けしき》よきところにて東海岸よく見ゆ。"
@@ -663,165 +664,165 @@
  },
  {
   "jp": "土淵村には安倍氏という家ありて貞任が末なりという。",
-  "en": "",
+  "en": "In Tsuchibuchi village there is a family called Abe, which is said to be descended from Sadato.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "昔は栄えたる家なり。",
-  "en": "",
+  "en": "In former times it was a prosperous house.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "今も屋敷の周囲には堀ありて水を通ず。",
-  "en": "",
+  "en": "Even now there is a moat around the grounds, with water flowing through it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "今も｜屋敷《やしき》の周囲には堀ありて水を通ず。"
  },
  {
   "jp": "刀剣馬具あまたあり。",
-  "en": "",
+  "en": "They have many swords and pieces of horse gear.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "当主は安倍与右衛門、今も村にては二三等の物持ちにて、村会議員なり。",
-  "en": "",
+  "en": "The present head is Yoemon Abe, who even now is among the second or third wealthiest in the village, and is a member of the village assembly.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "当主は安倍｜与右衛門《よえもん》、今も村にては二三等の｜物持《ものも》ちにて、村会議員なり。"
  },
  {
   "jp": "安倍の子孫はこのほかにも多し。",
-  "en": "",
+  "en": "There are many other descendants of the Abe besides these.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "盛岡の安倍館の附近にもあり。",
-  "en": "",
+  "en": "There are some near the Abe-date in Morioka as well.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "盛岡の｜安倍館《あべだて》の附近にもあり。"
  },
  {
   "jp": "厨川の柵に近き家なり。",
-  "en": "",
+  "en": "It is a house near the Kuriyagawa stockade.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜厨川《くりやがわ》の｜柵《しゃく》に近き家なり。"
  },
  {
   "jp": "土淵村の安倍家の四五町北、小烏瀬川の河隈に館の址あり。",
-  "en": "",
+  "en": "Four or five cho north of the Abe house in Tsuchibuchi village, at a bend of the Kogarase River, there is the site of a fort (tate).",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "土淵村の安倍家の四五町北、｜小烏瀬川《こがらせがわ》の｜河隈《かわくま》に｜館《たて》の址あり。"
  },
  {
   "jp": "八幡沢の館という。",
-  "en": "",
+  "en": "It is called the fort of Hachimanza.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜八幡沢《はちまんざ》の｜館《たて》という。"
  },
  {
   "jp": "八幡太郎が陣屋というものこれなり。",
-  "en": "",
+  "en": "This is what is called the camp of Hachiman Taro.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "これより遠野の町への路にはまた八幡山という山ありて、その山の八幡沢の館の方に向かえる峯にもまた一つの館址あり。",
-  "en": "",
+  "en": "On the road from here to the town of Tono there is also a mountain called Hachiman-yama, and on its peak facing toward the fort of Hachimanza there is also the site of another fort.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "これより遠野の町への｜路《みち》にはまた八幡山という山ありて、その山の八幡沢の館の方に向かえる峯にもまた一つの｜館址《たてあと》あり。"
  },
  {
   "jp": "貞任が陣屋なりという。",
-  "en": "",
+  "en": "It is said to be Sadato's camp.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "二つの館の間二十余町を隔つ。",
-  "en": "",
+  "en": "The two forts are more than twenty cho apart.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "矢戦をしたりという言い伝えありて、矢の根を多く掘り出せしことあり。",
-  "en": "",
+  "en": "There is a tradition that a battle of arrows was fought between them, and many arrowheads have been dug up.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜矢戦《やいくさ》をしたりという言い伝えありて、矢の根を多く掘り出せしことあり。"
  },
  {
   "jp": "この間に似田貝という部落あり。",
-  "en": "",
+  "en": "Between them lies a settlement called Nitakai.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この間に｜似田貝《にたかい》という部落あり。"
  },
  {
   "jp": "戦の当時このあたりは蘆しげりて土固まらず、ユキユキと動揺せり。",
-  "en": "",
+  "en": "At the time of the battle, reeds grew thick in this area and the ground was not firm, but shook, yuki-yuki.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "戦の当時このあたりは｜蘆《あし》しげりて土｜固《かた》まらず、ユキユキと動揺せり。"
  },
  {
   "jp": "或る時八幡太郎ここを通りしに、敵味方いずれの兵糧にや、粥を多く置きてあるを見て、これは煮た粥かといいしより村の名となる。",
-  "en": "",
+  "en": "One time, when Hachiman Taro passed through here, he saw a great deal of gruel set out, whether the provisions of his enemies or of his own side no one knows, and he said, \"Is this boiled gruel (nita kayu)?\", and from this came the name of the village.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "或る時八幡太郎ここを通りしに、｜敵味方《てきみかた》いずれの｜兵糧《ひょうりょう》にや、｜粥《かゆ》を多く置きてあるを見て、これは｜煮《に》た粥かといいしより村の名となる。"
  },
  {
   "jp": "似田貝の村の外を流るる小川を鳴川という。",
-  "en": "",
+  "en": "The small stream that flows outside the village of Nitakai is called the Narukawa.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "似田貝の村の外を流るる小川を｜鳴川《なるかわ》という。"
  },
  {
   "jp": "これを隔てて足洗川村あり。",
-  "en": "",
+  "en": "Across it lies Ashiraga village.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "これを隔てて｜足洗川村《あしらがむら》あり。"
  },
  {
   "jp": "鳴川にて義家が足を洗いしより村の名となるという。",
-  "en": "",
+  "en": "It is said that the village got its name because Yoshiie washed his feet in the Narukawa.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "鳴川にて｜義家《よしいえ》が足を洗いしより村の名となるという。"
  },
  {
   "jp": "○ニタカイはアイヌ語のニタトすなわち湿地より出しなるべし。",
-  "en": "",
+  "en": "Note: Nitakai probably comes from the Ainu word nitat, that is, wetland.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "地形よく合えり。",
-  "en": "",
+  "en": "It fits the lay of the land well.",
   "para_break": false,
   "kind": "note"
  },
  {
   "jp": "西の国々にてはニタともヌタともいう皆これなり。",
-  "en": "",
+  "en": "In the western provinces too people say nita or nuta, and these are all the same word.",
   "para_break": false,
   "kind": "note"
  },
  {
   "jp": "下閉伊郡小川村にも二田貝という字あり。",
-  "en": "",
+  "en": "In Ogawa village, Shimohei district, there is also a hamlet called Nitakai.",
   "para_break": false,
   "kind": "note"
  }

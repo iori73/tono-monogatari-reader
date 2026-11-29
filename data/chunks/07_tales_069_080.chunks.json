@@ -1,10 +1,11 @@
 [
  {
-  "jp": "六九〜八〇",
-  "en": "Tales 69 to 80",
+  "jp": "オシラサマと長者屋敷",
+  "en": "Oshira-sama and the Rich Man's Estate",
   "para_break": true,
   "kind": "title",
-  "tts_jp": "第69話から第80話"
+  "tts_jp": "オシラサマと長者屋敷。第69話から第80話。",
+  "tts_en": "Oshira-sama and the Rich Man's Estate. Tales 69 to 80."
  },
  {
   "jp": "六九",
@@ -16,131 +17,131 @@
  },
  {
   "jp": "今の土淵村には大同という家二軒あり。",
-  "en": "",
+  "en": "In present-day Tsuchibuchi village there are two houses called Daido.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "今の土淵村には｜大同《だいどう》という家二軒あり。"
  },
  {
   "jp": "山口の大同は当主を大洞万之丞という。",
-  "en": "",
+  "en": "The head of the Daido house in Yamaguchi is named Mannojo Ohora.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "山口の大同は当主を｜大洞万之丞《おおほらまんのじょう》という。"
  },
  {
   "jp": "この人の養母名はおひで、八十を超えて今も達者なり。",
-  "en": "",
+  "en": "This man's adoptive mother is named Ohide; she is past eighty and still in good health.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この人の養母名はおひで、八十を｜超《こ》えて今も達者なり。"
  },
  {
   "jp": "佐々木氏の祖母の姉なり。",
-  "en": "",
+  "en": "She is the elder sister of Mr. Sasaki's grandmother.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "魔法に長じたり。",
-  "en": "",
+  "en": "She was skilled in magic.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "まじないにて蛇を殺し、木に止れる鳥を落しなどするを佐々木君はよく見せてもらいたり。",
-  "en": "",
+  "en": "Mr. Sasaki was often allowed to watch her kill snakes with spells and bring down birds perched in the trees.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "まじないにて蛇を殺し、木に｜止《とま》れる鳥を落しなどするを佐々木君はよく見せてもらいたり。"
  },
  {
   "jp": "昨年の旧暦正月十五日に、この老女の語りしには、昔あるところに貧しき百姓あり。",
-  "en": "",
+  "en": "On the fifteenth day of the first month of the old calendar last year, this old woman told the following: long ago, in a certain place, there was a poor farmer.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "妻はなくて美しき娘あり。",
-  "en": "",
+  "en": "He had no wife, but he had a beautiful daughter.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "また一匹の馬を養う。",
-  "en": "",
+  "en": "He also kept a horse.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "娘この馬を愛して夜になれば厩舎に行きて寝ね、ついに馬と夫婦になれり。",
-  "en": "",
+  "en": "The daughter loved this horse, went to the stable at night to sleep, and at last became the horse's wife.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "娘この馬を愛して｜夜《よる》になれば｜厩舎《うまや》に行きて｜寝《い》ね、ついに馬と夫婦になれり。"
  },
  {
   "jp": "或る夜父はこの事を知りて、その次の日に娘には知らせず、馬を連れ出して桑の木につり下げて殺したり。",
-  "en": "",
+  "en": "One night the father learned of this, and the next day, without telling his daughter, he led the horse out, hung it from a mulberry tree, and killed it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "或る夜父はこの事を知りて、その次の日に娘には知らせず、馬を｜連《つ》れ出して桑の木につり下げて殺したり。"
  },
  {
   "jp": "その夜娘は馬のおらぬより父に尋ねてこの事を知り、驚き悲しみて桑の木の下に行き、死したる馬の首に縋りて泣きいたりしを、父はこれを悪みて斧をもって後より馬の首を切り落せしに、たちまち娘はその首に乗りたるまま天に昇り去れり。",
-  "en": "",
+  "en": "That night the daughter, finding the horse gone, asked her father and learned what had happened; shocked and grieving, she went to the foot of the mulberry tree and clung weeping to the dead horse's head, and the father, hating this, cut off the horse's head from behind with an axe, whereupon the daughter, still riding on the head, at once rose up into the sky and was gone.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その夜娘は馬のおらぬより父に尋ねてこの事を知り、驚き悲しみて桑の木の下に行き、死したる馬の首に｜縋《すが》りて泣きいたりしを、父はこれを｜悪《にく》みて斧をもって｜後《うしろ》より馬の首を切り落せしに、たちまち娘はその首に乗りたるまま天に｜昇《のぼ》り去れり。"
  },
  {
   "jp": "オシラサマというはこの時より成りたる神なり。",
-  "en": "",
+  "en": "Oshira-sama is the god who came into being at that time.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "馬をつり下げたる桑の枝にてその神の像を作る。",
-  "en": "",
+  "en": "The images of this god were made from the mulberry branch on which the horse had been hung.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "その像三つありき。",
-  "en": "",
+  "en": "There were three such images.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "本にて作りしは山口の大同にあり。",
-  "en": "",
+  "en": "The one made from the base of the branch is at the Daido house in Yamaguchi.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜本《もと》にて作りしは山口の大同にあり。"
  },
  {
   "jp": "これを姉神とす。",
-  "en": "",
+  "en": "This one is held to be the elder sister god.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "中にて作りしは山崎の在家権十郎という人の家にあり。",
-  "en": "",
+  "en": "The one made from the middle is in the house of a man named Gonjuro Zaike in Yamazaki.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "中にて作りしは山崎の｜在家権十郎《ざいけごんじゅうろう》という人の家にあり。"
  },
  {
   "jp": "佐々木氏の伯母が縁づきたる家なるが、今は家絶えて神の行方を知らず。",
-  "en": "",
+  "en": "This is the house into which Mr. Sasaki's aunt married, but the family has now died out, and no one knows where the god went.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "佐々木氏の伯母が縁づきたる家なるが、今は家絶えて神の｜行方《ゆくえ》を知らず。"
  },
  {
   "jp": "末にて作りし妹神の像は今附馬牛村にありといえり。",
-  "en": "",
+  "en": "The image of the younger sister god, made from the tip, is said to be now in Tsukumoushi village.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜末《すえ》にて作りし妹神の像は｜今《いま》附馬牛村にありといえり。"
@@ -155,46 +156,46 @@
  },
  {
   "jp": "同じ人の話に、オクナイサマはオシラサマのある家には必ず伴ないて在す神なり。",
-  "en": "",
+  "en": "By the same woman's account, Okunai-sama is a god who is always present alongside Oshira-sama in any house that has Oshira-sama.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "同じ人の話に、オクナイサマはオシラサマのある家には必ず伴ないて｜在《いま》す神なり。"
  },
  {
   "jp": "されどオシラサマはなくてオクナイサマのみある家もあり。",
-  "en": "",
+  "en": "Yet there are also houses that have only Okunai-sama and no Oshira-sama.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "また家によりて神の像も同じからず。",
-  "en": "",
+  "en": "The images of the god also differ from house to house.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "山口の大同にあるオクナイサマは木像なり。",
-  "en": "",
+  "en": "The Okunai-sama at the Daido house in Yamaguchi is a wooden figure.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "山口の辷石たにえという人の家なるは掛軸なり。",
-  "en": "",
+  "en": "The one in the house of a woman named Tanie Haneishi in Yamaguchi is a hanging scroll.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "山口の｜辷石《はねいし》たにえという人の家なるは｜掛軸《かけじく》なり。"
  },
  {
   "jp": "田圃のうちにいませるはまた木像なり。",
-  "en": "",
+  "en": "The one that dwells at Tanbo-no-uchi, the house in the rice fields, is again a wooden figure.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜田圃《たんぼ》のうちにいませるはまた木像なり。"
  },
  {
   "jp": "飯豊の大同にもオシラサマはなけれどオクナイサマのみはいませりという。",
-  "en": "",
+  "en": "It is said that the Daido house in Iide, too, has no Oshira-sama but has Okunai-sama alone.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜飯豊《いいで》の大同にもオシラサマはなけれどオクナイサマのみはいませりという。"
@@ -209,48 +210,48 @@
  },
  {
   "jp": "この話をしたる老女は熱心なる念仏者なれど、世の常の念仏者とは様かわり、一種邪宗らしき信仰あり。",
-  "en": "",
+  "en": "The old woman who told this story is an ardent nembutsu devotee, but she differs from ordinary devotees and holds a faith that seems a kind of heretical sect.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "この話をしたる老女は熱心なる念仏者なれど、世の常の念仏者とは｜様《さま》かわり、一種邪宗らしき信仰あり。"
  },
  {
   "jp": "信者に道を伝うることはあれども、互いに厳重なる秘密を守り、その作法につきては親にも子にもいささかたりとも知らしめず。",
-  "en": "",
+  "en": "They pass on the way to believers, but they keep strict secrecy among themselves and let neither parents nor children know the least thing about their rites.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "信者に道を伝うることはあれども、互いに厳重なる秘密を守り、その｜作法《さほう》につきては親にも子にもいささかたりとも知らしめず。"
  },
  {
   "jp": "また寺とも僧とも少しも関係はなくて、在家の者のみの集まりなり。",
-  "en": "",
+  "en": "Nor do they have any connection with temples or priests; it is a gathering of lay people only.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "また寺とも僧とも少しも関係はなくて、｜在家《ざいけ》の者のみの｜集《あつ》まりなり。"
  },
  {
   "jp": "その人の数も多からず。",
-  "en": "",
+  "en": "Their numbers are not large.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "辷石たにえという婦人などは同じ仲間なり。",
-  "en": "",
+  "en": "A woman named Tanie Haneishi, among others, belongs to the same fellowship.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜辷石《はねいし》たにえという婦人などは同じ仲間なり。"
  },
  {
   "jp": "阿弥陀仏の斎日には、夜中人の静まるを待ちて会合し、隠れたる室にて祈祷す。",
-  "en": "",
+  "en": "On the feast days of Amida Buddha they wait until people have gone quiet in the middle of the night, then meet and pray in a hidden room.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜阿弥陀仏《あみだぶつ》の｜斎日《さいにち》には、夜中人の静まるを待ちて会合し、隠れたる室にて｜祈祷《きとう》す。"
  },
  {
   "jp": "魔法まじないを善くする故に、郷党に対して一種の権威あり。",
-  "en": "",
+  "en": "Because they are skilled in magic and spells, they hold a certain authority over the people of the district.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "魔法まじないを｜善《よ》くする故に、郷党に対して一種の権威あり。"
@@ -265,74 +266,74 @@
  },
  {
   "jp": "栃内村の字琴畑は深山の沢にあり。",
-  "en": "",
+  "en": "Kotobata, a hamlet of Tochinai village, lies in a valley deep in the mountains.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜栃内《とちない》村の字｜琴畑《ことばた》は深山の沢にあり。"
  },
  {
   "jp": "家の数は五軒ばかり、小烏瀬川の支流の水上なり。",
-  "en": "",
+  "en": "There are only about five houses, at the headwaters of a tributary of the Kogarase River.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "家の数は五軒ばかり、｜小烏瀬《こがらせ》川の支流の｜水上《みなかみ》なり。"
  },
  {
   "jp": "これより栃内の民居まで二里を隔つ。",
-  "en": "",
+  "en": "From here it is two ri (about eight kilometers) to the dwellings of Tochinai.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "これより栃内の民居まで二里を｜隔《へだ》つ。"
  },
  {
   "jp": "琴畑の入口に塚あり。",
-  "en": "",
+  "en": "At the entrance to Kotobata there is a mound.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "塚の上には木の座像あり。",
-  "en": "",
+  "en": "On top of the mound is a seated wooden figure.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "塚の上には木の｜座像《ざぞう》あり。"
  },
  {
   "jp": "およそ人の大きさにて、以前は堂の中にありしが、今は雨ざらしなり。",
-  "en": "",
+  "en": "It is about the size of a person; it was formerly kept inside a shrine hall, but now it stands exposed to the rain.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "およそ人の大きさにて、以前は堂の中にありしが、今は｜雨《あま》ざらしなり。"
  },
  {
   "jp": "これをカクラサマという。",
-  "en": "",
+  "en": "It is called Kakura-sama.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "村の子供これを玩物にし、引き出して川へ投げ入れまた路上を引きずりなどする故に、今は鼻も口も見えぬようになれり。",
-  "en": "",
+  "en": "The village children make a plaything of it, pulling it out and throwing it into the river or dragging it along the road, so that now neither its nose nor its mouth can be made out.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "村の子供これを｜玩物《もてあそびもの》にし、引き出して川へ投げ入れまた路上を引きずりなどする故に、今は鼻も口も見えぬようになれり。"
  },
  {
   "jp": "或いは子供を叱り戒めてこれを制止する者あれば、かえりて祟を受け病むことありといえり。",
-  "en": "",
+  "en": "It is said that if anyone scolds the children and stops them, that person instead suffers a curse and falls ill.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜或《ある》いは子供を｜叱《しか》り戒めてこれを制止する者あれば、かえりて｜祟《たたり》を受け病むことありといえり。"
  },
  {
   "jp": "○神体仏像子供と遊ぶを好みこれを制止するを怒りたもうことほかにも例多し。",
-  "en": "",
+  "en": "Note: There are many other examples of sacred images and Buddhist statues that like to play with children and grow angry when this is stopped.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "遠江小笠郡大池村東光寺の薬師仏（『掛川志』）、駿河安倍郡豊田村曲金の軍陣坊社の神（『新風土記』）、または信濃筑摩郡射手の弥陀堂の木仏（『信濃奇勝録』）などこれなり。",
-  "en": "",
+  "en": "Note: Examples are the Yakushi Buddha of Tokoji temple in Oike village, Ogasa district, Totomi (Kakegawa-shi), the god of the Gunjinbo shrine at Magarikane, Toyoda village, Abe district, Suruga (Shin Fudoki), and the wooden Buddha of the Amida hall at Ite, Chikuma district, Shinano (Shinano Kisho-roku).",
   "para_break": false,
   "kind": "note",
   "jp_ruby": "遠江小笠郡大池村東光寺の薬師仏（『掛川志』）、駿河安倍郡豊田村曲金の軍陣坊社の神（『新風土記』）、または信濃筑摩郡射手の｜弥陀堂《みだどう》の木仏（『信濃奇勝録』）などこれなり。"
@@ -347,34 +348,34 @@
  },
  {
   "jp": "カクラサマの木像は遠野郷のうちに数多あり。",
-  "en": "",
+  "en": "There are many wooden figures of Kakura-sama within the Tono region.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "カクラサマの木像は遠野郷のうちに｜数多《あまた》あり。"
  },
  {
   "jp": "栃内の字西内にもあり。",
-  "en": "",
+  "en": "There is one at Nishinai, a hamlet of Tochinai, as well.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "栃内の字｜西内《にしない》にもあり。"
  },
  {
   "jp": "山口分の大洞というところにもありしことを記憶する者あり。",
-  "en": "",
+  "en": "There are people who remember that there was also one at a place called Ohora in the Yamaguchi area.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "山口分の｜大洞《おおほら》というところにもありしことを記憶する者あり。"
  },
  {
   "jp": "カクラサマは人のこれを信仰する者なし。",
-  "en": "",
+  "en": "No one worships Kakura-sama.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "粗末なる彫刻にて、衣裳頭の飾のありさまも不分明なり。",
-  "en": "",
+  "en": "They are crudely carved, and even the details of the clothing and the head ornaments cannot be made out.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "粗末なる彫刻にて、｜衣裳頭《いしょうかしら》の｜飾《かざり》のありさまも不分明なり。"
@@ -389,33 +390,33 @@
  },
  {
   "jp": "栃内のカクラサマは右の大小二つなり。",
-  "en": "",
+  "en": "The Kakura-sama of Tochinai are the two mentioned above, one large and one small.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "土淵一村にては三つか四つあり。",
-  "en": "",
+  "en": "In Tsuchibuchi village alone there are three or four.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "いずれのカクラサマも木の半身像にてなたの荒削りの無恰好なるものなり。",
-  "en": "",
+  "en": "Every Kakura-sama is a wooden half-length figure, a shapeless thing roughly hewn with a hatchet.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "いずれのカクラサマも木の半身像にてなたの｜荒削《あらけず》りの｜無恰好《ぶかっこう》なるものなり。"
  },
  {
   "jp": "されど人の顔なりということだけは分かるなり。",
-  "en": "",
+  "en": "Still, one can at least tell that it is a human face.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "されど人の顔なりということだけは｜分《わ》かるなり。"
  },
  {
   "jp": "カクラサマとは以前は神々の旅をして休息したもうべき場所の名なりしが、その地に常います神をかく唱うることとなれり。",
-  "en": "",
+  "en": "Kakura-sama was formerly the name of places where the gods rested on their travels, but it came to be the name given to the gods who always dwell in such places.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "カクラサマとは以前は神々の旅をして休息したもうべき場所の名なりしが、その地に｜常《つね》います神をかく｜唱《とな》うることとなれり。"
@@ -430,42 +431,42 @@
  },
  {
   "jp": "離森の長者屋敷にはこの数年前まで燐寸の軸木の工場ありたり。",
-  "en": "",
+  "en": "Until a few years ago there was a factory making matchsticks at the Choja Yashiki (the rich man's estate) of Hanaremori.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜離森《はなれもり》の長者屋敷にはこの数年前まで｜燐寸《マッチ》の｜軸木《じくぎ》の｜工場《こうば》ありたり。"
  },
  {
   "jp": "その小屋の戸口に夜になれば女の伺い寄りて人を見てげたげたと笑う者ありて、淋しさに堪えざる故、ついに工場を大字山口に移したり。",
-  "en": "",
+  "en": "At night a woman would come creeping up to the doorway of the hut, peer at the people inside, and laugh \"geta geta\"; unable to bear the loneliness, they finally moved the factory to the hamlet of Yamaguchi.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その小屋の戸口に｜夜《よる》になれば女の伺い寄りて人を見てげたげたと笑う者ありて、淋しさに堪えざる故、ついに工場を大字山口に移したり。"
  },
  {
   "jp": "その後また同じ山中に枕木伐出しのために小屋をかけたる者ありしが、夕方になると人夫の者いずれへか迷い行き、帰りてのち茫然としてあることしばしばなり。",
-  "en": "",
+  "en": "Later someone again built a hut in the same mountains for cutting railway sleepers, but at dusk the laborers would wander off somewhere, and after they came back they were often in a daze.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その後また同じ山中に｜枕木《まくらぎ》｜伐出《きりだ》しのために小屋をかけたる者ありしが、夕方になると人夫の者いずれへか迷い行き、帰りてのち｜茫然《ぼうぜん》としてあることしばしばなり。"
  },
  {
   "jp": "かかる人夫四五人もありてその後も絶えず何方へか出でて行くことありき。",
-  "en": "",
+  "en": "There were four or five such laborers, and even after that they kept going off somewhere.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "かかる人夫四五人もありてその後も絶えず｜何方《いずかた》へか出でて行くことありき。"
  },
  {
   "jp": "この者どもが後に言うを聞けば、女がきて何処へか連れだすなり。",
-  "en": "",
+  "en": "What these men said afterward was that a woman came and led them off somewhere.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この者どもが後に言うを聞けば、女がきて｜何処《どこ》へか連れだすなり。"
  },
  {
   "jp": "帰りてのちは二日も三日も物を覚えずといえり。",
-  "en": "",
+  "en": "They said that after coming back they remembered nothing for two or three days.",
   "para_break": false,
   "kind": "body"
  },
@@ -479,47 +480,47 @@
  },
  {
   "jp": "長者屋敷は昔時長者の住みたりし址なりとて、そのあたりにも糠森という山あり。",
-  "en": "",
+  "en": "The Choja Yashiki is said to be the site where a rich man lived long ago, and near it there is also a hill called Nukamori.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "長者屋敷は昔時長者の住みたりし｜址《あと》なりとて、そのあたりにも｜糠森《ぬかもり》という山あり。"
  },
  {
   "jp": "長者の家の糠を捨てたるがなれるなりという。",
-  "en": "",
+  "en": "It is said to have formed from the rice bran thrown out by the rich man's household.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "この山中には五つ葉のうつ木ありて、その下に黄金を埋めてありとて、今もそのうつぎの有処を求めあるく者稀々にあり。",
-  "en": "",
+  "en": "In these mountains there is a five-leaved utsugi (deutzia) shrub with gold said to be buried beneath it, and even now, once in a long while, someone goes about searching for where that utsugi stands.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この山中には｜五《いつ》つ｜葉《ば》のうつ｜木《ぎ》ありて、その下に黄金を埋めてありとて、今もそのうつぎの｜有処《ありか》を求めあるく者｜稀々《まれまれ》にあり。"
  },
  {
   "jp": "この長者は昔の金山師なりしならんか、このあたりには鉄を吹きたる滓あり。",
-  "en": "",
+  "en": "Perhaps this rich man was a mine prospector of old; in this area there is slag left from smelting iron.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この長者は昔の金山師なりしならんか、このあたりには鉄を吹きたる｜滓《かす》あり。"
  },
  {
   "jp": "恩徳の金山もこれより山続きにて遠からず。",
-  "en": "",
+  "en": "The Ondoku gold mine, too, lies not far from here along the same range.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜恩徳《おんどく》の｜金山《きんざん》もこれより山続きにて遠からず。"
  },
  {
   "jp": "○諸国のヌカ塚スクモ塚には多くはこれと同じき長者伝説を伴なえり。",
-  "en": "",
+  "en": "Note: The Nuka-zuka and Sukumo-zuka (bran mounds) found in many provinces are mostly accompanied by the same kind of rich man legend.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "また黄金埋蔵の伝説も諸国に限りなく多くあり。",
-  "en": "",
+  "en": "Note: Legends of buried gold, too, are endlessly numerous across the provinces.",
   "para_break": false,
   "kind": "note"
  },
@@ -533,55 +534,55 @@
  },
  {
   "jp": "山口の田尻長三郎というは土淵村一番の物持なり。",
-  "en": "",
+  "en": "Chozaburo Tajiri of Yamaguchi is the wealthiest man in Tsuchibuchi village.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "山口の｜田尻《たじり》長三郎というは土淵村一番の｜物持《ものもち》なり。"
  },
  {
   "jp": "当主なる老人の話に、この人四十あまりのころ、おひで老人の息子亡くなりて葬式の夜、人々念仏を終りおのおの帰り行きし跡に、自分のみは話好きなれば少しあとになりて立ち出でしに、軒の雨落ちの石を枕にして仰臥したる男あり。",
-  "en": "",
+  "en": "By the account of the old man who is the present head of the house, when he was a little over forty, on the night of the funeral of old Ohide's son, after the people had finished the nembutsu and each gone home, he alone, being fond of talk, set out a little later, and found a man lying on his back with his head pillowed on the stone beneath the drip line of the eaves.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "当主なる老人の話に、この人四十あまりのころ、おひで老人の｜息子《むすこ》｜亡《な》くなりて葬式の夜、人々念仏を終りおのおの帰り行きし｜跡《あと》に、自分のみは｜話好《はなしず》きなれば少しあとになりて立ち出でしに、軒の｜雨落《あまお》ちの石を枕にして｜仰臥《ぎょうが》したる男あり。"
  },
  {
   "jp": "よく見れば見も知らぬ人にて死してあるようなり。",
-  "en": "",
+  "en": "Looking closely, he saw it was someone he had never seen, and the man seemed to be dead.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "月のある夜なればその光にて見るに、膝を立て口を開きてあり。",
-  "en": "",
+  "en": "It was a moonlit night, and by its light he saw that the man had his knees drawn up and his mouth open.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "月のある夜なればその光にて見るに、｜膝《ひざ》を立て口を開きてあり。"
  },
  {
   "jp": "この人大胆者にて足にて揺かして見たれど少しも身じろぎせず。",
-  "en": "",
+  "en": "This old man was a bold one, and he tried shaking him with his foot, but the man did not stir at all.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この人大胆者にて足にて｜揺《うご》かして見たれど少しも身じろぎせず。"
  },
  {
   "jp": "道を妨げて外にせん方もなければ、ついにこれを跨ぎて家に帰りたり。",
-  "en": "",
+  "en": "The man was blocking the path and there was no other way through, so in the end he stepped over him and went home.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "道を｜妨《さまた》げて｜外《ほか》にせん｜方《かた》もなければ、ついにこれを｜跨《また》ぎて家に帰りたり。"
  },
  {
   "jp": "次の朝行きて見ればもちろんその跡方もなく、また誰も外にこれを見たりという人はなかりしかど、その枕にしてありし石の形と在りどころとは昨夜の見覚えの通りなり。",
-  "en": "",
+  "en": "When he went to look the next morning there was of course no trace of him, and no one else said they had seen him, but the shape and position of the stone the man had used as a pillow were just as he remembered them from the night before.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "次の朝行きて見ればもちろんその｜跡方《あとかた》もなく、また誰も｜外《ほか》にこれを見たりという人はなかりしかど、その枕にしてありし石の形と｜在《あ》りどころとは昨夜の｜見覚《みおぼ》えの通りなり。"
  },
  {
   "jp": "この人の曰く、手をかけて見たらばよかりしに、半ば恐ろしければただ足にて触れたるのみなりし故、さらに何もののわざとも思いつかずと。",
-  "en": "",
+  "en": "He said that he wished he had put his hand on the man, but because he was half afraid he had only touched him with his foot, and so he could not even guess what sort of thing had done it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この人の曰く、手をかけて見たらばよかりしに、｜半《なか》ば恐ろしければただ足にて｜触《ふ》れたるのみなりし故、さらに何もののわざとも思いつかずと。"
@@ -596,41 +597,41 @@
  },
  {
   "jp": "同じ人の話に、家に奉公せし山口の長蔵なる者、今も七十余の老翁にて生存す。",
-  "en": "",
+  "en": "By the same man's account, one Chozo of Yamaguchi, who served in his house, is still living, an old man of over seventy.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "かつて夜遊びに出でて遅くかえり来たりしに、主人の家の門は大槌往還に向いて立てるが、この門の前にて浜の方よりくる人に逢えり。",
-  "en": "",
+  "en": "Once Chozo went out visiting at night and came back late; the gate of his master's house faces the Otsuchi road, and in front of this gate he met someone coming from the direction of the coast.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "かつて夜遊びに出でて遅くかえり来たりしに、主人の家の門は｜大槌《おおづち》往還に向いて立てるが、この門の前にて浜の方よりくる人に逢えり。"
  },
  {
   "jp": "雪合羽を着たり。",
-  "en": "",
+  "en": "The person wore a snow cape.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜雪合羽《ゆきがっぱ》を着たり。"
  },
  {
   "jp": "近づきて立ちとまる故、長蔵も怪しみてこれを見たるに、往還を隔てて向側なる畠地の方へすっと反れて行きたり。",
-  "en": "",
+  "en": "It came near and stopped, so Chozo, finding this odd, looked at it, and it swerved smoothly away across the road toward the fields on the opposite side.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "近づきて立ちとまる故、長蔵も怪しみてこれを見たるに、往還を隔てて向側なる畠地の方へすっと｜反《そ》れて行きたり。"
  },
  {
   "jp": "かしこには垣根ありしはずなるにと思いて、よく見れば垣根は正しくあり。",
-  "en": "",
+  "en": "Thinking that there ought to be a hedge there, he looked closely, and the hedge was indeed there.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "かしこには｜垣根《かきね》ありしはずなるにと思いて、よく見れば垣根は｜正《まさ》しくあり。"
  },
  {
   "jp": "急に怖ろしくなりて家の内に飛び込み、主人にこの事を語りしが、のちになりて聞けば、これと同じ時刻に新張村の何某という者、浜よりの帰り途に馬より落ちて死したりとのことなり。",
-  "en": "",
+  "en": "Suddenly frightened, he leapt into the house and told his master; later he heard that at that very hour a certain man of Niibari village had fallen from his horse and died on his way back from the coast.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "急に怖ろしくなりて家の内に飛び込み、主人にこの事を語りしが、のちになりて聞けば、これと同じ時刻に｜新張村《にいばりむら》の何某という者、浜よりの帰り｜途《みち》に馬より落ちて死したりとのことなり。"
@@ -645,78 +646,78 @@
  },
  {
   "jp": "この長蔵の父をもまた長蔵という。",
-  "en": "",
+  "en": "This Chozo's father was also called Chozo.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "代々田尻家の奉公人にて、その妻とともに仕えてありき。",
-  "en": "",
+  "en": "For generations they had been servants of the Tajiri family, and he served there together with his wife.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "若きころ夜遊びに出で、まだ宵のうちに帰り来たり、門の口より入りしに、洞前に立てる人影あり。",
-  "en": "",
+  "en": "When he was young, he went out visiting at night and came back while it was still early in the evening, and as he came in through the gate, there was a figure standing in front of the hora.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "若きころ夜遊びに出で、まだ｜宵《よい》のうちに帰り来たり、｜門《かど》の｜口《くち》より入りしに、｜洞前《ほらまえ》に立てる人影あり。"
  },
  {
   "jp": "懐手をして筒袖の袖口を垂れ、顔は茫としてよく見えず。",
-  "en": "",
+  "en": "Its hands were tucked into its kimono, the cuffs of its narrow sleeves hanging down, and its face was hazy and could not be seen clearly.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜懐手《ふところで》をして｜筒袖《つつそで》の袖口を垂れ、顔は｜茫《ぼう》としてよく見えず。"
  },
  {
   "jp": "妻は名をおつねといえり。",
-  "en": "",
+  "en": "His wife was named Otsune.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "おつねのところへ来たるヨバヒトではないかと思い、つかつかと近よりしに、奥の方へは遁げずして、かえって右手の玄関の方へ寄る故、人を馬鹿にするなと腹立たしくなりて、なお進みたるに、懐手のまま後ずさりして玄関の戸の三寸ばかり明きたるところより、すっと内に入りたり。",
-  "en": "",
+  "en": "Thinking it might be a yobahito come for Otsune, he strode up to it, but instead of fleeing toward the back it moved toward the entrance on the right, so, angry that it should make a fool of him, he pressed on, and it backed away with its hands still in its kimono and slipped smoothly inside through the entrance door, which stood about three sun (about nine centimeters) open.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "おつねのところへ来たるヨバヒトではないかと思い、つかつかと近よりしに、奥の方へは｜遁《に》げずして、かえって右手の玄関の方へ寄る故、人を馬鹿にするなと腹立たしくなりて、なお進みたるに、懐手のまま｜後《あと》ずさりして玄関の戸の三寸ばかり明きたるところより、すっと内に｜入《はい》りたり。"
  },
  {
   "jp": "されど長蔵はなお不思議とも思わず、その戸の隙に手を差し入れて中を探らんとせしに、中の障子は正しく閉してあり。",
-  "en": "",
+  "en": "Even so, Chozo still did not think it strange, and he put his hand into the gap in the door to feel inside, but the paper sliding door within was firmly shut.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "されど長蔵はなお不思議とも思わず、その戸の｜隙《すき》に手を差し入れて中を探らんとせしに、中の｜障子《しょうじ》は｜正《まさ》しく｜閉《とざ》してあり。"
  },
  {
   "jp": "ここに始めて恐ろしくなり、少し引き下らんとして上を見れば、今の男玄関の雲壁にひたとつきて我を見下すごとく、その首は低く垂れてわが頭に触るるばかりにて、その眼の球は尺余も、抜け出でてあるように思われたりという。",
-  "en": "",
+  "en": "Only then did he grow frightened, and as he started to draw back a little and looked up, the man was pressed flat against the kumokabe above the entrance as if looking down at him, its head hanging so low it almost touched his own, and its eyeballs seemed to stick out more than a shaku, so he said.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ここに始めて恐ろしくなり、少し引き下らんとして上を見れば、今の男玄関の｜雲壁《くもかべ》にひたとつきて我を見下すごとく、その首は低く｜垂《た》れてわが頭に触るるばかりにて、その眼の球は尺余も、抜け出でてあるように思われたりという。"
  },
  {
   "jp": "この時はただ恐ろしかりしのみにて何事の前兆にてもあらざりき。",
-  "en": "",
+  "en": "That time it was merely frightening, and it was no omen of anything.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "○ヨバヒトは呼ばい人なるべし。",
-  "en": "",
+  "en": "Note: Yobahito probably means yobai-hito, a night caller.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "女に思いを運ぶ人をかくいう。",
-  "en": "",
+  "en": "Note: The word is used for a man who courts a woman.",
   "para_break": false,
   "kind": "note"
  },
  {
   "jp": "○雲壁はなげしの外側の壁なり。",
-  "en": "",
+  "en": "Note: The kumokabe is the wall outside the nageshi (the beam above the sliding doors).",
   "para_break": true,
   "kind": "note"
  },
@@ -730,81 +731,81 @@
  },
  {
   "jp": "右の話をよく呑みこむためには、田尻氏の家のさまを図にする必要あり。",
-  "en": "",
+  "en": "To understand the above story well, it is necessary to show the plan of the Tajiri house.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "右の話をよく｜呑《の》みこむためには、田尻氏の家のさまを図にする必要あり。"
  },
  {
   "jp": "遠野一郷の家の建てかたはいずれもこれと大同小異なり。",
-  "en": "",
+  "en": "Houses throughout the Tono region are all built in much the same way as this one.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "門はこの家のは北向きなれど、通例は東向きなり。",
-  "en": "",
+  "en": "The gate of this house faces north, but usually gates face east.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "門はこの家のは｜北向《きたむ》きなれど、通例は東向きなり。"
  },
  {
   "jp": "右の図にて厩舎のあるあたりにあるなり。",
-  "en": "",
+  "en": "In the plan on the right it is around where the stable is.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "右の図にて｜厩舎《うまや》のあるあたりにあるなり。"
  },
  {
   "jp": "門のことを城前という。",
-  "en": "",
+  "en": "The gate is called the jomae.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "門のことを｜城前《じょうまえ》という。"
  },
  {
   "jp": "屋敷のめぐりは畠にて、囲墻を設けず。",
-  "en": "",
+  "en": "The grounds are surrounded by fields, and no fence is put up.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜屋敷《やしき》のめぐりは畠にて、｜囲墻《いしょう》を設けず。"
  },
  {
   "jp": "主人の寝室とウチとの間に小さく暗き室あり。",
-  "en": "",
+  "en": "Between the master's bedroom and the uchi there is a small, dark room.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "これを座頭部屋という。",
-  "en": "",
+  "en": "It is called the zato-beya.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "これを｜座頭部屋《ざとうべや》という。"
  },
  {
   "jp": "昔は家に宴会あれば必ず座頭を喚びたり。",
-  "en": "",
+  "en": "In the old days, whenever there was a banquet in the house, blind minstrels (zato) were always sent for.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "昔は家に宴会あれば必ず座頭を｜喚《よ》びたり。"
  },
  {
   "jp": "これを待たせ置く部屋なり。",
-  "en": "",
+  "en": "This is the room where they were kept waiting.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "○この地方を旅行して最も心とまるは家の形の何れもかぎの手なることなり。",
-  "en": "",
+  "en": "Note: What strikes one most when traveling in this region is that every house is built in an L shape.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○この地方を旅行して最も心とまるは家の形の｜何《いず》れもかぎの手なることなり。"
  },
  {
   "jp": "この家などそのよき例なり。",
-  "en": "",
+  "en": "Note: This house is a good example of it.",
   "para_break": false,
   "kind": "note"
  }

@@ -1,10 +1,11 @@
 [
  {
-  "jp": "一一五〜一一九",
-  "en": "Tales 115 to 119",
+  "jp": "昔々と獅子踊の歌",
+  "en": "Old Tales and the Deer Dance Songs",
   "para_break": true,
   "kind": "title",
-  "tts_jp": "第115話から第119話"
+  "tts_jp": "昔々と獅子踊の歌。第115話から第119話。",
+  "tts_en": "Old Tales and the Deer Dance Songs. Tales 115 to 119."
  },
  {
   "jp": "一一五",
@@ -16,27 +17,27 @@
  },
  {
   "jp": "御伽話のことを昔々という。",
-  "en": "",
+  "en": "Fairy tales are called mukashi-mukashi, \"long, long ago.\"",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜御伽話《おとぎばなし》のことを｜昔々《むかしむかし》という。"
  },
  {
   "jp": "ヤマハハの話最も多くあり。",
-  "en": "",
+  "en": "Of these, tales of the Yamahaha are the most numerous.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "ヤマハハは山姥のことなるべし。",
-  "en": "",
+  "en": "Yamahaha must mean yamauba, the mountain hag.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ヤマハハは｜山姥《やまうば》のことなるべし。"
  },
  {
   "jp": "その一つ二つを次に記すべし。",
-  "en": "",
+  "en": "I will set down one or two of them below.",
   "para_break": false,
   "kind": "body"
  },
@@ -50,142 +51,142 @@
  },
  {
   "jp": "昔々あるところにトトとガガとあり。",
-  "en": "",
+  "en": "Long, long ago, in a certain place, there lived a Toto and a Gaga (a father and a mother).",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "娘を一人持てり。",
-  "en": "",
+  "en": "They had one daughter.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "娘を置きて町へ行くとて、誰がきても戸を明けるなと戒しめ、鍵を掛けて出でたり。",
-  "en": "",
+  "en": "Going off to town and leaving the daughter behind, they warned her not to open the door to anyone who came, locked it, and went out.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "娘を置きて町へ行くとて、誰がきても戸を明けるなと戒しめ、｜鍵《かぎ》を掛けて出でたり。"
  },
  {
   "jp": "娘は恐ろしければ一人炉にあたりすくみていたりしに、真昼間に戸を叩きてここを開けと呼ぶ者あり。",
-  "en": "",
+  "en": "The daughter was afraid and sat alone huddled by the hearth, when in broad daylight someone knocked on the door and called to her to open it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "娘は恐ろしければ一人炉にあたりすくみていたりしに、｜真昼間《まひるま》に戸を叩きてここを開けと呼ぶ者あり。"
  },
  {
   "jp": "開かずば蹴破るぞと嚇す故に、是非なく戸を明けたれば入りきたるはヤマハハなり。",
-  "en": "",
+  "en": "It threatened to kick the door in if she did not open it, so she had no choice but to open the door, and the one who came in was the Yamahaha.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "開かずば｜蹴破《けやぶ》るぞと｜嚇《おど》す｜故《ゆえ》に、是非なく戸を明けたれば入りきたるはヤマハハなり。"
  },
  {
   "jp": "炉の横座に蹈みはたかりて火にあたり、飯をたきて食わせよという。",
-  "en": "",
+  "en": "It planted itself with legs spread wide on the yokoza, the head seat at the hearth, warmed itself at the fire, and told her to cook rice and feed it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "炉の｜横座《よこざ》に｜蹈《ふ》みはたかりて火にあたり、飯をたきて食わせよという。"
  },
  {
   "jp": "その言葉に従い膳を支度してヤマハハに食わせ、その間に家を遁げ出したるに、ヤマハハは飯を食い終りて娘を追い来たり、おいおいにその間近く今にも背に手の触るるばかりになりし時、山の蔭にて柴を苅る翁に逢う。",
-  "en": "",
+  "en": "She did as it said, laid out a tray and fed the Yamahaha, and meanwhile fled the house; but the Yamahaha finished eating and came after her, drawing closer little by little, and just when its hand was about to touch her back, she came upon an old man cutting brushwood in the shadow of a mountain.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その言葉に従い｜膳《ぜん》を支度してヤマハハに食わせ、その間に家を遁げ出したるに、ヤマハハは飯を食い終りて娘を追い来たり、おいおいにその｜間《あいだ》近く今にも｜背《せな》に手の｜触《ふ》るるばかりになりし時、山の｜蔭《かげ》にて｜柴《しば》を苅る翁に逢う。"
  },
  {
   "jp": "おれはヤマハハにぼっかけられてあるなり、隠してくれよと頼み、苅り置きたる柴の中に隠れたり。",
-  "en": "",
+  "en": "\"The Yamahaha is chasing me; hide me,\" she begged, and she hid in the brushwood he had cut and piled.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "おれはヤマハハにぼっかけられてあるなり、｜隠《かく》してくれよと頼み、苅り置きたる柴の中に隠れたり。"
  },
  {
   "jp": "ヤマハハ尋ね来たりて、どこに隠れたかと柴の束をのけんとして柴を抱えたるまま山より滑り落ちたり。",
-  "en": "",
+  "en": "The Yamahaha came searching and, asking where she had hidden, tried to pull aside the bundles of brushwood, but slid down the mountain still clutching the brushwood.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ヤマハハ尋ね来たりて、どこに隠れたかと柴の｜束《たば》をのけんとして柴を｜抱《かか》えたるまま山より｜滑《すべ》り落ちたり。"
  },
  {
   "jp": "その隙にここを遁れてまた萱を苅る翁に逢う。",
-  "en": "",
+  "en": "In that moment she escaped from there, and next she came upon an old man cutting kaya grass.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その｜隙《ひま》にここを｜遁《のが》れてまた｜萱《かや》を苅る翁に逢う。"
  },
  {
   "jp": "おれはヤマハハにぼっかけられてあるなり、隠してくれよと頼み、苅り置きたる萱の中に隠れたり。",
-  "en": "",
+  "en": "\"The Yamahaha is chasing me; hide me,\" she begged, and she hid in the kaya he had cut and piled.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "ヤマハハはまた尋ね来たりて、どこに隠れたかと萱の束をのけんとして、萱を抱えたるまま山より滑り落ちたり。",
-  "en": "",
+  "en": "The Yamahaha came searching again and, asking where she had hidden, tried to pull aside the bundles of kaya, but slid down the mountain still clutching the kaya.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "その隙にまたここを遁れ出でて大きなる沼の岸に出でたり。",
-  "en": "",
+  "en": "In that moment she escaped from there again and came out on the shore of a large marsh.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "これよりは行くべき方もなければ、沼の岸の大木の梢に昇りいたり。",
-  "en": "",
+  "en": "Since there was nowhere further to go, she climbed to the top of a great tree on the shore of the marsh.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "これよりは行くべき｜方《かた》もなければ、沼の岸の大木の梢に｜昇《のぼ》りいたり。"
  },
  {
   "jp": "ヤマハハはどけえ行ったとて遁がすものかとて、沼の水に娘の影の映れるを見てすぐに沼の中に飛び入りたり。",
-  "en": "",
+  "en": "\"Where'd she go? I won't let her get away,\" said the Yamahaha, and seeing the girl's reflection in the water of the marsh, it at once leaped into the marsh.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ヤマハハはどけえ行ったとて｜遁《の》がすものかとて、沼の水に娘の影の｜映《うつ》れるを見てすぐに沼の中に飛び入りたり。"
  },
  {
   "jp": "この間に再び此所を走り出で、一つの笹小屋のあるを見つけ、中に入りて見れば若き女いたり。",
-  "en": "",
+  "en": "Meanwhile she ran from there once more and found a hut of bamboo grass, and when she went in and looked, there was a young woman inside.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この間に再び此所を走り出で、一つの｜笹小屋《ささごや》のあるを見つけ、中に入りて見れば若き女いたり。"
  },
  {
   "jp": "此にも同じことを告げて石の唐櫃のありし中へ隠してもらいたるところへ、ヤマハハまた飛び来たり娘のありかを問えども隠して知らずと答えたれば、いんね来ぬはずはない、人くさい香がするものという。",
-  "en": "",
+  "en": "She told her the same thing too and was hidden inside a stone chest (karaudo); just then the Yamahaha came flying in again and asked where the girl was, but the woman kept her hidden and answered that she did not know, and the Yamahaha said, \"No, she must have come here; there's a smell of people.\"",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "此にも同じことを告げて石の｜唐櫃《からうど》のありし中へ隠してもらいたるところへ、ヤマハハまた飛び来たり娘のありかを問えども隠して知らずと答えたれば、いんね来ぬはずはない、人くさい香がするものという。"
  },
  {
   "jp": "それは今雀を炙って食った故なるべしと言えば、ヤマハハも納得してそんなら少し寝ん、石のからうどの中にしようか、木のからうどの中がよいか、石はつめたし木のからうどの中にと言いて、木の唐櫃の中に入りて寝たり。",
-  "en": "",
+  "en": "When the woman said, \"That must be because I just roasted a sparrow and ate it,\" the Yamahaha was satisfied and said, \"Then I'll sleep a little; shall I sleep in the stone karaudo, or is the wooden karaudo better? The stone is cold, so the wooden karaudo,\" and it got into the wooden chest and went to sleep.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "それは今｜雀《すずめ》を｜炙《あぶ》って食った｜故《ゆえ》なるべしと言えば、ヤマハハも｜納得《なっとく》してそんなら少し｜寝《ね》ん、石のからうどの中にしようか、木のからうどの中がよいか、石はつめたし木のからうどの中にと言いて、木の唐櫃の中に入りて寝たり。"
  },
  {
   "jp": "家の女はこれに鍵を下し、娘を石のからうどより連れ出し、おれもヤマハハに連れて来られたる者なればともどもにこれを殺して里へ帰らんとて、錐を紅く焼きて木の唐櫃の中に差し通したるに、ヤマハハはかくとも知らず、ただ二十日鼠がきたと言えり。",
-  "en": "",
+  "en": "The woman of the house locked it, brought the girl out of the stone chest, and said, \"I too am one the Yamahaha brought here, so let us kill it together and go home to the village\"; she heated a gimlet red-hot and drove it through into the wooden chest, but the Yamahaha, not knowing what it was, only said, \"A mouse has come.\"",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "家の女はこれに｜鍵《かぎ》を｜下《おろ》し、娘を石のからうどより連れ出し、おれもヤマハハに連れて来られたる者なればともどもにこれを殺して里へ帰らんとて、｜錐《きり》を｜紅《あか》く焼きて木の唐櫃の中に差し通したるに、ヤマハハはかくとも知らず、ただ｜二十日鼠《はつかねずみ》がきたと言えり。"
  },
  {
   "jp": "それより湯を煮立てて焼錐の穴より注ぎ込みて、ついにそのヤマハハを殺し二人ともに親々の家に帰りたり。",
-  "en": "",
+  "en": "Then they boiled water and poured it in through the holes made by the hot gimlet, and at last they killed the Yamahaha, and the two of them returned to their parents' homes.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "それより湯を｜煮立《にた》てて｜焼錐《やききり》の穴より｜注《そそ》ぎ込みて、ついにそのヤマハハを殺し二人ともに親々の家に帰りたり。"
  },
  {
   "jp": "昔々の話の終りはいずれもコレデドンドハレという語をもって結ぶなり。",
-  "en": "",
+  "en": "Every mukashi-mukashi tale ends with the words \"Kore de dondo hare.\"",
   "para_break": false,
   "kind": "body"
  },
@@ -199,69 +200,69 @@
  },
  {
   "jp": "昔々これもあるところにトトとガガと、娘の嫁に行く支度を買いに町へ出で行くとて戸を鎖し、誰がきても明けるなよ、はアと答えたれば出でたり。",
-  "en": "",
+  "en": "Long, long ago, in a certain place again, there were a Toto and a Gaga who, going out to town to buy things for their daughter's wedding, shut the door and said, \"Don't open it to anyone who comes\"; she answered, \"Yes,\" and they went out.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "昔々これもあるところにトトとガガと、娘の嫁に行く支度を買いに町へ出で行くとて戸を｜鎖《とざ》し、誰がきても明けるなよ、はアと答えたれば出でたり。"
  },
  {
   "jp": "昼のころヤマハハ来たりて娘を取りて食い、娘の皮を被り娘になりておる。",
-  "en": "",
+  "en": "Around noon the Yamahaha came, seized the daughter and ate her, and putting on the daughter's skin, became the daughter.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "昼のころヤマハハ来たりて娘を取りて食い、娘の皮を｜被《かぶ》り娘になりておる。"
  },
  {
   "jp": "夕方二人の親帰りて、おりこひめこ居たかと門の口より呼べば、あ、いたます、早かったなしと答え、二親は買い来たりしいろいろの支度の物を見せて娘の悦ぶ顔を見たり。",
-  "en": "",
+  "en": "In the evening the two parents came home and called from the gate, \"Oriko-himeko, are you there?\" and she answered, \"Oh, I'm here; you're back early,\" and the parents showed her the many wedding things they had bought and watched her happy face.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "夕方二人の親帰りて、おりこひめこ居たかと門の口より呼べば、あ、いたます、早かったなしと答え、｜二親《ふたおや》は買い来たりしいろいろの支度の物を見せて娘の｜悦《よろこ》ぶ顔を見たり。"
  },
  {
   "jp": "次の日夜の明けたる時、家の鶏羽ばたきして、糠屋の隅ッ子見ろじゃ、けけろと啼く。",
-  "en": "",
+  "en": "The next day, when night broke, the household cock flapped its wings and crowed, \"Look in the corner of the nukaya, kekero.\"",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "次の日｜夜《よ》の明けたる時、家の鶏｜羽《は》ばたきして、｜糠屋《ぬかや》の｜隅《すみ》ッ｜子《こ》見ろじゃ、けけろと｜啼《な》く。"
  },
  {
   "jp": "はて常に変りたる鶏の啼きようかなと二親は思いたり。",
-  "en": "",
+  "en": "\"Well now, the cock is crowing differently from usual,\" the parents thought.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "はて｜常《つね》に変りたる鶏の啼きようかなと｜二親《ふたおや》は思いたり。"
  },
  {
   "jp": "それより花嫁を送り出すとてヤマハハのおりこひめこを馬に載せ、今や引き出さんとするときまた鶏啼く。",
-  "en": "",
+  "en": "Then, to send off the bride, they set the Yamahaha's Oriko-himeko on a horse, and just as they were about to lead it out, the cock crowed again.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "その声は、おりこひめこを載せなえでヤマハハのせた、けけろと聞ゆ。",
-  "en": "",
+  "en": "Its voice sounded like this: \"They didn't put Oriko-himeko on, they put the Yamahaha on, kekero.\"",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その声は、おりこひめこを載せなえでヤマハハのせた、けけろと｜聞《きこ》ゆ。"
  },
  {
   "jp": "これを繰り返して歌いしかば、二親も始めて心づき、ヤマハハを馬より引き下して殺したり。",
-  "en": "",
+  "en": "Because it sang this over and over, the parents at last understood, pulled the Yamahaha down from the horse, and killed it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "これを繰り返して歌いしかば、二親も始めて心づき、ヤマハハを馬より引き｜下《おろ》して殺したり。"
  },
  {
   "jp": "それより糠屋の隅を見に行きしに娘の骨あまた有りたり。",
-  "en": "",
+  "en": "Then they went to look in the corner of the nukaya and found many of the daughter's bones there.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "それより糠屋の隅を見に行きしに娘の骨あまた｜有《あ》りたり。"
  },
  {
   "jp": "○糠屋は物おきなり。",
-  "en": "",
+  "en": "Note: The nukaya is a storage shed.",
   "para_break": true,
   "kind": "note"
  },
@@ -275,41 +276,41 @@
  },
  {
   "jp": "紅皿欠皿の話も遠野郷に行なわる。",
-  "en": "",
+  "en": "The tale of Benizara and Kakezara (Crimson Dish and Broken Dish) is also told in the Tono region.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜紅皿欠皿《べにざらかけざら》の話も遠野郷に｜行《おこ》なわる。"
  },
  {
   "jp": "ただ欠皿の方はその名をヌカボという。",
-  "en": "",
+  "en": "Only, here Kakezara is called Nukabo.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "ヌカボは空穂のことなり。",
-  "en": "",
+  "en": "Nukabo means utsubo, a quiver.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ヌカボは｜空穂《うつぼ》のことなり。"
  },
  {
   "jp": "継母に悪まれたれど神の恵ありて、ついに長者の妻となるという話なり。",
-  "en": "",
+  "en": "It is the tale of a girl who was hated by her stepmother but, by the grace of the gods, at last became the wife of a rich man.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜継母《ままはは》に｜悪《にく》まれたれど神の｜恵《めぐみ》ありて、ついに長者の妻となるという話なり。"
  },
  {
   "jp": "エピソードにはいろいろの美しき絵様あり。",
-  "en": "",
+  "en": "Its episodes have many beautiful scenes.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "エピソードにはいろいろの美しき｜絵様《えよう》あり。"
  },
  {
   "jp": "折あらば詳しく書き記すべし。",
-  "en": "",
+  "en": "When I have the chance, I will write it down in detail.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜折《おり》あらば詳しく書き記すべし。"
@@ -324,652 +325,652 @@
  },
  {
   "jp": "遠野郷の獅子踊に古くより用いたる歌の曲あり。",
-  "en": "",
+  "en": "For the shishi-odori (the deer dance) of the Tono region there are songs that have been used since old times.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "遠野郷の｜獅子踊《ししおどり》に古くより用いたる歌の曲あり。"
  },
  {
   "jp": "村により人によりて少しずつの相異あれど、自分の聞きたるは次のごとし。",
-  "en": "",
+  "en": "They differ a little from village to village and from person to person, but the version I heard is as follows.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "百年あまり以前の筆写なり。",
-  "en": "",
+  "en": "It is a manuscript copied more than a hundred years ago.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "○獅子踊はさまでこの地方に古きものにあらず。",
-  "en": "",
+  "en": "Note: The shishi-odori is not so very old in this region.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "中代これを輸入せしものなることを人よく知れり。",
-  "en": "",
+  "en": "Note: People well know that it was brought in from outside in the middle ages.",
   "para_break": false,
   "kind": "note"
  },
  {
   "jp": "橋ほめ",
-  "en": "",
+  "en": "Praise of the Bridge (Hashi-home)",
   "para_break": true,
   "kind": "subhead"
  },
  {
   "jp": "一　まゐり来て此橋を見申せや、いかなもをざは蹈みそめたやら、わだるがくかいざるもの",
-  "en": "",
+  "en": "Having come here, look upon this bridge; what bold man first set foot on it, I wonder; a thing to cross, gakukaizaru mono.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　まゐり来て｜此《この》橋を｜見申《みもう》せや、いかなもをざは｜蹈《ふ》みそめたやら、わだるがくかいざるもの"
  },
  {
   "jp": "一　此御馬場を見申せや、杉原七里大門まで",
-  "en": "",
+  "en": "Look upon this honored riding ground, seven ri of cedar groves up to the great gate.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　｜此御馬場《このおんばば》を見申せや、｜杉原七里大門《すぎはらななりおおもん》まで"
  },
  {
   "jp": "門ほめ",
-  "en": "",
+  "en": "Praise of the Gate (Kado-home)",
   "para_break": true,
   "kind": "subhead",
   "jp_ruby": "｜門《かど》ほめ"
  },
  {
   "jp": "一　まゐり来て此もんを見申せや、ひの木さわらで門立てゝ、是ぞ目出たい白かねの門",
-  "en": "",
+  "en": "Having come here, look upon this gate; built of hinoki and sawara cypress, this is the auspicious gate of silver.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　まゐり来て｜此《この》もんを見申せや、ひの木さわらで｜門立《かどた》てゝ、｜是《これ》ぞ｜目出《めで》たい白かねの門"
  },
  {
   "jp": "一　門の戸びらおすひらき見申せや、あらの御せだい",
-  "en": "",
+  "en": "Push open the doors of the gate and look; ah, the honored household (o-setai).",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　｜門《もん》の戸びらおすひらき見申せや、あらの御せだい"
  },
  {
   "jp": "一　まゐり来てこの御本堂を見申せや、いかな大工は建てたやら",
-  "en": "",
+  "en": "Having come here, look upon this main hall; what carpenter built it, I wonder.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　まゐり来てこの御本堂を見申せや、いかな｜大工《だいく》は建てたやら"
  },
  {
   "jp": "一　建てた御人は御手とから、むかしひたのたくみの立てた寺也",
-  "en": "",
+  "en": "The one who built it did fine work (o-te tokara); it is a temple raised long ago by the master craftsman of Hida.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　建てた｜御人《おひと》は御手とから、むかしひたのたくみの立てた寺｜也《なり》"
  },
  {
   "jp": "小島ぶし",
-  "en": "",
+  "en": "Kojima Song (Kojima-bushi)",
   "para_break": true,
   "kind": "subhead"
  },
  {
   "jp": "一　小島ではひの木さわらで門立てゝ、是ぞ目出たい白金の門",
-  "en": "",
+  "en": "At Kojima, a gate built of hinoki and sawara cypress; this is the auspicious gate of silver.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　小島ではひの木さわらで｜門立《かどた》てゝ、是ぞ目出たい｜白金《しろかね》の門"
  },
  {
   "jp": "一　白金の門戸びらおすひらき見申せや、あらの御せだい",
-  "en": "",
+  "en": "Push open the doors of the silver gate and look; ah, the honored household (o-setai).",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　白金の門戸びらおすひらき見申せや、あらの｜御《お》せだい"
  },
  {
   "jp": "一　八つ棟ぢくりにひわだぶきの、上におひたるから松",
-  "en": "",
+  "en": "Built with eight ridges and roofed with cypress bark, and above it grows a larch.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　八つ｜棟《むね》ぢくりにひわだぶきの、｜上《かみ》におひたるから松"
  },
  {
   "jp": "一　から松のみぎり左に涌くいぢみ、汲めども呑めどもつきひざるもの",
-  "en": "",
+  "en": "To the right and left of the larch a spring wells up, a thing that never runs dry however much one draws and drinks.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　から松のみぎり左に｜涌《わ》くいぢみ、汲めども｜呑《の》めどもつきひざるもの"
  },
  {
   "jp": "一　あさ日さすよう日かゞやく大寺也、さくら色のちごは百人",
-  "en": "",
+  "en": "It is a great temple where the morning sun strikes and the evening sun shines; a hundred temple boys (chigo) in the color of cherry blossoms.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　あさ日さすよう日かゞやく｜大寺《おおてら》也、さくら色のちごは百人"
  },
  {
   "jp": "一　天からおづるちよ硯水、まつて立たれる",
-  "en": "",
+  "en": "Inkstone water of a thousand ages falling from heaven, matsute tatareru.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　天からおづるちよ｜硯水《すずりみず》、まつて立たれる"
  },
  {
   "jp": "馬屋ほめ",
-  "en": "",
+  "en": "Praise of the Stable (Maya-home)",
   "para_break": true,
   "kind": "subhead",
   "jp_ruby": "｜馬屋《まや》ほめ"
  },
  {
   "jp": "一　まゐり来てこの御台所見申せや、め釜を釜に釜は十六",
-  "en": "",
+  "en": "Having come here, look upon this honored kitchen; female kettles and kettles, the kettles number sixteen.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　まゐり来てこの｜御台所《みだいどころ》見申せや、め｜釜《がま》を釜に釜は十六"
  },
  {
   "jp": "一　十六の釜で御代たく時は、四十八の馬で朝草苅る",
-  "en": "",
+  "en": "When the rice is cooked in the sixteen kettles, forty-eight horses cut the morning grass.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　十六の釜で｜御代《ごよ》たく時は、四十八の馬で朝草｜苅《か》る"
  },
  {
   "jp": "一　其馬で朝草にききやう小萱を苅りまぜて、花でかゞやく馬屋なり",
-  "en": "",
+  "en": "With those horses they cut the morning grass, mixing in bellflowers and young kaya; it is a stable shining with flowers.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　｜其《その》馬で朝草にききやう｜小萱《こがや》を苅りまぜて、花でかゞやく馬屋なり"
  },
  {
   "jp": "一　かゞやく中のかげ駒は、せたいあがれを足がきする",
-  "en": "",
+  "en": "Amid the shining, the bay colt paws the ground: setai agare (may the household rise).",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　かゞやく中のかげ｜駒《こま》は、せたいあがれを｜足《あ》がきする"
  },
  {
   "jp": "一　此庭に歌のぞうじはありと聞く、あしびながらも心はづかし",
-  "en": "",
+  "en": "In this yard, I hear, there are masters of song; though we play, our hearts are abashed.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "一　われ／＼はきによならひしけふあすぶ、そつ事ごめんなり",
-  "en": "",
+  "en": "We learned only yesterday and perform today; pardon our clumsiness.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "一　しやうぢ申せや限なし、一礼申して立てや友だつ",
-  "en": "",
+  "en": "Shoji mose ya, there is no end to it; give one bow and rise, friends.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　しやうぢ申せや｜限《かぎり》なし、一礼申して立てや友だつ"
  },
  {
   "jp": "桝形ほめ",
-  "en": "",
+  "en": "Praise of the Square Court (Masugata-home)",
   "para_break": true,
   "kind": "subhead"
  },
  {
   "jp": "一　まゐり来てこの桝を見申せや、四方四角桝形の庭也",
-  "en": "",
+  "en": "Having come here, look upon this masu; it is a court square on all four sides, shaped like a measuring box.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　まゐり来てこの｜桝《ます》を見申せや、四方四角桝形の庭也"
  },
  {
   "jp": "一　まゐり来て此宿を見申せや、人のなさげの宿と申",
-  "en": "",
+  "en": "Having come here, look upon this inn; it is called an inn of human kindness.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　まゐり来て此｜宿《やど》を見申せや、人のなさげの宿と｜申《もうす》"
  },
  {
   "jp": "町ほめ",
-  "en": "",
+  "en": "Praise of the Town (Machi-home)",
   "para_break": true,
   "kind": "subhead"
  },
  {
   "jp": "一　参り来て此お町を見申せや、竪町十五里横七里、△△出羽にまよおな友たつ",
-  "en": "",
+  "en": "Having come here, look upon this town; fifteen ri lengthwise and seven across; △△ Dewa, do not lose your way, friends.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　｜参《まい》り来て此お町を見申せや、｜竪町《たてまち》十五里横七里、△△出羽にまよおな友たつ"
  },
  {
   "jp": "○出羽の字もじつは不明なり。",
-  "en": "",
+  "en": "Note: Even the characters for Dewa are in fact unclear.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "けんだんほめ",
-  "en": "",
+  "en": "Praise of the Kendan (Kendan-home)",
   "para_break": true,
   "kind": "subhead"
  },
  {
   "jp": "一　まゐり来てこのけんだん様を見申せや、御町間中にはたを立前",
-  "en": "",
+  "en": "Having come here, look upon the honored Kendan; in the very middle of the town a banner is raised.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　まゐり来てこのけんだん｜様《さま》を見申せや、｜御町間中《おんまちまなか》にはたを｜立前《たてまえ》"
  },
  {
   "jp": "一　まいは立町油町",
-  "en": "",
+  "en": "Mai wa Tatemachi and Aburamachi.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　まいは｜立町油町《たてまちあぶらまち》"
  },
  {
   "jp": "一　けんだん殿は二かい座敷に昼寝すて、銭を枕に金の手遊",
-  "en": "",
+  "en": "Lord Kendan naps in his upstairs parlor, with coins for a pillow and gold for playthings.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　けんだん殿は二かい座敷に昼寝すて、｜銭《ぜに》を枕に金の｜手遊《てあそび》"
  },
  {
   "jp": "一　参り来てこの御札見申せば、おすがいろぢきあるまじき札",
-  "en": "",
+  "en": "Having come here and looked upon this honored placard: a placard that says osugairo jiki shall not be.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　参り来てこの御｜札《ふだ》見申せば、おすがいろぢきあるまじき札"
  },
  {
   "jp": "一　高き処は城と申し、ひくき処は城下と申す也",
-  "en": "",
+  "en": "The high place is called the castle, and the low place is called the castle town.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　高き｜処《ところ》は｜城《しろ》と申し、ひくき処は｜城下《しょうか》と申す也"
  },
  {
   "jp": "橋ほめ",
-  "en": "",
+  "en": "Praise of the Bridge",
   "para_break": true,
   "kind": "subhead"
  },
  {
   "jp": "一　まゐり来てこの橋を見申せば、こ金の辻に白金のはし",
-  "en": "",
+  "en": "Having come here and looked upon this bridge: at a crossroads of gold, a bridge of silver.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　まゐり来てこの橋を見申せば、こ｜金《がね》の｜辻《つじ》に白金のはし"
  },
  {
   "jp": "上ほめ",
-  "en": "",
+  "en": "Praise of the Above (Kami-home)",
   "para_break": true,
   "kind": "subhead"
  },
  {
   "jp": "一　まゐり来てこの御堂見申せや、四方四面くさび一本",
-  "en": "",
+  "en": "Having come here, look upon this honored hall; square on all four sides, held with a single wedge.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　まゐり来てこの｜御堂《おどう》見申せや、四方四面くさび一本"
  },
  {
   "jp": "一　扇とりすゞ取り、上さ参らばりそうある物",
-  "en": "",
+  "en": "Taking a fan, taking a suzu, if you go up to worship above, there is risou to be had.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　｜扇《おうぎ》とりすゞ取り、｜上《かみ》さ参らばりそうある物"
  },
  {
   "jp": "○すゞは数珠、りそうは利生か。",
-  "en": "",
+  "en": "Note: Suzu is juzu, prayer beads; risou is perhaps rissho, divine favor.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○すゞは｜数珠《じゅず》、りそうは利生か。"
  },
  {
   "jp": "家ほめ",
-  "en": "",
+  "en": "Praise of the House (Ie-home)",
   "para_break": true,
   "kind": "subhead"
  },
  {
   "jp": "一　こりばすらに小金のたる木に、水のせ懸るぐしになみたち",
-  "en": "",
+  "en": "Koribashira and rafters of gold; on the ridge (gushi) where the water is set, waves rise.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　こりばすらに｜小金《こがね》のたる木に、水のせ｜懸《がく》るぐしになみたち"
  },
  {
   "jp": "○こりばすら文字不分明。",
-  "en": "",
+  "en": "Note: The characters for koribashira are not clear.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "浪合",
-  "en": "",
+  "en": "Meeting of the Waves (Namiai)",
   "para_break": true,
   "kind": "subhead",
   "jp_ruby": "｜浪合《なみあい》"
  },
  {
   "jp": "一　此庭に歌の上ずはありと聞く、歌へながらも心はづかし",
-  "en": "",
+  "en": "In this yard, I hear, there are masters of song; though we sing, our hearts are abashed.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　此庭に歌の｜上《じょう》ずはありと聞く、歌へながらも心はづかし"
  },
  {
   "jp": "一　おんげんべりこおらいべり、山と花ござ是の御庭へさらゝすかれ",
-  "en": "",
+  "en": "Ongen-beri and korai-beri, mountains and flowered mats, spread out smoothly in this honored yard.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　おんげんべりこおらいべり、山と花ござ｜是《こ》の御庭へさらゝすかれ"
  },
  {
   "jp": "○雲繝縁、高麗縁なり。",
-  "en": "",
+  "en": "Note: These are ungen-beri and korai-beri.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "一　まぎゑの台に玉のさかすきよりすゑて、是の御庭へ直し置く",
-  "en": "",
+  "en": "On a stand of maki-e lacquer, jeweled sake cups are chosen and set, and placed in this honored yard.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "一　十七はちやうすひやけ御手にもぢをすやく廻や御庭かゝやく",
-  "en": "",
+  "en": "The girl of seventeen, chosu hiyake, mojiwo suyaku in her hand, passes it round, and the honored yard shines.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　十七はちやうすひやけ｜御手《おて》にもぢをすやく｜廻《まわし》や御庭かゝやく"
  },
  {
   "jp": "一　この御酒一つ引受たもるなら、命長くじめうさかよる",
-  "en": "",
+  "en": "If you will accept this one cup of sake, your life will be long, and jimyo sakayoru.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　この｜御酒《ごしゅ》一つ｜引受《ひきうけ》たもるなら、命長くじめうさかよる"
  },
  {
   "jp": "一　さかなには鯛もすゞきもござれ共、おどにきこいしからのかるうめ",
-  "en": "",
+  "en": "For the side dish there are sea bream and sea bass, but there is also the famed karu-ume of Kara.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　さかなには｜鯛《たい》もすゞきもござれ｜共《ども》、おどにきこいしからのかるうめ"
  },
  {
   "jp": "一　正ぢ申や限なし、一礼申て立や友たつ、京",
-  "en": "",
+  "en": "Shoji mose ya, there is no end to it; give one bow and rise, friends. Miyako.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　｜正《しよう》ぢ申や限なし、一礼申て立や友たつ、｜京《みやこ》"
  },
  {
   "jp": "柱懸り",
-  "en": "",
+  "en": "Pillar Dance (Hashira-gakari)",
   "para_break": true,
   "kind": "subhead"
  },
  {
   "jp": "一　仲だぢ入れよや仲入れろ、仲たづなけれや庭はすんげない〻",
-  "en": "",
+  "en": "Put in a go-between, put one in; without a go-between the yard is dull.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "一　すかの子は生れておりれや山めぐる、我等も廻る庭めぐる〻",
-  "en": "",
+  "en": "The suka no ko, once born and come down, roams the mountains; we too go round, round the yard.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　すかの子は生れておりれや山めぐる、我等も｜廻《まわ》る庭めぐる〻"
  },
  {
   "jp": "○すかの子は鹿の子なり。",
-  "en": "",
+  "en": "Note: Suka no ko is shika no ko, a fawn.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "遠野の獅子踊の面は鹿のようなり。",
-  "en": "",
+  "en": "Note: The masks of the Tono shishi-odori look like deer.",
   "para_break": false,
   "kind": "note"
  },
  {
   "jp": "一　これの御庭におい柱の立つときは、ちのみがき若くなるもの〻",
-  "en": "",
+  "en": "When the oi-bashira pillar stands in this honored yard, it is a thing that makes the chinomigaki young.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "○ちのみがきは鹿の角磨きなるべし。",
-  "en": "",
+  "en": "Note: Chinomigaki must be tsuno-migaki, the polishing of antlers.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○ちのみがきは鹿の｜角磨《つのみが》きなるべし。"
  },
  {
   "jp": "一　松島の松をそだてゝ見どすれば、松にからするちたのえせもの〻",
-  "en": "",
+  "en": "When I raise the pine of Matsushima and look at it, the chita twining on the pine is a worthless thing.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "○ちたは蔦。",
-  "en": "",
+  "en": "Note: Chita is tsuta, ivy.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○ちたは｜蔦《つた》。"
  },
  {
   "jp": "一　松島の松にからまるちたの葉も、えんが無れやぶろりふぐれる〻",
-  "en": "",
+  "en": "Even the leaves of chita twining on the pine of Matsushima, if there is no bond between them, come loose and fall away.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　松島の松にからまるちたの葉も、えんが｜無《なけ》れやぶろりふぐれる〻"
  },
  {
   "jp": "一　京で九貫のから絵のびよぼ、三よへにさらりたてまはす",
-  "en": "",
+  "en": "A folding screen of Chinese paintings bought in Kyoto for nine kan, stood round lightly in miyohe.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "○びよぼは屏風なり。",
-  "en": "",
+  "en": "Note: Biyobo is byobu, a folding screen.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○びよぼは｜屏風《びょうぶ》なり。"
  },
  {
   "jp": "三よへは三四重か、この歌最もおもしろし。",
-  "en": "",
+  "en": "Note: Miyohe may be three or four folds; this song is the most delightful of all.",
   "para_break": false,
   "kind": "note"
  },
  {
   "jp": "めず〻ぐり",
-  "en": "",
+  "en": "Choosing a Mate (Mezusuguri)",
   "para_break": true,
   "kind": "subhead"
  },
  {
   "jp": "一　仲たぢ入れろや仲入れろ、仲立なけれや庭すんげなえ〻",
-  "en": "",
+  "en": "Put in a go-between, put one in; without a go-between the yard is dull.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "○めず〻ぐりは鹿の妻択びなるべし。",
-  "en": "",
+  "en": "Note: Mezusuguri must mean the deer's choosing of a mate.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○めず〻ぐりは鹿の｜妻択《つまえら》びなるべし。"
  },
  {
   "jp": "一　鹿の子は生れおりれや山廻る、我らもめぐる庭を廻るな〻",
-  "en": "",
+  "en": "The fawn, once born and come down, roams the mountains; we too go round, go round the yard.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "一　女鹿たづねていかんとして白山の御山かすみかゝる〻",
-  "en": "",
+  "en": "As I set out to seek the doe, mist hangs over the honored mountain of Hakusan.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　｜女鹿《めじか》たづねていかんとして｜白山《はくさん》の御山かすみかゝる〻"
  },
  {
   "jp": "○して、字は〆てとあり。",
-  "en": "",
+  "en": "Note: For shite, the characters in the text read shimete.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○して、字は｜〆《しめ》てとあり。"
  },
  {
   "jp": "不明",
-  "en": "",
+  "en": "Note: Unclear.",
   "para_break": false,
   "kind": "note"
  },
  {
   "jp": "一　うるすやな風はかすみを吹き払て、今こそ女鹿あけてたちねる〻",
-  "en": "",
+  "en": "Urusuyana, the wind blows the mist away, and now at last I seek the doe in the open.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "○うるすやなは嬉しやななり。",
-  "en": "",
+  "en": "Note: Urusuyana is ureshiya na, how glad I am.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○うるすやなは｜嬉《うれ》しやななり。"
  },
  {
   "jp": "一　何と女鹿はかくれてもひと村すゝきあけてたつねる〻",
-  "en": "",
+  "en": "However the doe may hide, I part a clump of susuki grass and seek her out.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "一　笹のこのはの女鹿子は、何とかくてもおひき出さる",
-  "en": "",
+  "en": "The doe among the leaves of the bamboo grass, however she hides, will be drawn out.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　｜笹《ささ》のこのはの｜女鹿子《めじし》は、何とかくてもおひき出さる"
  },
  {
   "jp": "一　女鹿大鹿ふりを見ろ、鹿の心みやこなるもの〻",
-  "en": "",
+  "en": "Look at the bearing of doe and stag; the heart of the deer is a courtly thing.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "一　奥のみ山の大鹿はことすはじめておどりでき候〻",
-  "en": "",
+  "en": "The great stag of the deep mountains has learned to dance for the first time this year.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　奥のみ山の大鹿はことすはじめておどりでき｜候《そろそろ》〻"
  },
  {
   "jp": "一　女鹿とらてあうがれて心ぢくすくをろ鹿かな〻",
-  "en": "",
+  "en": "His doe taken from him, longing for her, the stag is jikusuku at heart.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "一　松島の松をそだてゝ見とすれば松にからまるちたのえせもの〻",
-  "en": "",
+  "en": "When I raise the pine of Matsushima and look at it, the chita twining on the pine is a worthless thing.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "一　松島の松にからまるちたの葉も、えんがなけれやぞろりふぐれる〻",
-  "en": "",
+  "en": "Even the leaves of chita twining on the pine of Matsushima, if there is no bond between them, come loose and fall away.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "一　沖のと中の浜す鳥、ゆらりこがれるそろりたつ物〻",
-  "en": "",
+  "en": "The shore bird of the offing, a thing that sways, yearning, and softly takes flight.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　沖のと｜中《ちゅう》の浜す鳥、ゆらりこがれるそろりたつ物〻"
  },
  {
   "jp": "なげくさ",
-  "en": "",
+  "en": "Nagekusa",
   "para_break": true,
   "kind": "subhead"
  },
  {
   "jp": "一　なげくさを如何御人は御出あつた、出た御人は心ありがたい",
-  "en": "",
+  "en": "What noble person has come out to the nagekusa? The one who came is kind at heart.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　なげくさを｜如何《いかな》｜御人《おひと》は｜御出《おいで》あつた、出た御人は心ありがたい"
  },
  {
   "jp": "一　この代を如何な大工は御指しあた、四つ角て宝遊ばし〻",
-  "en": "",
+  "en": "What carpenter laid out this world? With its four corners, may treasure play here.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　この｜代《よ》を｜如何《いか》な大工は御｜指《さ》しあた、四つ｜角《かど》て宝遊ばし〻"
  },
  {
   "jp": "一　この御酒を如何な御酒だと思し召す、おどに聞いしが〻菊の酒〻",
-  "en": "",
+  "en": "What sake do you take this sake to be? It is the famed chrysanthemum wine.",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　この御酒を如何な御酒だと｜思《おぼ》し｜召《め》す、おどに聞いしが〻菊の酒〻"
  },
  {
   "jp": "一　此銭を如何な銭たと思し召す、伊勢お八まち銭熊野参の遣ひあまりか〻",
-  "en": "",
+  "en": "What money do you take this money to be? Is it the o-Hachimachi money of Ise, left over from a pilgrimage to Kumano?",
   "para_break": true,
   "kind": "song",
   "jp_ruby": "一　｜此銭《このぜに》を如何な銭たと思し召す、伊勢お八まち銭｜熊野参《くまのまいり》の｜遣《つか》ひあまりか〻"
  },
  {
   "jp": "一　此紙を如何な紙と思し召す、はりまだんぜかかしま紙か、おりめにそたひ遊はし",
-  "en": "",
+  "en": "What paper do you take this paper to be? Harima danze, or Kashima paper? It lies along its folds.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "○播磨檀紙にや。",
-  "en": "",
+  "en": "Note: Perhaps Harima danshi paper.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○｜播磨檀紙《はりまだんし》にや。"
  },
  {
   "jp": "一　あふぎのお所いぢくなり、あふぎの御所三内の宮、内てすめるはかなめなり〻、おりめにそたかさなる",
-  "en": "",
+  "en": "Where is the place of the fan? The palace of the fan is the shrine of Sannai; the one who dwells within is the pivot; it lies layered along its folds.",
   "para_break": true,
   "kind": "song"
  },
  {
   "jp": "○いぢくなりはいずこなるなり。",
-  "en": "",
+  "en": "Note: Idikunari is izuko naru, where is it.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "三内の字不明。",
-  "en": "",
+  "en": "Note: The characters for Sannai are unclear.",
   "para_break": false,
   "kind": "note"
  },
  {
   "jp": "仮にかくよめり。",
-  "en": "",
+  "en": "Note: I have read them this way for now.",
   "para_break": false,
   "kind": "note",
   "jp_ruby": "｜仮《かり》にかくよめり。"

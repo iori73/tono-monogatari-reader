@@ -1,10 +1,11 @@
 [
  {
-  "jp": "一二〜二三",
-  "en": "Tales 12 to 23",
+  "jp": "家の神々",
+  "en": "The Gods of the House",
   "para_break": true,
   "kind": "title",
-  "tts_jp": "第12話から第23話"
+  "tts_jp": "家の神々。第12話から第23話。",
+  "tts_en": "The Gods of the House. Tales 12 to 23."
  },
  {
   "jp": "一二",
@@ -16,42 +17,42 @@
  },
  {
   "jp": "土淵村山口に新田乙蔵という老人あり。",
-  "en": "",
+  "en": "In Yamaguchi, Tsuchibuchi village, there lived an old man named Otozo Nitta.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "土淵村山口に｜新田乙蔵《にったおとぞう》という老人あり。"
  },
  {
   "jp": "村の人は乙爺という。",
-  "en": "",
+  "en": "The villagers called him Oto-jii.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "村の人は｜乙爺《おとじい》という。"
  },
  {
   "jp": "今は九十に近く病みてまさに死なんとす。",
-  "en": "",
+  "en": "He was now close to ninety, and lay ill and near death.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "今は九十に近く｜病《や》みてまさに｜死《し》なんとす。"
  },
  {
   "jp": "年頃遠野郷の昔の話をよく知りて、誰かに話して聞かせ置きたしと口癖のようにいえど、あまり臭ければ立ち寄りて聞かんとする人なし。",
-  "en": "",
+  "en": "For years he had said, almost as a habit, that he knew the old tales of the Tono region well and wished to tell them to someone and leave them behind; but he smelled so bad that no one would come near to listen.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜年頃《としごろ》遠野郷の昔の話をよく知りて、誰かに話して聞かせ置きたしと｜口癖《くちぐせ》のようにいえど、あまり｜臭《くさ》ければ立ち寄りて聞かんとする人なし。"
  },
  {
   "jp": "処々の館の主の伝記、家々の盛衰、昔よりこの郷に行われし歌の数々を始めとして、深山の伝説またはその奥に住める人々の物語など、この老人最もよく知れり。",
-  "en": "",
+  "en": "The lives of the lords of the various tate (fortified residences), the rise and fall of families, the many songs sung in this region since old times, and besides these the legends of the deep mountains and the stories of the people who live in their depths: this old man knew them better than anyone.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜処々《ところどころ》の｜館《たて》の｜主《ぬし》の伝記、｜家々《いえいえ》の盛衰、昔よりこの｜郷《ごう》に｜行《おこな》われし歌の数々を始めとして、深山の伝説またはその奥に住める人々の物語など、この老人最もよく知れり。"
  },
  {
   "jp": "○惜むべし、乙爺は明治四十二年の夏の始めになくなりたり。",
-  "en": "",
+  "en": "Note: Sadly, Oto-jii died at the beginning of summer in the forty-second year of Meiji (1909).",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○｜惜《おし》むべし、乙爺は明治四十二年の夏の始めになくなりたり。"
@@ -66,49 +67,49 @@
  },
  {
   "jp": "この老人は数十年の間山の中に独りにて住みし人なり。",
-  "en": "",
+  "en": "This old man had lived alone in the mountains for several decades.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "この老人は数十年の間山の中に｜独《ひと》りにて住みし人なり。"
  },
  {
   "jp": "よき家柄なれど、若きころ財産を傾け失いてより、世の中に思いを絶ち、峠の上に小屋を掛け、甘酒を往来の人に売りて活計とす。",
-  "en": "",
+  "en": "He came of a good family, but after losing his fortune in his youth he turned his back on the world, built a hut at the top of a pass, and made his living selling amazake (sweet rice drink) to travelers on the road.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "よき｜家柄《いえがら》なれど、若きころ財産を傾け失いてより、世の中に思いを｜絶《た》ち、峠の上に｜小屋《こや》を掛け、｜甘酒《あまざけ》を｜往来《おうらい》の人に売りて活計とす。"
  },
  {
   "jp": "駄賃の徒はこの翁を父親のように思いて、親しみたり。",
-  "en": "",
+  "en": "The packhorse drivers looked on the old man as a father and were fond of him.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜駄賃《だちん》の｜徒《と》はこの翁を｜父親《ちちおや》のように思いて、｜親《した》しみたり。"
  },
  {
   "jp": "少しく収入の余あれば、町に下りきて酒を飲む。",
-  "en": "",
+  "en": "Whenever he had a little money to spare, he would come down to the town and drink.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "少しく収入の｜余《あまり》あれば、町に｜下《くだ》りきて酒を飲む。"
  },
  {
   "jp": "赤毛布にて作りたる半纏を着て、赤き頭巾を被り、酔えば、町の中を躍りて帰るに巡査もとがめず。",
-  "en": "",
+  "en": "He wore a hanten coat made from a red blanket and a red hood, and when drunk he danced his way home through the town, and even the police did not stop him.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜赤毛布《あかゲット》にて作りたる｜半纏《はんてん》を着て、赤き｜頭巾《ずきん》を｜被《かぶ》り、酔えば、町の中を｜躍《おど》りて帰るに巡査もとがめず。"
  },
  {
   "jp": "いよいよ老衰して後、旧里に帰りあわれなる暮しをなせり。",
-  "en": "",
+  "en": "When at last he grew old and feeble, he returned to his native village and lived a wretched life.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "いよいよ老衰して後、｜旧里《きゅうり》に帰りあわれなる｜暮《くら》しをなせり。"
  },
  {
   "jp": "子供はすべて北海道へ行き、翁ただ一人なり。",
-  "en": "",
+  "en": "His children had all gone to Hokkaido, and the old man was quite alone.",
   "para_break": false,
   "kind": "body"
  },
@@ -122,108 +123,108 @@
  },
  {
   "jp": "部落には必ず一戸の旧家ありて、オクナイサマという神を祀る。",
-  "en": "",
+  "en": "In every hamlet there is always one old family that worships a god called Okunai-sama.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜部落《ぶらく》には必ず一戸の旧家ありて、オクナイサマという神を｜祀《まつ》る。"
  },
  {
   "jp": "その家をば大同という。",
-  "en": "",
+  "en": "That house is called the Daido.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その家をば｜大同《だいどう》という。"
  },
  {
   "jp": "この神の像は桑の木を削りて顔を描き、四角なる布の真中に穴を明け、これを上より通して衣裳とす。",
-  "en": "",
+  "en": "The image of this god is made by carving mulberry wood and drawing a face on it; a hole is cut in the middle of a square of cloth, and the cloth is passed over it from above to serve as its clothing.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この神の｜像《ぞう》は｜桑《くわ》の木を｜削《けず》りて｜顔《かお》を｜描《えが》き、四角なる｜布《ぬの》の｜真中《まんなか》に穴を｜明《あ》け、これを｜上《うえ》より｜通《とお》して｜衣裳《いしょう》とす。"
  },
  {
   "jp": "正月の十五日には小字中の人々この家に集まり来たりてこれを祭る。",
-  "en": "",
+  "en": "On the fifteenth day of the first month, the people of the whole hamlet gather at this house and worship it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "正月の十五日には｜小字中《こあざじゅう》の人々この家に集まり｜来《き》たりてこれを祭る。"
  },
  {
   "jp": "またオシラサマという神あり。",
-  "en": "",
+  "en": "There is also a god called Oshira-sama.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "この神の像もまた同じようにして造り設け、これも正月の十五日に里人集まりてこれを祭る。",
-  "en": "",
+  "en": "The image of this god is made in the same way, and it too is worshipped by the villagers, who gather on the fifteenth day of the first month.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この神の像もまた同じようにして造り｜設《もう》け、これも正月の十五日に｜里人《さとびと》集まりてこれを祭る。"
  },
  {
   "jp": "その式には白粉を神像の顔に塗ることあり。",
-  "en": "",
+  "en": "In the rite, white face powder is sometimes painted on the faces of the images.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その式には｜白粉《おしろい》を神像の顔に塗ることあり。"
  },
  {
   "jp": "大同の家には必ず畳一帖の室あり。",
-  "en": "",
+  "en": "In a Daido house there is always a room of a single tatami mat.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "大同の家には必ず｜畳《たたみ》｜一帖《いちじょう》の｜室《しつ》あり。"
  },
  {
   "jp": "この部屋にて夜寝る者はいつも不思議に遭う。",
-  "en": "",
+  "en": "Whoever sleeps in this room at night always meets with strange things.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この｜部屋《へや》にて｜夜《よる》｜寝《ね》る者はいつも不思議に｜遭《あ》う。"
  },
  {
   "jp": "枕を反すなどは常のことなり。",
-  "en": "",
+  "en": "Having one's pillow turned around is an everyday matter.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜枕《まくら》を｜反《かえ》すなどは常のことなり。"
  },
  {
   "jp": "或いは誰かに抱き起こされ、または室より突き出さるることもあり。",
-  "en": "",
+  "en": "Sometimes one is lifted up in someone's arms, or pushed out of the room.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "或いは誰かに｜抱《だ》き｜起《お》こされ、または室より｜突《つ》き｜出《いだ》さるることもあり。"
  },
  {
   "jp": "およそ静かに眠ることを許さぬなり。",
-  "en": "",
+  "en": "In short, no one is allowed to sleep in peace.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "○オシラサマは双神なり。",
-  "en": "",
+  "en": "Note: Oshira-sama is a pair of gods.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "アイヌの中にもこの神あること『蝦夷風俗彙聞』に見ゆ。",
-  "en": "",
+  "en": "That this god exists among the Ainu as well is recorded in Ezo Fuzoku Ibun.",
   "para_break": false,
   "kind": "note",
   "jp_ruby": "アイヌの中にもこの神あること『｜蝦夷《えぞ》風俗｜彙聞《いぶん》』に見ゆ。"
  },
  {
   "jp": "○羽後苅和野の町にて市の神の神体なる陰陽の神に正月十五日白粉を塗りて祭ることあり。",
-  "en": "",
+  "en": "Note: In the town of Kariwano in Ugo, on the fifteenth day of the first month, white powder is painted on the male and female deities that serve as the sacred body of the god of the market, and they are worshipped.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "これと似たる例なり。",
-  "en": "",
+  "en": "This is a similar case.",
   "para_break": false,
   "kind": "note"
  },
@@ -237,42 +238,42 @@
  },
  {
   "jp": "オクナイサマを祭れば幸多し。",
-  "en": "",
+  "en": "If one worships Okunai-sama, much good fortune comes.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "オクナイサマを祭れば｜幸《さいわい》多し。"
  },
  {
   "jp": "土淵村大字柏崎の長者阿部氏、村にては田圃の家という。",
-  "en": "",
+  "en": "The Abe family, a rich man of the hamlet of Kashiwazaki in Tsuchibuchi village, is called Tanbo-no-uchi, \"the house in the paddies,\" in the village.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "土淵村大字｜柏崎《かしわざき》の長者阿部氏、村にては｜田圃《たんぼ》の｜家《うち》という。"
  },
  {
   "jp": "この家にて或る年田植の人手足らず、明日は空も怪しきに、わずかばかりの田を植え残すことかなどつぶやきてありしに、ふと何方よりともなく丈低き小僧一人来たりて、おのれも手伝い申さんというに任せて働かせて置きしに、午飯時に飯を食わせんとて尋ねたれど見えず。",
-  "en": "",
+  "en": "One year this house did not have enough hands for the rice planting, and they were muttering that the sky looked doubtful for tomorrow and that they might have to leave a small field unplanted, when suddenly a short little boy appeared from who knows where and said that he too would help; they let him work as he offered, but at midday, when they looked for him to give him his meal, he was nowhere to be seen.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この家にて或る年｜田植《たうえ》の｜人手《ひとで》｜足《た》らず、｜明日《あす》は｜空《そら》も｜怪《あや》しきに、わずかばかりの田を植え残すことかなどつぶやきてありしに、ふと｜何方《いずち》よりともなく｜丈《たけ》｜低《ひく》き｜小僧《こぞう》一人来たりて、おのれも手伝い申さんというに｜任《まか》せて｜働《はたら》かせて置きしに、｜午飯時《ひるめしどき》に｜飯《めし》を食わせんとて｜尋《たず》ねたれど見えず。"
  },
  {
   "jp": "やがて再び帰りきて終日、代を掻きよく働きてくれしかば、その日に植えはてたり。",
-  "en": "",
+  "en": "Before long he came back again and worked well all day, puddling the paddies, so that the planting was finished that day.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "やがて再び帰りきて終日、｜代《しろ》を｜掻《か》きよく｜働《はたら》きてくれしかば、その日に植えはてたり。"
  },
  {
   "jp": "どこの人かは知らぬが、晩にはきて物を食いたまえと誘いしが、日暮れてまたその影見えず。",
-  "en": "",
+  "en": "They invited him, saying they did not know where he was from but he should come in the evening and eat; but when the sun went down, again there was no sign of him.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "どこの人かは知らぬが、晩にはきて物を｜食《く》いたまえと｜誘《さそ》いしが、日暮れてまたその｜影《かげ》見えず。"
  },
  {
   "jp": "家に帰りて見れば、縁側に小さき泥の足跡あまたありて、だんだんに座敷に入り、オクナイサマの神棚のところに止りてありしかば、さてはと思いてその扉を開き見れば、神像の腰より下は田の泥にまみれていませし由。",
-  "en": "",
+  "en": "When they returned to the house, there were many small muddy footprints on the veranda, leading on into the parlor and stopping at the shrine shelf of Okunai-sama; thinking, \"So that was it,\" they opened its doors, and it is said that the image of the god was smeared with paddy mud from the waist down.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "家に帰りて見れば、｜縁側《えんがわ》に小さき｜泥《どろ》の｜足跡《あしあと》あまたありて、だんだんに座敷に入り、オクナイサマの｜神棚《かみだな》のところに｜止《とどま》りてありしかば、さてはと思いてその｜扉《とびら》を開き見れば、神像の腰より下は田の｜泥《どろ》にまみれていませし｜由《よし》。"
@@ -287,32 +288,32 @@
  },
  {
   "jp": "コンセサマを祭れる家も少なからず。",
-  "en": "",
+  "en": "There are also not a few houses that worship Konse-sama.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "この神の神体はオコマサマとよく似たり。",
-  "en": "",
+  "en": "The sacred body of this god closely resembles that of Okoma-sama.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "オコマサマの社は里に多くあり。",
-  "en": "",
+  "en": "There are many Okoma-sama shrines in the villages.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "石または木にて男の物を作りて捧ぐるなり。",
-  "en": "",
+  "en": "People make the male member out of stone or wood and offer it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "石または木にて男の物を作りて｜捧《ささ》ぐるなり。"
  },
  {
   "jp": "今はおいおいとその事少なくなれり。",
-  "en": "",
+  "en": "Nowadays this is gradually becoming rare.",
   "para_break": false,
   "kind": "body"
  },
@@ -326,88 +327,88 @@
  },
  {
   "jp": "旧家にはザシキワラシという神の住みたもう家少なからず。",
-  "en": "",
+  "en": "There are not a few old houses where a god called Zashiki-warashi lives.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜旧家《きゅうか》にはザシキワラシという神の住みたもう家少なからず。"
  },
  {
   "jp": "この神は多くは十二三ばかりの童児なり。",
-  "en": "",
+  "en": "This god is usually a child of about twelve or thirteen.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "おりおり人に姿を見することあり。",
-  "en": "",
+  "en": "From time to time it shows itself to people.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "土淵村大字飯豊の今淵勘十郎という人の家にては、近きころ高等女学校にいる娘の休暇にて帰りてありしが、或る日廊下にてはたとザシキワラシに行き逢い大いに驚きしことあり。",
-  "en": "",
+  "en": "In the house of a man named Kanjuro Imabuchi in the hamlet of Iide, Tsuchibuchi village, the daughter, who attends a girls' high school, recently came home for the holidays, and one day in the corridor she suddenly came face to face with the Zashiki-warashi and was greatly startled.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "土淵村大字｜飯豊《いいで》の｜今淵《いまぶち》勘十郎という人の家にては、近きころ高等女学校にいる娘の休暇にて帰りてありしが、或る日｜廊下《ろうか》にてはたとザシキワラシに行き｜逢《あ》い大いに驚きしことあり。"
  },
  {
   "jp": "これは正しく男の児なりき。",
-  "en": "",
+  "en": "It was certainly a boy.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "これは｜正《まさ》しく男の｜児《こ》なりき。"
  },
  {
   "jp": "同じ村山口なる佐々木氏にては、母人ひとり縫物しておりしに、次の間にて紙のがさがさという音あり。",
-  "en": "",
+  "en": "At the Sasaki house in Yamaguchi in the same village, the mother was sewing alone when there came a rustling of paper from the next room.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "同じ村山口なる佐々木氏にては、母人ひとり｜縫物《ぬいもの》しておりしに、次の間にて紙のがさがさという音あり。"
  },
  {
   "jp": "この室は家の主人の部屋にて、その時は東京に行き不在の折なれば、怪しと思いて板戸を開き見るに何の影もなし。",
-  "en": "",
+  "en": "That room was the master's, and since he was away in Tokyo at the time, she thought it strange and slid open the wooden door to look, but there was no sign of anyone.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この室は家の主人の｜部屋《へや》にて、その時は東京に行き不在の折なれば、怪しと思いて板戸を開き見るに何の影もなし。"
  },
  {
   "jp": "しばらくの間坐りて居ればやがてまた頻に鼻を鳴らす音あり。",
-  "en": "",
+  "en": "She sat there for a while, and soon there came again, over and over, the sound of someone snuffling.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "しばらくの｜間《あいだ》｜坐《すわ》りて居ればやがてまた｜頻《しきり》に鼻を｜鳴《な》らす音あり。"
  },
  {
   "jp": "さては座敷ワラシなりけりと思えり。",
-  "en": "",
+  "en": "She thought, \"So it is the Zashiki-warashi.\"",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "さては｜座敷《ざしき》ワラシなりけりと思えり。"
  },
  {
   "jp": "この家にも座敷ワラシ住めりということ、久しき以前よりの沙汰なりき。",
-  "en": "",
+  "en": "That a Zashiki-warashi lived in this house too had been rumored since long ago.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この家にも座敷ワラシ住めりということ、久しき以前よりの｜沙汰《さた》なりき。"
  },
  {
   "jp": "この神の宿りたもう家は富貴自在なりということなり。",
-  "en": "",
+  "en": "It is said that a house where this god dwells enjoys wealth and fortune at will.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この神の｜宿《やど》りたもう家は富貴自在なりということなり。"
  },
  {
   "jp": "○ザシキワラシは座敷童衆なり。",
-  "en": "",
+  "en": "Note: Zashiki-warashi means \"the children of the zashiki (parlor).\"",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "この神のこと『石神問答』中にも記事あり。",
-  "en": "",
+  "en": "This god is also written about in Ishigami Mondo.",
   "para_break": false,
   "kind": "note",
   "jp_ruby": "この神のこと『｜石神《いしがみ》問答』中にも記事あり。"
@@ -422,45 +423,45 @@
  },
  {
   "jp": "ザシキワラシまた女の児なることあり。",
-  "en": "",
+  "en": "The Zashiki-warashi is sometimes a girl.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "同じ山口なる旧家にて山口孫左衛門という家には、童女の神二人いませりということを久しく言い伝えたりしが、或る年同じ村の何某という男、町より帰るとて留場の橋のほとりにて見馴れざる二人のよき娘に逢えり。",
-  "en": "",
+  "en": "At an old house in the same Yamaguchi, the house of Magozaemon Yamaguchi, it had long been said that two girl gods lived there; one year a man of the same village, on his way back from town, met two fine-looking girls he had never seen before near the bridge at Tomeba.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "同じ山口なる旧家にて山口孫左衛門という家には、童女の神二人いませりということを久しく言い伝えたりしが、或る年同じ村の何某という男、町より帰るとて｜留場《とめば》の橋のほとりにて｜見馴《みな》れざる二人のよき娘に逢えり。"
  },
  {
   "jp": "物思わしき様子にて此方へ来たる。",
-  "en": "",
+  "en": "They were coming toward him with a troubled look.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "物思わしき様子にて此方へ｜来《き》たる。"
  },
  {
   "jp": "お前たちはどこから来たと問えば、おら山口の孫左衛門がところからきたと答う。",
-  "en": "",
+  "en": "When he asked, \"Where have you come from?\" they answered, \"We come from Magozaemon's place in Yamaguchi.\"",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "これから何処へ行くのかと聞けば、それの村の何某が家にと答う。",
-  "en": "",
+  "en": "When he asked, \"Where are you going now?\" they answered, \"To the house of so-and-so in such-and-such village.\"",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "その何某はやや離れたる村にて、今も立派に暮せる豪農なり。",
-  "en": "",
+  "en": "That so-and-so was a wealthy farmer in a somewhat distant village, who still lives in fine style today.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "さては孫左衛門が世も末だなと思いしが、それより久しからずして、この家の主従二十幾人、茸の毒に中りて一日のうちに死に絶え、七歳の女の子一人を残せしが、その女もまた年老いて子なく、近きころ病みて失せたり。",
-  "en": "",
+  "en": "He thought, \"Then Magozaemon's house is near its end\"; and not long after, the master and servants of the house, more than twenty people, were poisoned by mushrooms and all died within a single day, leaving only one girl of seven; but she too grew old without children, and recently fell ill and died.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "さては孫左衛門が世も末だなと思いしが、それより久しからずして、この家の主従二十幾人、｜茸《きのこ》の毒に｜中《あた》りて一日のうちに死に｜絶《た》え、七歳の女の子一人を残せしが、その女もまた年老いて子なく、近きころ｜病《や》みて失せたり。"
@@ -475,21 +476,21 @@
  },
  {
   "jp": "孫左衛門が家にては、或る日梨の木のめぐりに見馴れぬ茸のあまた生えたるを、食わんか食うまじきかと男どもの評議してあるを聞きて、最後の代の孫左衛門、食わぬがよしと制したれども、下男の一人がいうには、いかなる茸にても水桶の中に入れて苧殻をもってよくかき廻してのち食えば決して中ることなしとて、一同この言に従い家内ことごとくこれを食いたり。",
-  "en": "",
+  "en": "One day at Magozaemon's house, many unfamiliar mushrooms had sprung up around a pear tree, and the men were debating whether or not to eat them; hearing this, the last Magozaemon forbade it, saying it was better not to eat them, but one of the manservants said that any mushroom whatever, if put in a water bucket and stirred well with ogara (hemp stalks), could be eaten without ever causing poisoning; everyone followed his word, and the whole household ate them.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "孫左衛門が家にては、或る日｜梨《なし》の木のめぐりに｜見馴《みな》れぬ｜茸《きのこ》のあまた｜生《は》えたるを、食わんか食うまじきかと男どもの評議してあるを聞きて、最後の代の孫左衛門、食わぬがよしと制したれども、下男の一人がいうには、いかなる茸にても｜水桶《みずおけ》の中に入れて｜苧殻《おがら》をもってよくかき｜廻《まわ》してのち食えば決して｜中《あた》ることなしとて、一同この言に従い家内ことごとくこれを食いたり。"
  },
  {
   "jp": "七歳の女の児はその日外に出でて遊びに気を取られ、昼飯を食いに帰ることを忘れしために助かりたり。",
-  "en": "",
+  "en": "The seven-year-old girl had gone outside that day and was so caught up in play that she forgot to come home for the midday meal, and so she was saved.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "七歳の女の｜児《こ》はその日外に｜出《い》でて遊びに気を取られ、昼飯を食いに帰ることを忘れしために助かりたり。"
  },
  {
   "jp": "不意の主人の死去にて人々の動転してある間に、遠き近き親類の人々、或いは生前に貸ありといい、或いは約束ありと称して、家の貨財は味噌の類までも取り去りしかば、この村草分の長者なりしかども、一朝にして跡方もなくなりたり。",
-  "en": "",
+  "en": "While everyone was in turmoil over the master's sudden death, relatives near and far, some saying he had owed them money in life, others claiming there had been a promise, carried off the household goods down to the very miso; and so, though it had been the rich man's house that first settled this village, it vanished without a trace in a single morning.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "不意の主人の死去にて人々の動転してある間に、遠き近き親類の人々、或いは生前に｜貸《かし》ありといい、或いは約束ありと称して、家の貨財は｜味噌《みそ》の｜類《たぐい》までも取り去りしかば、この村｜草分《くさわけ》の長者なりしかども、一朝にして｜跡方《あとかた》もなくなりたり。"
@@ -504,33 +505,33 @@
  },
  {
   "jp": "この兇変の前にはいろいろの前兆ありき。",
-  "en": "",
+  "en": "Before this disaster there were various omens.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "男ども苅置きたる秣を出すとて三ツ歯の鍬にて掻きまわせしに、大なる蛇を見出したり。",
-  "en": "",
+  "en": "When the men were raking out the fodder they had cut and stored, using a three-pronged hoe, they found a large snake.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "男ども｜苅置《かりお》きたる｜秣《まぐさ》を出すとて三ツ歯の｜鍬《くわ》にて｜掻《か》きまわせしに、大なる｜蛇《へび》を｜見出《みいだ》したり。"
  },
  {
   "jp": "これも殺すなと主人が制せしをも聴かずして打ち殺したりしに、その跡より秣の下にいくらともなき蛇ありて、うごめき出でたるを、男ども面白半分にことごとくこれを殺したり。",
-  "en": "",
+  "en": "Here too the master told them not to kill it, but they would not listen and beat it to death; after that, countless snakes came writhing out from under the fodder, and the men, half in fun, killed every one of them.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "さて取り捨つべきところもなければ、屋敷の外に穴を掘りてこれを埋め、蛇塚を作る。",
-  "en": "",
+  "en": "Since there was nowhere to throw them away, they dug a hole outside the grounds, buried them, and made a snake mound.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "さて取り捨つべきところもなければ、屋敷の｜外《そと》に穴を掘りてこれを｜埋《う》め、蛇塚を作る。"
  },
  {
   "jp": "その蛇は簣に何荷ともなくありたりといえり。",
-  "en": "",
+  "en": "It is said the snakes filled baskets beyond counting.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その蛇は｜簣《あじか》に｜何荷《なんが》ともなくありたりといえり。"
@@ -545,34 +546,34 @@
  },
  {
   "jp": "右の孫左衛門は村には珍しき学者にて、常に京都より和漢の書を取り寄せて読み耽りたり。",
-  "en": "",
+  "en": "This Magozaemon was a scholar rare for the village, who always ordered Japanese and Chinese books from Kyoto and was absorbed in reading them.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "右の孫左衛門は村には珍しき学者にて、常に京都より和漢の書を取り寄せて読み｜耽《ふけ》りたり。"
  },
  {
   "jp": "少し変人という方なりき。",
-  "en": "",
+  "en": "He was what one might call a little eccentric.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "狐と親しくなりて家を富ます術を得んと思い立ち、まず庭の中に稲荷の祠を建て、自身京に上りて正一位の神階を請けて帰り、それよりは日々一枚の油揚を欠かすことなく、手ずから社頭に供えて拝をなせしに、のちには狐馴れて近づけども遁げず。",
-  "en": "",
+  "en": "He took it into his head to befriend foxes and so learn the art of enriching his house; first he built a shrine to Inari in his garden, went up to Kyoto himself and came back with the rank of Senior First Rank for the god, and from then on, without missing a single day, he offered one piece of fried tofu at the shrine with his own hands and prayed; in time the foxes grew tame and did not run away even when he came near.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜狐《きつね》と親しくなりて家を富ます術を得んと思い立ち、まず庭の中に｜稲荷《いなり》の｜祠《ほこら》を｜建《た》て、自身京に｜上《のぼ》りて正一位の神階を｜請《う》けて帰り、それよりは日々一枚の｜油揚《あぶらげ》を欠かすことなく、手ずから社頭に｜供《そな》えて拝をなせしに、のちには狐｜馴《な》れて近づけども｜遁《に》げず。"
  },
  {
   "jp": "手を延ばしてその首を抑えなどしたりという。",
-  "en": "",
+  "en": "It is said that he would even reach out and hold one by the neck.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "手を延ばしてその首を｜抑《おさ》えなどしたりという。"
  },
  {
   "jp": "村にありし薬師の堂守は、わが仏様は何ものをも供えざれども、孫左衛門の神様よりは御利益ありと、たびたび笑いごとにしたりとなり。",
-  "en": "",
+  "en": "The keeper of the Yakushi hall in the village often joked that his own Buddha, though offered nothing at all, gave more blessings than Magozaemon's god.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "村にありし薬師の｜堂守《どうもり》は、わが仏様は何ものをも｜供《そな》えざれども、孫左衛門の神様よりは｜御利益《ごりやく》ありと、たびたび笑いごとにしたりとなり。"
@@ -587,55 +588,55 @@
  },
  {
   "jp": "佐々木氏の曾祖母年よりて死去せし時、棺に取り納め親族の者集まりきてその夜は一同座敷にて寝たり。",
-  "en": "",
+  "en": "When Mr. Sasaki's great-grandmother died in old age, she was laid in her coffin, the relatives gathered, and that night they all slept in the parlor.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "佐々木氏の｜曾祖母《そうそぼ》年よりて死去せし時、｜棺《かん》に取り｜納《おさ》め親族の者集まりきてその夜は一同座敷にて寝たり。"
  },
  {
   "jp": "死者の娘にて乱心のため離縁せられたる婦人もまたその中にありき。",
-  "en": "",
+  "en": "Among them was the dead woman's daughter, who had been divorced because of madness.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "喪の間は火の気を絶やすことを忌むがところの風なれば、祖母と母との二人のみは、大なる囲炉裡の両側に坐り、母人は旁に炭籠を置き、おりおり炭を継ぎてありしに、ふと裏口の方より足音してくる者あるを見れば、亡くなりし老女なり。",
-  "en": "",
+  "en": "Since it was the local custom to avoid letting the fire die out during mourning, the grandmother and the mother alone sat on either side of the large hearth, the mother with a charcoal basket beside her, adding charcoal now and then; suddenly they heard footsteps coming from the back door, and when they looked, it was the old woman who had died.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜喪《も》の間は火の｜気《け》を｜絶《た》やすことを｜忌《い》むがところの｜風《ふう》なれば、祖母と母との二人のみは、大なる｜囲炉裡《いろり》の｜両側《りょうがわ》に｜坐《すわ》り、｜母人《ははびと》は｜旁《かたわら》に｜炭籠《すみかご》を置き、おりおり炭を｜継《つ》ぎてありしに、ふと裏口の方より足音してくる者あるを見れば、｜亡《な》くなりし老女なり。"
  },
  {
   "jp": "平生腰かがみて衣物の裾の引きずるを、三角に取り上げて前に縫いつけてありしが、まざまざとその通りにて、縞目にも見覚えあり。",
-  "en": "",
+  "en": "Being bent at the waist, she had always tucked up the hem of her kimono, which used to drag, into a triangle and sewn it in front; it was exactly so, and they recognized even the stripes of the cloth.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜平生《へいぜい》腰かがみて｜衣物《きもの》の｜裾《すそ》の引きずるを、三角に取り上げて前に縫いつけてありしが、まざまざとその通りにて、｜縞目《しまめ》にも｜見覚《みおぼ》えあり。"
  },
  {
   "jp": "あなやと思う間もなく、二人の女の坐れる炉の脇を通り行くとて、裾にて炭取にさわりしに、丸き炭取なればくるくるとまわりたり。",
-  "en": "",
+  "en": "Before they could so much as cry out, she passed by the side of the hearth where the two women sat, and her hem brushed the charcoal scuttle, which, being round, spun round and round.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "あなやと思う間もなく、二人の女の坐れる炉の脇を通り行くとて、裾にて｜炭取《すみとり》にさわりしに、丸き炭取なればくるくるとまわりたり。"
  },
  {
   "jp": "母人は気丈の人なれば振り返りあとを見送りたれば、親縁の人々の打ち臥したる座敷の方へ近より行くと思うほどに、かの狂女のけたたましき声にて、おばあさんが来たと叫びたり。",
-  "en": "",
+  "en": "The mother, being a woman of strong nerve, turned and watched her go; just as she seemed to be drawing near the parlor where the relatives lay sleeping, the mad woman cried out in a piercing voice, \"Grandmother has come!\"",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "母人は｜気丈《きじょう》の人なれば振り返りあとを見送りたれば、親縁の人々の打ち｜臥《ふ》したる座敷の方へ近より行くと思うほどに、かの狂女のけたたましき声にて、おばあさんが来たと叫びたり。"
  },
  {
   "jp": "その余の人々はこの声に睡を覚しただ打ち驚くばかりなりしといえり。",
-  "en": "",
+  "en": "The others were woken by this voice and, it is said, could only be astonished.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その余の人々はこの声に｜睡《ねむり》を｜覚《さま》しただ打ち驚くばかりなりしといえり。"
  },
  {
   "jp": "○マーテルリンクの『侵入者』を想い起こさしむ。",
-  "en": "",
+  "en": "Note: This brings to mind Maeterlinck's The Intruder.",
   "para_break": true,
   "kind": "note"
  },
@@ -649,28 +650,28 @@
  },
  {
   "jp": "同じ人の二七日の逮夜に、知音の者集まりて、夜更くるまで念仏を唱え立ち帰らんとする時、門口の石に腰掛けてあちらを向ける老女あり。",
-  "en": "",
+  "en": "On the eve of the fourteenth day after the same woman's death, friends gathered and chanted the nenbutsu until late at night, and as they were about to go home, there was an old woman sitting on the stone at the gate, facing away.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "同じ人の二七日の｜逮夜《たいや》に、知音の者集まりて、夜｜更《ふ》くるまで念仏を｜唱《とな》え立ち帰らんとする時、｜門口《かどぐち》の石に腰掛けてあちらを向ける老女あり。"
  },
  {
   "jp": "そのうしろ付正しく亡くなりし人の通りなりき。",
-  "en": "",
+  "en": "Her figure from behind was exactly that of the woman who had died.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "そのうしろ｜付《つき》正しく｜亡《な》くなりし人の通りなりき。"
  },
  {
   "jp": "これは数多の人見たる故に誰も疑わず。",
-  "en": "",
+  "en": "Since many people saw this, no one doubted it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "これは｜数多《あまた》の人見たる｜故《ゆえ》に誰も疑わず。"
  },
  {
   "jp": "いかなる執着のありしにや、ついに知る人はなかりしなり。",
-  "en": "",
+  "en": "What attachment held her, no one ever came to know.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "いかなる｜執着《しゅうじゃく》のありしにや、ついに知る人はなかりしなり。"

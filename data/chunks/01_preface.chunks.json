@@ -1,426 +1,426 @@
 [
  {
-  "jp": "序",
+  "jp": "序文",
   "en": "Preface",
   "para_break": true,
   "kind": "title"
  },
  {
   "jp": "この書を外国に在る人々に呈す",
-  "en": "",
+  "en": "To those who are in foreign lands, I offer this book.",
   "para_break": true,
   "kind": "dedication"
  },
  {
   "jp": "この話はすべて遠野の人佐々木鏡石君より聞きたり。",
-  "en": "",
+  "en": "All of these tales I heard from Mr. Kyoseki Sasaki, a man of Tono.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "この話はすべて｜遠野《とおの》の人佐々木鏡石君より聞きたり。"
  },
  {
   "jp": "昨明治四十二年の二月ごろより始めて夜分おりおり訪ね来たりこの話をせられしを筆記せしなり。",
-  "en": "",
+  "en": "Beginning around February of last year, the forty-second year of Meiji (1909), he came to visit me from time to time in the evenings and told me these tales, and I wrote them down.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜昨《さく》明治四十二年の二月ごろより始めて夜分おりおり｜訪《たず》ね｜来《き》たりこの話をせられしを筆記せしなり。"
  },
  {
   "jp": "鏡石君は話上手にはあらざれども誠実なる人なり。",
-  "en": "",
+  "en": "Kyoseki is not a skilled storyteller, but he is a sincere man.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "鏡石君は｜話上手《はなしじょうず》にはあらざれども誠実なる人なり。"
  },
  {
   "jp": "自分もまた一字一句をも加減せず感じたるままを書きたり。",
-  "en": "",
+  "en": "I, for my part, have neither added nor taken away a single word or phrase, and have written them down just as I felt them.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "自分もまた一字一句をも｜加減《かげん》せず感じたるままを書きたり。"
  },
  {
   "jp": "思うに遠野郷にはこの類の物語なお数百件あるならん。",
-  "en": "",
+  "en": "I think there must still be several hundred more tales of this kind in the Tono region.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "思うに遠野｜郷《ごう》にはこの類の物語なお数百件あるならん。"
  },
  {
   "jp": "我々はより多くを聞かんことを切望す。",
-  "en": "",
+  "en": "We earnestly wish to hear more of them.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "国内の山村にして遠野よりさらに物深き所にはまた無数の山神山人の伝説あるべし。",
-  "en": "",
+  "en": "In the mountain villages of this country that lie even deeper than Tono, there must also be countless legends of mountain gods and yamabito (mountain folk).",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "願わくはこれを語りて平地人を戦慄せしめよ。",
-  "en": "",
+  "en": "May these tales be told, and may they make the people of the flatlands tremble.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "この書のごときは陳勝呉広のみ。",
-  "en": "",
+  "en": "A book such as this is no more than a Chen Sheng or a Wu Guang, the first to rise.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この書のごときは｜陳勝呉広《ちんしょうごこう》のみ。"
  },
  {
   "jp": "昨年八月の末自分は遠野郷に遊びたり。",
-  "en": "",
+  "en": "At the end of August last year, I traveled to the Tono region.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "花巻より十余里の路上には町場三ヶ所あり。",
-  "en": "",
+  "en": "On the road of ten-odd ri from Hanamaki there are three small towns.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜花巻《はなまき》より十余里の路上には｜町場《まちば》三ヶ所あり。"
  },
  {
   "jp": "その他はただ青き山と原野なり。",
-  "en": "",
+  "en": "Apart from these there are only green mountains and open fields.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "人煙の稀少なること北海道石狩の平野よりも甚だし。",
-  "en": "",
+  "en": "The smoke of human dwellings is rarer here even than on the Ishikari plain of Hokkaido.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "人煙の｜稀少《きしょう》なること北海道｜石狩《いしかり》の平野よりも｜甚《はなは》だし。"
  },
  {
   "jp": "或いは新道なるが故に民居の来たり就ける者少なきか。",
-  "en": "",
+  "en": "Perhaps, because the road is new, few people have yet come to settle along it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "或いは新道なるが故に民居の来たり｜就《つ》ける者少なきか。"
  },
  {
   "jp": "遠野の城下はすなわち煙花の街なり。",
-  "en": "",
+  "en": "The castle town of Tono is a lively town of pleasures.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "馬を駅亭の主人に借りて独り郊外の村々を巡りたり。",
-  "en": "",
+  "en": "I borrowed a horse from the master of the post inn and rode alone around the villages on the outskirts.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "馬を駅亭の主人に借りて｜独《ひと》り郊外の村々を｜巡《めぐ》りたり。"
  },
  {
   "jp": "その馬は黔き海草をもって作りたる厚総を掛けたり。",
-  "en": "",
+  "en": "The horse wore a thick fringe made of black seaweed.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その馬は｜黔《くろ》き海草をもって作りたる｜厚総《あつぶさ》を｜掛《か》けたり。"
  },
  {
   "jp": "虻多きためなり。",
-  "en": "",
+  "en": "This was because there were many horseflies.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜虻《あぶ》多きためなり。"
  },
  {
   "jp": "猿ヶ石の渓谷は土肥えてよく拓けたり。",
-  "en": "",
+  "en": "The valley of the Sarugaishi is rich in soil and well cultivated.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜猿《さる》ヶ｜石《いし》の渓谷は土｜肥《こ》えてよく｜拓《ひら》けたり。"
  },
  {
   "jp": "路傍に石塔の多きこと諸国その比を知らず。",
-  "en": "",
+  "en": "I know of no province to compare with it for the number of stone monuments along the roadside.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "高処より展望すれば早稲まさに熟し晩稲は花盛りにて水はことごとく落ちて川にあり。",
-  "en": "",
+  "en": "Looking out from a height, the early rice was just ripening and the late rice was in full flower, and the water had all been let out of the fields into the river.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "高処より展望すれば｜早稲《わせ》まさに熟し｜晩稲《ばんとう》は｜花盛《はなざか》りにて水はことごとく落ちて川にあり。"
  },
  {
   "jp": "稲の色合いは種類によりてさまざまなり。",
-  "en": "",
+  "en": "The colors of the rice differed according to its kind.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "稲の｜色合《いろあ》いは種類によりてさまざまなり。"
  },
  {
   "jp": "三つ四つ五つの田を続けて稲の色の同じきはすなわち一家に属する田にしていわゆる名処の同じきなるべし。",
-  "en": "",
+  "en": "Where three, four, or five fields in a row showed the same color of rice, they must have belonged to one household, sharing the same myosho (field name), as it is called.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "三つ四つ五つの田を続けて稲の色の同じきはすなわち一家に属する田にしていわゆる｜名処《みょうしょ》の同じきなるべし。"
  },
  {
   "jp": "小字よりさらに小さき区域の地名は持主にあらざればこれを知らず。",
-  "en": "",
+  "en": "The names of areas smaller than a koaza (a small section of a village) are not known to anyone but their owners.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜小字《こあざ》よりさらに小さき区域の地名は持主にあらざればこれを知らず。"
  },
  {
   "jp": "古き売買譲与の証文には常に見ゆる所なり。",
-  "en": "",
+  "en": "They are always to be seen in old deeds of sale and transfer.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "附馬牛の谷へ越ゆれば早池峯の山は淡く霞み山の形は菅笠のごとくまた片仮名のへの字に似たり。",
-  "en": "",
+  "en": "Crossing over into the valley of Tsukumoushi, Mount Hayachine was faintly veiled in haze, its shape like a sedge hat, or like the katakana letter he.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜附馬牛《つくもうし》の谷へ越ゆれば｜早池峯《はやちね》の山は淡く｜霞《かす》み山の形は｜菅笠《すげがさ》のごとくまた｜片仮名《かたかな》のへの字に似たり。"
  },
  {
   "jp": "この谷は稲熟することさらに遅く満目一色に青し。",
-  "en": "",
+  "en": "In this valley the rice ripens later still, and all that met the eye was a single green.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "細き田中の道を行けば名を知らぬ鳥ありて雛を連れて横ぎりたり。",
-  "en": "",
+  "en": "As I went along a narrow path through the paddies, a bird whose name I did not know crossed in front of me with its chicks.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "細き田中の道を行けば名を知らぬ鳥ありて｜雛《ひな》を｜連《つ》れて横ぎりたり。"
  },
  {
   "jp": "雛の色は黒に白き羽まじりたり。",
-  "en": "",
+  "en": "The chicks were black, mixed with white feathers.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "始めは小さき鶏かと思いしが溝の草に隠れて見えざればすなわち野鳥なることを知れり。",
-  "en": "",
+  "en": "At first I took them for small chickens, but when they hid in the grass of the ditch and could not be seen, I knew they were wild birds.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "始めは小さき鶏かと思いしが｜溝《みぞ》の草に隠れて見えざればすなわち野鳥なることを知れり。"
  },
  {
   "jp": "天神の山には祭ありて獅子踊あり。",
-  "en": "",
+  "en": "At the shrine on Tenjin hill there was a festival, with a shishi-odori (the deer dance).",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "天神の山には祭ありて｜獅子踊《ししおどり》あり。"
  },
  {
   "jp": "ここにのみは軽く塵たち紅き物いささかひらめきて一村の緑に映じたり。",
-  "en": "",
+  "en": "Here alone a little dust rose lightly, and something red fluttered a little, bright against the green of the whole village.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ここにのみは軽く｜塵《ちり》たち｜紅《あか》き物いささかひらめきて一村の緑に映じたり。"
  },
  {
   "jp": "獅子踊というは鹿の舞なり。",
-  "en": "",
+  "en": "The shishi-odori is a dance of deer.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "獅子踊というは｜鹿《しか》の｜舞《まい》なり。"
  },
  {
   "jp": "鹿の角をつけたる面を被り童子五六人剣を抜きてこれとともに舞うなり。",
-  "en": "",
+  "en": "A dancer wears a mask set with deer antlers, and five or six boys draw swords and dance along with him.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "鹿の｜角《つの》をつけたる面を｜被《かぶ》り童子五六人剣を抜きてこれとともに舞うなり。"
  },
  {
   "jp": "笛の調子高く歌は低くして側にあれども聞きがたし。",
-  "en": "",
+  "en": "The flutes were pitched high and the singing low, so that even standing close by I could hardly hear it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "笛の調子高く歌は低くして｜側《かたわら》にあれども聞きがたし。"
  },
  {
   "jp": "日は傾きて風吹き酔いて人呼ぶ者の声も淋しく女は笑い児は走れどもなお旅愁をいかんともする能わざりき。",
-  "en": "",
+  "en": "The sun was sinking and the wind blew, the voices of drunken men calling to one another sounded lonely, and though women laughed and children ran, I still could do nothing against the sadness of travel.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "日は傾きて風吹き酔いて人呼ぶ者の声も｜淋《さび》しく女は笑い｜児《こ》は走れどもなお旅愁をいかんともする｜能《あた》わざりき。"
  },
  {
   "jp": "盂蘭盆に新しき仏ある家は紅白の旗を高く揚げて魂を招く風あり。",
-  "en": "",
+  "en": "At the Bon festival, it is the custom for houses with someone newly dead to raise red and white flags high to call the soul home.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜盂蘭盆《うらぼん》に新しき仏ある家は紅白の旗を高く｜揚《あ》げて｜魂《たましい》を招く｜風《ふう》あり。"
  },
  {
   "jp": "峠の馬上において東西を指点するにこの旗十数所あり。",
-  "en": "",
+  "en": "From horseback on the pass, as I pointed east and west, there were these flags in more than ten places.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜峠《とうげ》の馬上において東西を指点するにこの旗十数所あり。"
  },
  {
   "jp": "村人の永住の地を去らんとする者とかりそめに入りこみたる旅人とまたかの悠々たる霊山とを黄昏は徐に来たりて包容し尽したり。",
-  "en": "",
+  "en": "Dusk came slowly and wrapped them all: the villagers about to leave the land where they had always lived, the traveler who had wandered in for a short while, and those serene sacred mountains.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "村人の永住の地を去らんとする者とかりそめに入りこみたる旅人とまたかの｜悠々《ゆうゆう》たる霊山とを｜黄昏《たぞがれ》は｜徐《おもむろ》に来たりて包容し尽したり。"
  },
  {
   "jp": "遠野郷には八ヶ所の観音堂あり。",
-  "en": "",
+  "en": "In the Tono region there are eight Kannon halls.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "一木をもって作りしなり。",
-  "en": "",
+  "en": "They were all made from a single tree.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "この日報賽の徒多く岡の上に灯火見え伏鉦の音聞えたり。",
-  "en": "",
+  "en": "That day there were many people come to give thanks, lamps could be seen on the hill, and the sound of fusegane (flat gongs) was heard.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この日｜報賽《ほうさい》の徒多く岡の上に灯火見え｜伏鉦《ふせがね》の音聞えたり。"
  },
  {
   "jp": "道ちがえの叢の中には雨風祭の藁人形あり。",
-  "en": "",
+  "en": "In the grass at a fork in the road there lay a straw figure from the Rain and Wind Festival (Amekaze-matsuri).",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "道ちがえの｜叢《くさむら》の中には｜雨風祭《あめかぜまつり》の｜藁人形《わらにんぎょう》あり。"
  },
  {
   "jp": "あたかもくたびれたる人のごとく仰臥してありたり。",
-  "en": "",
+  "en": "It lay face up, just like a man worn out.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "あたかもくたびれたる人のごとく｜仰臥《ぎょうが》してありたり。"
  },
  {
   "jp": "以上は自分が遠野郷にてえたる印象なり。",
-  "en": "",
+  "en": "These are the impressions I gained in the Tono region.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "思うにこの類の書物は少なくも現代の流行にあらず。",
-  "en": "",
+  "en": "It seems to me that books of this kind are, at the very least, not the fashion of the present day.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "いかに印刷が容易なればとてこんな本を出版し自己の狭隘なる趣味をもって他人に強いんとするは無作法の仕業なりという人あらん。",
-  "en": "",
+  "en": "Some may say that, however easy printing has become, to publish such a book and force one's own narrow tastes on others is an act of bad manners.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "いかに印刷が容易なればとてこんな本を出版し自己の｜狭隘《きょうあい》なる趣味をもって他人に｜強《し》いんとするは｜無作法《ぶさほう》の｜仕業《しわざ》なりという人あらん。"
  },
  {
   "jp": "されどあえて答う。",
-  "en": "",
+  "en": "Yet I dare to answer.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "かかる話を聞きかかる処を見てきてのちこれを人に語りたがらざる者果してありや。",
-  "en": "",
+  "en": "Is there anyone, after hearing such tales and seeing such places, who would not want to tell others of them?",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "かかる話を聞きかかる｜処《ところ》を見てきてのちこれを人に語りたがらざる者｜果《はた》してありや。"
  },
  {
   "jp": "そのような沈黙にしてかつ慎み深き人は少なくも自分の友人の中にはあることなし。",
-  "en": "",
+  "en": "So silent and so discreet a person is, at least, not to be found among my friends.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "そのような沈黙にしてかつ｜慎《つつし》み深き人は少なくも自分の友人の中にはあることなし。"
  },
  {
   "jp": "いわんやわが九百年前の先輩『今昔物語』のごときはその当時にありてすでに今は昔の話なりしに反しこれはこれ目前の出来事なり。",
-  "en": "",
+  "en": "Moreover, our predecessor of nine hundred years ago, the Konjaku Monogatari, told tales that were already \"now long ago\" in its own day, whereas these are events before our very eyes.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "いわんやわが九百年前の｜先輩《せんぱい》『今昔物語』のごときはその当時にありてすでに今は昔の話なりしに反しこれはこれ目前の出来事なり。"
  },
  {
   "jp": "たとえ敬虔の意と誠実の態度とにおいてはあえて彼を凌ぐことを得という能わざらんも人の耳を経ること多からず人の口と筆とを倩いたること甚だ僅なりし点においては彼の淡泊無邪気なる大納言殿かえって来たり聴くに値せり。",
-  "en": "",
+  "en": "Even if I cannot claim to surpass it in reverence of spirit and sincerity of attitude, yet in that these tales have not passed through many ears, and have borrowed very little of other people's mouths and pens, that plain and guileless Lord Dainagon would, on the contrary, find them worth coming to hear.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "たとえ｜敬虔《けいけん》の意と誠実の態度とにおいてはあえて彼を｜凌《しの》ぐことを｜得《う》という能わざらんも人の耳を｜経《ふ》ること多からず人の口と筆とを｜倩《やと》いたること甚だ｜僅《わずか》なりし点においては彼の淡泊無邪気なる｜大納言殿《だいなごんどの》かえって来たり聴くに値せり。"
  },
  {
   "jp": "近代の御伽百物語の徒に至りてはその志やすでに陋かつ決してその談の妄誕にあらざることを誓いえず。",
-  "en": "",
+  "en": "As for the modern writers of the Otogi Hyaku Monogatari sort, their aims were already base, and they could never swear that their stories were not wild inventions.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "近代の｜御伽百物語《おとぎひゃくものがたり》の徒に至りてはその｜志《こころざし》やすでに｜陋《ろう》かつ決してその談の｜妄誕《もうたん》にあらざることを誓いえず。"
  },
  {
   "jp": "窃にもってこれと隣を比するを恥とせり。",
-  "en": "",
+  "en": "I would privately be ashamed to have this book set beside them as a neighbor.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜窃《ひそか》にもってこれと隣を比するを恥とせり。"
  },
  {
   "jp": "要するにこの書は現在の事実なり。",
-  "en": "",
+  "en": "In short, this book is a record of present fact.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "単にこれのみをもってするも立派なる存在理由ありと信ず。",
-  "en": "",
+  "en": "I believe that this alone gives it ample reason to exist.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "ただ鏡石子は年わずかに二十四五自分もこれに十歳長ずるのみ。",
-  "en": "",
+  "en": "Only, Kyoseki is a mere twenty-four or twenty-five, and I am no more than ten years older.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "今の事業多き時代に生まれながら問題の大小をも弁えず、その力を用いるところ当を失えりという人あらば如何。",
-  "en": "",
+  "en": "What if someone should say that, born in an age so full of work to be done, we cannot tell large questions from small and have spent our strength where it does not belong?",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "今の事業多き時代に生まれながら問題の大小をも｜弁《わきま》えず、その力を用いるところ｜当《とう》を失えりという人あらば｜如何《いかん》。"
  },
  {
   "jp": "明神の山の木兎のごとくあまりにその耳を尖らしあまりにその眼を丸くし過ぎたりと責むる人あらば如何。",
-  "en": "",
+  "en": "What if someone should reproach us that, like the horned owl of Myojin hill, we have pricked up our ears too sharply and opened our eyes too round?",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "明神の山の｜木兎《みみずく》のごとくあまりにその耳を｜尖《とが》らしあまりにその眼を丸くし過ぎたりと｜責《せ》むる人あらば如何。"
  },
  {
   "jp": "はて是非もなし。",
-  "en": "",
+  "en": "Well, it cannot be helped.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "この責任のみは自分が負わねばならぬなり。",
-  "en": "",
+  "en": "This responsibility alone I must bear myself.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "おきなさび飛ばず鳴かざるをちかたの森のふくろふ笑ふらんかも",
-  "en": "",
+  "en": "Aged and grave, it neither flies nor cries: / the owl in the far-off wood, / is it laughing at us, perhaps?",
   "para_break": true,
   "kind": "epigraph"
  }

@@ -1,10 +1,11 @@
 [
  {
-  "jp": "四〇〜五五",
-  "en": "Tales 40 to 55",
+  "jp": "狼と猿の経立と山の鳥",
+  "en": "Wolves, Monkeys, and Mountain Birds",
   "para_break": true,
   "kind": "title",
-  "tts_jp": "第40話から第55話"
+  "tts_jp": "狼と猿の経立と山の鳥。第40話から第55話。",
+  "tts_en": "Wolves, Monkeys, and Mountain Birds. Tales 40 to 55."
  },
  {
   "jp": "四〇",
@@ -16,13 +17,13 @@
  },
  {
   "jp": "草の長さ三寸あれば狼は身を隠すといえり。",
-  "en": "",
+  "en": "It is said that if the grass is three sun (about four inches) long, a wolf can hide itself in it.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "草木の色の移り行くにつれて、狼の毛の色も季節ごとに変りて行くものなり。",
-  "en": "",
+  "en": "As the colors of the grasses and trees change, the color of the wolf's coat also changes with each season.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜草木《そうもく》の色の移り行くにつれて、狼の毛の色も｜季節《きせつ》ごとに変りて行くものなり。"
@@ -37,34 +38,34 @@
  },
  {
   "jp": "和野の佐々木嘉兵衛、或る年境木越の大谷地へ狩にゆきたり。",
-  "en": "",
+  "en": "One year Kahei Sasaki of Wano went hunting at the great marsh of Sakaige-goe.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "和野の佐々木嘉兵衛、或る年｜境木越《さかいげごえ》の｜大谷地《おおやち》へ狩にゆきたり。"
  },
  {
   "jp": "死助の方より走れる原なり。",
-  "en": "",
+  "en": "It is a moor that runs out from the direction of Shisuke.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜死助《しすけ》の方より走れる原なり。"
  },
  {
   "jp": "秋の暮のことにて木の葉は散り尽し山もあらわなり。",
-  "en": "",
+  "en": "It was late autumn, the leaves had all fallen, and the mountains lay bare.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "向うの峯より何百とも知れぬ狼此方へ群れて走りくるを見て恐ろしさに堪えず、樹の梢に上りてありしに、その樹の下を夥しき足音して走り過ぎ北の方へ行けり。",
-  "en": "",
+  "en": "He saw countless hundreds of wolves come running in a pack toward him from the peak opposite, and, unable to bear his fear, he climbed to the top of a tree; beneath that tree they ran past with a tremendous sound of feet and went off to the north.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜向《むこ》うの峯より何百とも知れぬ狼此方へ｜群《む》れて走りくるを見て恐ろしさに堪えず、樹の｜梢《こずえ》に｜上《のぼ》りてありしに、その樹の下を｜夥《おびただ》しき足音して走り過ぎ北の方へ行けり。"
  },
  {
   "jp": "そのころより遠野郷には狼甚だ少なくなれりとのことなり。",
-  "en": "",
+  "en": "It is said that from about that time the wolves in the Tono region became very few.",
   "para_break": false,
   "kind": "body"
  },
@@ -78,90 +79,90 @@
  },
  {
   "jp": "六角牛山の麓にオバヤ、板小屋などいうところあり。",
-  "en": "",
+  "en": "At the foot of Mount Rokkoushi there are places called Obaya and Itagoya.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜六角牛《ろっこうし》山の｜麓《ふもと》にオバヤ、板小屋などいうところあり。"
  },
  {
   "jp": "広き萱山なり。",
-  "en": "",
+  "en": "They are broad hills of miscanthus grass.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "広き｜萱山《かややま》なり。"
  },
  {
   "jp": "村々より苅りに行く。",
-  "en": "",
+  "en": "People go there from many villages to cut it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "村々より｜苅《か》りに行く。"
  },
  {
   "jp": "ある年の秋飯豊村の者ども萱を苅るとて、岩穴の中より狼の子三匹を見出し、その二つを殺し一つを持ち帰りしに、その日より狼の飯豊衆の馬を襲うことやまず。",
-  "en": "",
+  "en": "One autumn, the people of Iide village, while cutting the grass, found three wolf cubs in a cave in the rocks; they killed two of them and took one home, and from that day the wolves never ceased to attack the horses of the Iide people.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ある年の秋｜飯豊村《いいでむら》の者ども萱を苅るとて、岩穴の中より狼の子三匹を見出し、その二つを殺し一つを持ち帰りしに、その日より狼の｜飯豊衆《いいでし》の馬を｜襲《おそ》うことやまず。"
  },
  {
   "jp": "外の村々の人馬にはいささかも害をなさず。",
-  "en": "",
+  "en": "They did not do the slightest harm to the people or horses of the other villages.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜外《ほか》の村々の人馬にはいささかも害をなさず。"
  },
  {
   "jp": "飯豊衆相談して狼狩をなす。",
-  "en": "",
+  "en": "The Iide people talked it over and held a wolf hunt.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "その中には相撲を取り平生力自慢の者あり。",
-  "en": "",
+  "en": "Among them were men who wrestled sumo and were always proud of their strength.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その中には｜相撲《すもう》を取り｜平生《へいぜい》｜力自慢《ちからじまん》の者あり。"
  },
  {
   "jp": "さて野に出でて見るに、雄の狼は遠くにおりて来たらず。",
-  "en": "",
+  "en": "When they went out onto the moor, the male wolf stayed far off and did not come.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "さて野に｜出《い》でて見るに、｜雄《おす》の狼は遠くにおりて｜来《き》たらず。"
  },
  {
   "jp": "雌狼一つ鉄という男に飛びかかりたるを、ワッポロを脱ぎて腕に巻き、やにわにその狼の口の中に突き込みしに、狼これを噛む。",
-  "en": "",
+  "en": "A female wolf sprang at a man named Tetsu; he took off his wappore, wrapped it around his arm, and at once thrust it into the wolf's mouth, and the wolf bit down on it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜雌《めす》狼一つ鉄という男に飛びかかりたるを、ワッポロを脱ぎて｜腕《うで》に巻き、やにわにその狼の口の中に突き込みしに、狼これを｜噛《か》む。"
  },
  {
   "jp": "なお強く突き入れながら人を喚ぶに、誰も誰も怖れて近よらず。",
-  "en": "",
+  "en": "Still thrusting it in hard, he called for help, but every one of them was afraid and none came near.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "なお強く突き入れながら人を｜喚《よ》ぶに、誰も誰も｜怖《おそ》れて近よらず。"
  },
  {
   "jp": "その間に鉄の腕は狼の腹まで入り、狼は苦しまぎれに鉄の腕骨を噛み砕きたり。",
-  "en": "",
+  "en": "Meanwhile Tetsu's arm went in as far as the wolf's belly, and the wolf in its agony bit through and crushed the bones of his arm.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その間に鉄の腕は狼の腹まで｜入《はい》り、狼は苦しまぎれに鉄の腕骨を｜噛《か》み｜砕《くだ》きたり。"
  },
  {
   "jp": "狼はその場にて死したれども、鉄も担がれて帰り程なく死したり。",
-  "en": "",
+  "en": "The wolf died on the spot, but Tetsu too was carried home and died before long.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "狼はその場にて死したれども、鉄も｜担《かつ》がれて帰り｜程《ほど》なく死したり。"
  },
  {
   "jp": "○ワッポロは上羽織のことなり。",
-  "en": "",
+  "en": "Note: A wappore is an outer haori coat.",
   "para_break": true,
   "kind": "note"
  },
@@ -175,41 +176,41 @@
  },
  {
   "jp": "一昨年の『遠野新聞』にもこの記事を載せたり。",
-  "en": "",
+  "en": "This story was also printed in the Tono Shimbun the year before last.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "上郷村の熊という男、友人とともに雪の日に六角牛に狩に行き谷深く入りしに、熊の足跡を見出でたれば、手分してその跡を覔め、自分は峯の方を行きしに、とある岩の陰より大なる熊此方を見る。",
-  "en": "",
+  "en": "A man called Kuma of Kamigo village went hunting on Mount Rokkoushi with a friend on a snowy day and went deep into a valley, where they found the tracks of a bear; they split up to follow the tracks, and as he went along toward the peak, a large bear looked at him from behind a certain rock.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜上郷《かみごう》村の熊という男、友人とともに雪の日に六角牛に狩に行き谷深く入りしに、熊の足跡を見出でたれば、｜手分《てわけ》してその跡を｜覔《もと》め、自分は峯の方を行きしに、とある岩の｜陰《かげ》より大なる熊此方を見る。"
  },
  {
   "jp": "矢頃あまりに近かりしかば、銃をすてて熊に抱えつき雪の上を転びて、谷へ下る。",
-  "en": "",
+  "en": "The distance was too close to shoot, so he threw down his gun, grappled the bear, and rolled with it over the snow down into the valley.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜矢頃《やごろ》あまりに近かりしかば、銃をすてて熊に｜抱《かか》えつき雪の上を｜転《ころ》びて、谷へ下る。"
  },
  {
   "jp": "連の男これを救わんと思えども力及ばず。",
-  "en": "",
+  "en": "His companion wanted to save him but could do nothing.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜連《つれ》の男これを救わんと思えども力及ばず。"
  },
  {
   "jp": "やがて谷川に落ち入りて、人の熊下になり水に沈みたりしかば、その隙に獣の熊を打ち取りぬ。",
-  "en": "",
+  "en": "Soon they fell into the mountain stream, and as Kuma the man ended up underneath and sank into the water, his companion took that chance and killed the bear.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "やがて谷川に落ち入りて、人の熊｜下《した》になり水に沈みたりしかば、その｜隙《ひま》に獣の熊を打ち取りぬ。"
  },
  {
   "jp": "水にも溺れず、爪の傷は数ヶ所受けたれども命に障ることはなかりき。",
-  "en": "",
+  "en": "Kuma did not drown either, and though he received claw wounds in several places, his life was not in danger.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "水にも｜溺《おぼ》れず、｜爪《つめ》の傷は数ヶ所受けたれども命に｜障《さわ》ることはなかりき。"
@@ -224,35 +225,35 @@
  },
  {
   "jp": "六角牛の峯続きにて、橋野という村の上なる山に金坑あり。",
-  "en": "",
+  "en": "On the mountain above a village called Hashino, along the ridge that continues from Mount Rokkoushi, there is a gold mine.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "六角牛の峯続きにて、｜橋野《はしの》という村の上なる山に｜金坑《きんこう》あり。"
  },
  {
   "jp": "この鉱山のために炭を焼きて生計とする者、これも笛の上手にて、ある日昼の間小屋におり、仰向に寝転びて笛を吹きてありしに、小屋の口なる垂菰をかかぐる者あり。",
-  "en": "",
+  "en": "There was a man who made his living by burning charcoal for this mine, and he too was skilled on the flute; one day at midday he was in his hut, lying on his back and playing the flute, when someone lifted the straw mat hanging at the entrance of the hut.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この鉱山のために炭を焼きて生計とする者、これも笛の｜上手《じょうず》にて、ある日｜昼《ひる》の｜間《あいだ》｜小屋《こや》におり、｜仰向《あおむき》に｜寝転《ねころ》びて笛を吹きてありしに、小屋の口なる｜垂菰《たれごも》をかかぐる者あり。"
  },
  {
   "jp": "驚きて見れば猿の経立なり。",
-  "en": "",
+  "en": "Startled, he looked, and it was a monkey futtachi.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "驚きて見れば猿の｜経立《ふったち》なり。"
  },
  {
   "jp": "恐ろしくて起き直りたれば、おもむろに彼方へ走り行きぬ。",
-  "en": "",
+  "en": "Frightened, he sat up, and it slowly ran off into the distance.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "恐ろしくて起き直りたれば、おもむろに｜彼方《かなた》へ走り行きぬ。"
  },
  {
   "jp": "○上閉伊郡栗橋村大字橋野。",
-  "en": "",
+  "en": "Note: The hamlet of Hashino, Kurihashi village, Kamihei district.",
   "para_break": true,
   "kind": "note"
  },
@@ -266,14 +267,14 @@
  },
  {
   "jp": "猿の経立はよく人に似て、女色を好み里の婦人を盗み去ること多し。",
-  "en": "",
+  "en": "The monkey futtachi closely resembles a human, loves women, and often steals women away from the villages.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "猿の｜経立《ふったち》はよく人に似て、女色を好み里の婦人を盗み去ること多し。"
  },
  {
   "jp": "松脂を毛に塗り砂をその上につけておる故、毛皮は鎧のごとく鉄砲の弾も通らず。",
-  "en": "",
+  "en": "Because it rubs pine resin into its fur and coats it with sand, its hide is like armor and even a gun's bullet will not go through.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜松脂《まつやに》を毛に｜塗《ぬ》り砂をその上につけておる故、｜毛皮《けがわ》は｜鎧《よろい》のごとく鉄砲の｜弾《たま》も｜通《とお》らず。"
@@ -288,34 +289,34 @@
  },
  {
   "jp": "栃内村の林崎に住む何某という男、今は五十に近し。",
-  "en": "",
+  "en": "A certain man who lives in Hayashizaki in Tochinai village is now close to fifty.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "栃内村の｜林崎《はやしざき》に住む何某という男、今は五十に近し。"
  },
  {
   "jp": "十年あまり前のことなり。",
-  "en": "",
+  "en": "This happened more than ten years ago.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "六角牛山に鹿を撃ちに行き、オキを吹きたりしに、猿の経立あり、これを真の鹿なりと思いしか、地竹を手にて分けながら、大なる口をあけ嶺の方より下り来たれり。",
-  "en": "",
+  "en": "He went to shoot deer on Mount Rokkoushi and blew his oki, and there was a monkey futtachi which, perhaps taking it for a real deer, came down from the ridge, parting the dwarf bamboo with its hands, its great mouth open.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "六角牛山に鹿を撃ちに行き、オキを吹きたりしに、猿の経立あり、これを｜真《まこと》の鹿なりと思いしか、｜地竹《じだけ》を手にて｜分《わ》けながら、大なる口をあけ嶺の方より｜下《くだ》り来たれり。"
  },
  {
   "jp": "胆潰れて笛を吹きやめたれば、やがて反れて谷の方へ走り行きたり。",
-  "en": "",
+  "en": "His nerve broke and he stopped blowing the call, and soon it turned aside and ran off toward the valley.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜胆《きも》｜潰《つぶ》れて笛を吹きやめたれば、やがて｜反《そ》れて谷の方へ走り行きたり。"
  },
  {
   "jp": "○オキとは鹿笛のことなり。",
-  "en": "",
+  "en": "Note: An oki is a deer call.",
   "para_break": true,
   "kind": "note"
  },
@@ -329,20 +330,20 @@
  },
  {
   "jp": "この地方にて子供をおどす言葉に、六角牛の猿の経立が来るぞということ常の事なり。",
-  "en": "",
+  "en": "In this region it is a common thing for people to frighten children by saying, \"The monkey futtachi of Rokkoushi is coming!\"",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "この地方にて子供をおどす｜言葉《ことば》に、六角牛の猿の経立が来るぞということ常の事なり。"
  },
  {
   "jp": "この山には猿多し。",
-  "en": "",
+  "en": "There are many monkeys on this mountain.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "緒挊の滝を見に行けば、崖の樹の梢にあまたおり、人を見れば遁げながら木の実などを擲ちて行くなり。",
-  "en": "",
+  "en": "If you go to see the Ogase falls, many of them are in the tops of the trees on the cliffs, and when they see people they run away while throwing down tree nuts and the like.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜緒挊《おがせ》の｜滝《たき》を見に行けば、｜崖《がけ》の樹の｜梢《こずえ》にあまたおり、人を見れば｜遁《に》げながら木の｜実《み》などを｜擲《なげう》ちて行くなり。"
@@ -357,7 +358,7 @@
  },
  {
   "jp": "仙人峠にもあまた猿おりて行人に戯れ石を打ちつけなどす。",
-  "en": "",
+  "en": "On Sennin Pass too there are many monkeys, which play tricks on travelers and throw stones at them.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜仙人峠《せんにんとうげ》にもあまた猿おりて行人に｜戯《たわむ》れ石を打ちつけなどす。"
@@ -372,48 +373,48 @@
  },
  {
   "jp": "仙人峠は登り十五里降り十五里あり。",
-  "en": "",
+  "en": "Sennin Pass is fifteen ri going up and fifteen ri going down.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "仙人峠は登り十五里｜降《くだ》り十五里あり。"
  },
  {
   "jp": "その中ほどに仙人の像を祀りたる堂あり。",
-  "en": "",
+  "en": "Halfway along it there is a hall in which an image of a sennin (a mountain hermit) is enshrined.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "この堂の壁には旅人がこの山中にて遭いたる不思議の出来事を書き識すこと昔よりの習なり。",
-  "en": "",
+  "en": "It has been the custom since long ago for travelers to write on the walls of this hall the strange things they have met with in these mountains.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この堂の｜壁《かべ》には旅人がこの山中にて遭いたる不思議の出来事を書き｜識《しる》すこと昔よりの｜習《ならい》なり。"
  },
  {
   "jp": "例えば、我は越後の者なるが、何月何日の夜、この山路にて若き女の髪を垂れたるに逢えり。",
-  "en": "",
+  "en": "For example: \"I am a man of Echigo, and on the night of such a day of such a month, on this mountain road, I met a young woman with her hair hanging loose.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "例えば、我は越後の者なるが、何月何日の夜、この｜山路《やまみち》にて若き女の髪を｜垂《た》れたるに逢えり。"
  },
  {
   "jp": "こちらを見てにこと笑いたりという類なり。",
-  "en": "",
+  "en": "She looked at me and smiled,\" and things of that kind.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "こちらを見てにこと笑いたりという｜類《たぐい》なり。"
  },
  {
   "jp": "またこの所にて猿に悪戯をせられたりとか、三人の盗賊に逢えりというようなる事をも記せり。",
-  "en": "",
+  "en": "Also written there are things such as being played tricks on by monkeys at this spot, or meeting three robbers.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "またこの所にて猿に｜悪戯《いたずら》をせられたりとか、三人の盗賊に逢えりというようなる事をも｜記《しる》せり。"
  },
  {
   "jp": "○この一里も小道なり。",
-  "en": "",
+  "en": "Note: These ri, too, are small ri.",
   "para_break": true,
   "kind": "note"
  },
@@ -427,41 +428,41 @@
  },
  {
   "jp": "死助の山にカッコ花あり。",
-  "en": "",
+  "en": "On the mountain of Shisuke there is the kakko flower.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜死助《しすけ》の山にカッコ花あり。"
  },
  {
   "jp": "遠野郷にても珍しという花なり。",
-  "en": "",
+  "en": "It is a flower said to be rare even in the Tono region.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "五月閑古鳥の啼くころ、女や子どもこれを採りに山へ行く。",
-  "en": "",
+  "en": "In the fifth month, when the cuckoo (kankodori) calls, women and children go to the mountain to pick it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "五月｜閑古鳥《かんこどり》の｜啼《な》くころ、女や子どもこれを｜採《と》りに山へ行く。"
  },
  {
   "jp": "酢の中に漬けて置けば紫色になる。",
-  "en": "",
+  "en": "If you steep it in vinegar, it turns purple.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜酢《す》の中に｜漬《つ》けて置けば｜紫色《むらさきいろ》になる。"
  },
  {
   "jp": "酸漿の実のように吹きて遊ぶなり。",
-  "en": "",
+  "en": "They blow it and play with it as they do with the fruit of the ground cherry (hozuki).",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜酸漿《ほおずき》の｜実《み》のように吹きて遊ぶなり。"
  },
  {
   "jp": "この花を採ることは若き者の最も大なる遊楽なり。",
-  "en": "",
+  "en": "Picking this flower is the greatest pleasure of the young people.",
   "para_break": false,
   "kind": "body"
  },
@@ -475,55 +476,55 @@
  },
  {
   "jp": "山にはさまざまの鳥住めど、最も寂しき声の鳥はオット鳥なり。",
-  "en": "",
+  "en": "Many kinds of birds live in the mountains, but the bird with the loneliest voice is the otto bird.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "山にはさまざまの鳥｜住《す》めど、最も｜寂《さび》しき声の鳥はオット鳥なり。"
  },
  {
   "jp": "夏の夜中に啼く。",
-  "en": "",
+  "en": "It calls in the middle of summer nights.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "夏の｜夜中《よなか》に｜啼《な》く。"
  },
  {
   "jp": "浜の大槌より駄賃附の者など峠を越え来たれば、遥に谷底にてその声を聞くといえり。",
-  "en": "",
+  "en": "It is said that packhorse drivers and others crossing the pass from Otsuchi on the coast hear its voice far down at the bottom of the valley.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "浜の｜大槌《おおづち》より｜駄賃附《だちんづけ》の者など峠を越え来たれば、｜遥《はるか》に谷底にてその声を聞くといえり。"
  },
  {
   "jp": "昔ある長者の娘あり。",
-  "en": "",
+  "en": "Long ago there was the daughter of a rich man.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "またある長者の男の子と親しみ、山に行きて遊びしに、男見えずなりたり。",
-  "en": "",
+  "en": "She was close with the son of another rich man, and they went to the mountain to play, and the boy disappeared.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "またある長者の男の子と｜親《した》しみ、山に行きて遊びしに、男見えずなりたり。"
  },
  {
   "jp": "夕暮になり夜になるまで探しあるきしが、これを見つくることをえずして、ついにこの鳥になりたりという。",
-  "en": "",
+  "en": "She searched and walked about until evening came and then night, but she could not find him, and in the end, it is said, she became this bird.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "夕暮になり夜になるまで｜探《さが》しあるきしが、これを見つくることをえずして、ついにこの鳥になりたりという。"
  },
  {
   "jp": "オットーン、オットーンというは夫のことなり。",
-  "en": "",
+  "en": "Its call, \"Ottoon, ottoon,\" means \"husband\" (otto).",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "オットーン、オットーンというは｜夫《おっと》のことなり。"
  },
  {
   "jp": "末の方かすれてあわれなる鳴声なり。",
-  "en": "",
+  "en": "It is a pitiful cry, growing hoarse at the end.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "末の方かすれてあわれなる｜鳴声《なきごえ》なり。"
@@ -538,52 +539,52 @@
  },
  {
   "jp": "馬追鳥は時鳥に似て少し大きく、羽の色は赤に茶を帯び、肩には馬の綱のようなる縞あり。",
-  "en": "",
+  "en": "The umaoi bird (the horse-driving bird) resembles the hototogisu (a small cuckoo) but is a little larger; its feathers are red tinged with brown, and on its shoulders it has stripes like a horse's halter rope.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜馬追鳥《うまおいどり》は｜時鳥《ほととぎす》に似て｜少《すこ》し大きく、｜羽《はね》の色は赤に茶を｜帯《お》び、肩には馬の｜綱《つな》のようなる｜縞《しま》あり。"
  },
  {
   "jp": "胸のあたりにクツゴコ（口籠）のようなるかたあり。",
-  "en": "",
+  "en": "Around its breast it has a pattern like a kutsugoko (a muzzle).",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "これも或る長者が家の奉公人、山へ馬を放しに行き、家に帰らんとするに一匹不足せり。",
-  "en": "",
+  "en": "This bird too was once the servant of a certain rich man; he went to the mountain to let the horses out to graze, and when he was about to return home, one horse was missing.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "これも｜或《あ》る長者が家の奉公人、山へ馬を｜放《はな》しに行き、家に帰らんとするに一匹不足せり。"
  },
  {
   "jp": "夜通しこれを求めあるきしがついにこの鳥となる。",
-  "en": "",
+  "en": "He walked all night searching for it and at last became this bird.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "アーホー、アーホーと啼くはこの地方にて野におる馬を追う声なり。",
-  "en": "",
+  "en": "Its call, \"Aaho, aaho,\" is the cry used in this region to drive horses that are out in the fields.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "年により馬追鳥里にきて啼くことあるは飢饉の前兆なり。",
-  "en": "",
+  "en": "When, in some years, the umaoi bird comes to the villages and calls, it is a sign of famine to come.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "年により馬追鳥｜里《さと》にきて啼くことあるは｜飢饉《ききん》の前兆なり。"
  },
  {
   "jp": "深山には常に住みて啼く声を聞くなり。",
-  "en": "",
+  "en": "Deep in the mountains it always lives, and its cry can be heard there.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "○クツゴコは馬の口に嵌める網の袋なり。",
-  "en": "",
+  "en": "Note: A kutsugoko is a net bag fitted over a horse's mouth.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○クツゴコは馬の口に｜嵌《は》める網の袋なり。"
@@ -598,46 +599,46 @@
  },
  {
   "jp": "郭公と時鳥とは昔ありし姉妹なり。",
-  "en": "",
+  "en": "The cuckoo (kakko) and the hototogisu were sisters long ago.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜郭公《かっこう》と｜時鳥《ほととぎす》とは昔ありし｜姉妹《あねいもと》なり。"
  },
  {
   "jp": "郭公は姉なるがある時芋を掘りて焼き、そのまわりの堅きところを自ら食い、中の軟かなるところを妹に与えたりしを、妹は姉の食う分は一層旨かるべしと想いて、庖丁にてその姉を殺せしに、たちまちに鳥となり、ガンコ、ガンコと啼きて飛び去りぬ。",
-  "en": "",
+  "en": "The cuckoo was the elder sister; one time she dug up some potatoes and roasted them, ate the hard parts around the outside herself, and gave the soft parts in the middle to her younger sister; but the younger sister, thinking that the part her elder sister ate must be even more delicious, killed her with a kitchen knife, and at once the elder sister became a bird and flew away crying, \"Ganko, ganko.\"",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "郭公は姉なるがある時｜芋《いも》を掘りて焼き、そのまわりの｜堅《かた》きところを自ら食い、中の｜軟《やわら》かなるところを妹に与えたりしを、妹は姉の食う｜分《ぶん》は一層｜旨《うま》かるべしと想いて、｜庖丁《ほうちょう》にてその姉を殺せしに、たちまちに鳥となり、ガンコ、ガンコと啼きて飛び去りぬ。"
  },
  {
   "jp": "ガンコは方言にて堅いところということなり。",
-  "en": "",
+  "en": "Ganko in the dialect means \"the hard part.\"",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "妹さてはよきところをのみおのれにくれしなりけりと思い、悔恨に堪えず、やがてまたこれも鳥になりて庖丁かけたと啼きたりという。",
-  "en": "",
+  "en": "The younger sister then realized that her sister had given her only the good part, and unable to bear her remorse, she too soon became a bird, and it is said she cried, \"Hocho kaketa\" (\"I struck with the knife\").",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "遠野にては時鳥のことを庖丁かけと呼ぶ。",
-  "en": "",
+  "en": "In Tono the hototogisu is called hocho-kake.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "盛岡辺にては時鳥はどちゃへ飛んでたと啼くという。",
-  "en": "",
+  "en": "Around Morioka, it is said, the hototogisu cries, \"Docha e tonde ta\" (\"Where did she fly off to?\").",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜盛岡《もりおか》辺にては時鳥はどちゃへ飛んでたと啼くという。"
  },
  {
   "jp": "○この芋は馬鈴薯のことなり。",
-  "en": "",
+  "en": "Note: These potatoes are white potatoes.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○この芋は｜馬鈴薯《ばれいしょ》のことなり。"
@@ -652,95 +653,95 @@
  },
  {
   "jp": "閉伊川の流れには淵多く恐ろしき伝説少なからず。",
-  "en": "",
+  "en": "Along the course of the Hei River there are many deep pools, and not a few frightening legends.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜閉伊川《へいがわ》の｜流《なが》れには｜淵《ふち》多く恐ろしき伝説少なからず。"
  },
  {
   "jp": "小国川との落合に近きところに、川井という村あり。",
-  "en": "",
+  "en": "Near the place where it meets the Oguni River there is a village called Kawai.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "小国川との落合に近きところに、｜川井《かわい》という村あり。"
  },
  {
   "jp": "その村の長者の奉公人、ある淵の上なる山にて樹を伐るとて、斧を水中に取り落したり。",
-  "en": "",
+  "en": "A servant of the rich man of that village was cutting trees on the mountain above a certain pool when he dropped his axe into the water.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その村の長者の奉公人、ある淵の上なる山にて樹を伐るとて、｜斧《おの》を水中に｜取《と》り｜落《おと》したり。"
  },
  {
   "jp": "主人の物なれば淵に入りてこれを探りしに、水の底に入るままに物音聞ゆ。",
-  "en": "",
+  "en": "Since it belonged to his master, he went into the pool to search for it, and as he went down to the bottom of the water he heard sounds.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "主人の物なれば淵に入りてこれを｜探《さぐ》りしに、水の底に入るままに物音聞ゆ。"
  },
  {
   "jp": "これを求めて行くに岩の陰に家あり。",
-  "en": "",
+  "en": "Following them, he found a house in the shadow of a rock.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "奥の方に美しき娘機を織りていたり。",
-  "en": "",
+  "en": "In the back of it a beautiful young woman sat weaving at a loom.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "奥の方に美しき娘｜機《はた》を織りていたり。"
  },
  {
   "jp": "そのハタシに彼の斧は立てかけてありたり。",
-  "en": "",
+  "en": "His axe was leaning against the frame (hatashi) of that loom.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "これを返したまわらんという時、振り返りたる女の顔を見れば、二三年前に身まかりたる我が主人の娘なり。",
-  "en": "",
+  "en": "When he asked her to please give it back, the woman turned around, and when he saw her face, it was his master's daughter, who had died two or three years before.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "斧は返すべければ我がこの所にあることを人にいうな。",
-  "en": "",
+  "en": "\"I will return the axe, so do not tell anyone that I am in this place.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "斧は返すべければ我がこの｜所《ところ》にあることを人にいうな。"
  },
  {
   "jp": "その礼としてはその方身上良くなり、奉公をせずともすむようにして遣らんといいたり。",
-  "en": "",
+  "en": "In return for that, I will make your fortunes good, so that you need not go on serving others,\" she said.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その礼としてはその方｜身上《しんしょう》｜良《よ》くなり、奉公をせずともすむようにして｜遣《や》らんといいたり。"
  },
  {
   "jp": "そのためなるか否かは知らず、その後胴引などいう博奕に不思議に勝ち続けて金溜り、ほどなく奉公をやめ家に引き込みて中ぐらいの農民になりたれど、この男は疾くに物忘れして、この娘のいいしことも心づかずしてありしに、或る日同じ淵の辺を過ぎて町へ行くとて、ふと前の事を思い出し、伴なえる者に以前かかることありきと語りしかば、やがてその噂は近郷に伝わりぬ。",
-  "en": "",
+  "en": "Whether it was because of this or not is not known, but afterward he kept winning strangely at a kind of gambling called dobiki and piled up money, and before long he left service, settled in his own house, and became a farmer of middling means; but this man soon forgot things, and had given no thought to what the young woman had said, until one day, passing by the edge of the same pool on his way to town, he suddenly remembered what had happened before and told his companion that such a thing had once occurred, and soon the rumor spread through the nearby villages.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "そのためなるか否かは知らず、その後｜胴引《どうびき》などいう｜博奕《ばくち》に不思議に勝ち｜続《つづ》けて｜金《かね》｜溜《たま》り、ほどなく奉公をやめ家に引き込みて｜中《ちゅう》ぐらいの農民になりたれど、この男は｜疾《と》くに物忘れして、この娘のいいしことも心づかずしてありしに、或る日同じ淵の｜辺《ほとり》を｜過《す》ぎて町へ行くとて、ふと前の事を思い出し、｜伴《とも》なえる者に以前かかることありきと語りしかば、やがてその｜噂《うわさ》は近郷に伝わりぬ。"
  },
  {
   "jp": "その頃より男は家産再び傾き、また昔の主人に奉公して年を経たり。",
-  "en": "",
+  "en": "From about that time the man's fortunes declined again, and he once more served his old master for many years.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その頃より男は家産再び｜傾《かたむ》き、また昔の主人に奉公して年を経たり。"
  },
  {
   "jp": "家の主人は何と思いしにや、その淵に何荷ともなく熱湯を注ぎ入れなどしたりしが、何の効もなかりしとのことなり。",
-  "en": "",
+  "en": "The head of the house, with what thought in mind no one knows, poured countless loads of boiling water into that pool, but it is said this had no effect at all.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "家の主人は何と思いしにや、その淵に｜何荷《なんが》ともなく熱湯を｜注《そそ》ぎ入れなどしたりしが、何の効もなかりしとのことなり。"
  },
  {
   "jp": "○下閉伊郡川井村大字川井、川井はもちろん川合の義なるべし。",
-  "en": "",
+  "en": "Note: The hamlet of Kawai, Kawai village, Shimohei district; the name Kawai, written \"river well,\" no doubt stands for Kawai meaning \"meeting of rivers.\"",
   "para_break": true,
   "kind": "note"
  },
@@ -754,123 +755,123 @@
  },
  {
   "jp": "川には川童多く住めり。",
-  "en": "",
+  "en": "Many kappa live in the rivers.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "川には｜川童《かっぱ》多く住めり。"
  },
  {
   "jp": "猿ヶ石川ことに多し。",
-  "en": "",
+  "en": "There are especially many in the Sarugaishi River.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "松崎村の川端の家にて、二代まで続けて川童の子を孕みたる者あり。",
-  "en": "",
+  "en": "In a house by the river in Matsuzaki village, there were women in two generations in a row who became pregnant with a kappa's child.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "松崎村の｜川端《かわばた》の｜家《うち》にて、二代まで続けて川童の子を｜孕《はら》みたる者あり。"
  },
  {
   "jp": "生れし子は斬り刻みて一升樽に入れ、土中に埋めたり。",
-  "en": "",
+  "en": "The children that were born were cut into pieces, put into a one-sho cask, and buried in the ground.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "生れし子は｜斬《き》り｜刻《きざ》みて｜一升樽《いっしょうだる》に入れ、土中に｜埋《うず》めたり。"
  },
  {
   "jp": "その形きわめて醜怪なるものなりき。",
-  "en": "",
+  "en": "Their shape was extremely hideous.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その｜形《かたち》きわめて醜怪なるものなりき。"
  },
  {
   "jp": "女の婿の里は新張村の何某とて、これも川端の家なり。",
-  "en": "",
+  "en": "The family home of the woman's husband was the house of So-and-so in Niibari village, and it too was a house by the river.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "女の｜婿《むこ》の里は｜新張《にいばり》村の何某とて、これも川端の家なり。"
  },
  {
   "jp": "その主人人にその始終を語れり。",
-  "en": "",
+  "en": "The head of that house told people the whole story.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その主人｜人《ひと》にその｜始終《しじゅう》を語れり。"
  },
  {
   "jp": "かの家の者一同ある日畠に行きて夕方に帰らんとするに、女川の汀に踞りてにこにこと笑いてあり。",
-  "en": "",
+  "en": "One day all the people of the house went to the fields, and as they were about to return in the evening, the woman was crouching at the water's edge, smiling and smiling.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "かの家の者一同ある日｜畠《はたけ》に行きて夕方に帰らんとするに、女川の｜汀《みぎわ》に｜踞《うずくま》りてにこにこと笑いてあり。"
  },
  {
   "jp": "次の日は昼の休みにまたこの事あり。",
-  "en": "",
+  "en": "The next day, at the midday rest, the same thing happened again.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "次の日は｜昼《ひる》の休みにまたこの事あり。"
  },
  {
   "jp": "かくすること日を重ねたりしに、次第にその女のところへ村の何某という者夜々通うという噂立ちたり。",
-  "en": "",
+  "en": "This went on day after day, and gradually a rumor arose that a man of the village called So-and-so was visiting the woman night after night.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "かくすること日を重ねたりしに、次第にその女のところへ村の何某という者｜夜々《よるよる》｜通《かよ》うという｜噂《うわさ》立ちたり。"
  },
  {
   "jp": "始めには婿が浜の方へ駄賃附に行きたる留守をのみ窺いたりしが、のちには婿と寝たる夜さえくるようになれり。",
-  "en": "",
+  "en": "At first he watched only for the times when her husband was away driving packhorses toward the coast, but later he came even on nights when she slept with her husband.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "始めには婿が浜の方へ｜駄賃附《だちんづけ》に行きたる｜留守《るす》をのみ｜窺《うかが》いたりしが、のちには｜婿《むこ》と｜寝《ね》たる｜夜《よる》さえくるようになれり。"
  },
  {
   "jp": "川童なるべしという評判だんだん高くなりたれば、一族の者集まりてこれを守れどもなんの甲斐もなく、婿の母も行きて娘の側に寝たりしに、深夜にその娘の笑う声を聞きて、さては来てありと知りながら身動きもかなわず、人々いかにともすべきようなかりき。",
-  "en": "",
+  "en": "As the talk that it must be a kappa grew louder and louder, the whole family gathered to guard her, but to no avail, and the husband's mother also went and slept beside the young wife; deep in the night she heard the young wife laughing and knew that it had come, yet she could not move at all, and no one could do anything about it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "川童なるべしという評判だんだん高くなりたれば、一族の者集まりてこれを守れどもなんの｜甲斐《かい》もなく、婿の母も行きて娘の｜側《かたわら》に｜寝《ね》たりしに、深夜にその娘の笑う声を聞きて、さては来てありと知りながら身動きもかなわず、人々いかにともすべきようなかりき。"
  },
  {
   "jp": "その産はきわめて難産なりしが、或る者のいうには、馬槽に水をたたえその中にて産まば安く産まるべしとのことにて、これを試みたれば果してその通りなりき。",
-  "en": "",
+  "en": "The birth was extremely difficult, but someone said that if she gave birth in a horse trough filled with water, the birth would be easy, and when they tried it, it turned out just so.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その産はきわめて難産なりしが、或る者のいうには、｜馬槽《うまふね》に水をたたえその中にて｜産《う》まば安く産まるべしとのことにて、これを試みたれば果してその通りなりき。"
  },
  {
   "jp": "その子は手に水掻あり。",
-  "en": "",
+  "en": "The child had webs on its hands.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その子は手に｜水掻《みずかき》あり。"
  },
  {
   "jp": "この娘の母もまたかつて川童の子を産みしことありという。",
-  "en": "",
+  "en": "It is said that this young woman's mother too had once given birth to a kappa's child.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "二代や三代の因縁にはあらずという者もあり。",
-  "en": "",
+  "en": "Some say it is a bond of fate that goes back more than two or three generations.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "この家も如法の豪家にて何の某という士族なり。",
-  "en": "",
+  "en": "This house too is a truly wealthy one, of the shizoku (samurai descent) class, named So-and-so.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この家も｜如法《にょほう》の豪家にて何の某という士族なり。"
  },
  {
   "jp": "村会議員をしたることもあり。",
-  "en": "",
+  "en": "Its head has also served as a member of the village assembly.",
   "para_break": false,
   "kind": "body"
  }

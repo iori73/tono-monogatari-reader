@@ -1,10 +1,11 @@
 [
  {
-  "jp": "八一〜九二",
-  "en": "Tales 81 to 92",
+  "jp": "まぼろしと天狗",
+  "en": "Apparitions and Tengu",
   "para_break": true,
   "kind": "title",
-  "tts_jp": "第81話から第92話"
+  "tts_jp": "まぼろしと天狗。第81話から第92話。",
+  "tts_en": "Apparitions and Tengu. Tales 81 to 92."
  },
  {
   "jp": "八一",
@@ -16,40 +17,40 @@
  },
  {
   "jp": "栃内の字野崎に前川万吉という人あり。",
-  "en": "",
+  "en": "In Nozaki, a hamlet of Tochinai village, there was a man named Mankichi Maekawa.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "栃内の字｜野崎《のざき》に前川万吉という人あり。"
  },
  {
   "jp": "二三年前に三十余にて亡くなりたり。",
-  "en": "",
+  "en": "He died two or three years ago, in his thirties.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "この人も死ぬる二三年前に夜遊びに出でて帰りしに、門の口より廻り縁に沿いてその角まで来たるとき、六月の月夜のことなり、何心なく雲壁を見れば、ひたとこれにつきて寝たる男あり。",
-  "en": "",
+  "en": "Two or three years before his death, this man too had gone out visiting at night and was coming home; when he had come in at the gate and along the veranda to its corner, on a moonlit night in the sixth month, he happened to glance at the kumokabe, and there was a man lying pressed flat against it.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この人も死ぬる二三年前に夜遊びに出でて帰りしに、｜門《かど》の｜口《くち》より｜廻《まわ》り｜縁《えん》に沿いてその｜角《かど》まで来たるとき、六月の月夜のことなり、｜何心《なにごころ》なく｜雲壁《くもかべ》を見れば、ひたとこれにつきて寝たる男あり。"
  },
  {
   "jp": "色の蒼ざめたる顔なりき。",
-  "en": "",
+  "en": "His face was deathly pale.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "色の｜蒼《あお》ざめたる顔なりき。"
  },
  {
   "jp": "大いに驚きて病みたりしがこれも何の前兆にてもあらざりき。",
-  "en": "",
+  "en": "He was badly frightened and fell ill, but this too was no omen of anything.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "田尻氏の息子丸吉この人と懇親にてこれを聞きたり。",
-  "en": "",
+  "en": "Marukichi, the son of the Tajiri family, was close to this man and heard it from him.",
   "para_break": false,
   "kind": "body"
  },
@@ -63,63 +64,63 @@
  },
  {
   "jp": "これは田尻丸吉という人が自ら遭いたることなり。",
-  "en": "",
+  "en": "This is something that Marukichi Tajiri himself encountered.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "これは田尻丸吉という人が自ら｜遭《あ》いたることなり。"
  },
  {
   "jp": "少年の頃ある夜常居より立ちて便所に行かんとして茶の間に入りしに、座敷との境に人立てり。",
-  "en": "",
+  "en": "When he was a boy, one night he got up from the joi (the main living room) to go to the privy, and as he entered the tea room, a person was standing at the boundary with the zashiki (the formal room).",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "少年の頃ある夜｜常居《じょうい》より立ちて便所に行かんとして茶の間に入りしに、｜座敷《ざしき》との境に人立てり。"
  },
  {
   "jp": "幽かに茫としてはあれど、衣類の縞も眼鼻もよく見え、髪をば垂れたり。",
-  "en": "",
+  "en": "It was faint and hazy, yet the stripes of its clothes and its eyes and nose could be seen clearly, and its hair hung loose.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜幽《かす》かに茫としてはあれど、衣類の｜縞《しま》も眼鼻もよく見え、髪をば｜垂《た》れたり。"
  },
  {
   "jp": "恐ろしけれどそこへ手を延ばして探りしに、板戸にがたと突き当り、戸のさんにも触りたり。",
-  "en": "",
+  "en": "He was afraid, but he reached out there to feel for it, and his hand struck the wooden door with a clatter and touched its crosspiece as well.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "恐ろしけれどそこへ手を延ばして探りしに、板戸にがたと突き当り、戸のさんにも｜触《さわ》りたり。"
  },
  {
   "jp": "されどわが手は見えずして、その上に影のように重なりて人の形あり。",
-  "en": "",
+  "en": "Yet his own hand could not be seen; over it, like a shadow, lay the shape of the person.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "されどわが手は見えずして、その上に影のように｜重《かさ》なりて人の形あり。"
  },
  {
   "jp": "その顔のところへ手を遣ればまた手の上に顔見ゆ。",
-  "en": "",
+  "en": "When he moved his hand to where the face was, the face appeared again on top of his hand.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その顔のところへ手を｜遣《や》ればまた手の上に顔見ゆ。"
  },
  {
   "jp": "常居に帰りて人々に話し、行灯を持ち行きて見たれば、すでに何ものもあらざりき。",
-  "en": "",
+  "en": "He went back to the joi and told the others, and they took a lantern to look, but nothing was there anymore.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜常居《じょうい》に帰りて人々に話し、｜行灯《あんどん》を持ち行きて見たれば、すでに何ものもあらざりき。"
  },
  {
   "jp": "この人は近代的の人にて怜悧なる人なり。",
-  "en": "",
+  "en": "This man is a man of the modern sort and a clever one.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この人は近代的の人にて｜怜悧《れいり》なる人なり。"
  },
  {
   "jp": "また虚言をなす人にもあらず。",
-  "en": "",
+  "en": "Nor is he a man who tells lies.",
   "para_break": false,
   "kind": "body"
  },
@@ -133,33 +134,33 @@
  },
  {
   "jp": "山口の大同、大洞万之丞の家の建てざまは少しく外の家とはかわれり。",
-  "en": "",
+  "en": "The house of Mannojo Ohora, the Daido house in Yamaguchi, is built somewhat differently from other houses.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "山口の大同、｜大洞万之丞《おおほらまんのじょう》の家の建てざまは少しく｜外《ほか》の家とはかわれり。"
  },
  {
   "jp": "その図次のページに出す。",
-  "en": "",
+  "en": "Its plan is given on the next page.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "玄関は巽の方に向かえり。",
-  "en": "",
+  "en": "The entrance faces southeast.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "玄関は｜巽《たつみ》の方に向かえり。"
  },
  {
   "jp": "きわめて古き家なり。",
-  "en": "",
+  "en": "It is a very old house.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "この家には出して見れば祟ありとて開かざる古文書の葛籠一つあり。",
-  "en": "",
+  "en": "In this house there is a wicker chest of old documents that is never opened, because it is said a curse will come if they are taken out and looked at.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この家には出して見れば｜祟《たたり》ありとて開かざる古文書の｜葛籠《つづら》一つあり。"
@@ -174,54 +175,54 @@
  },
  {
   "jp": "佐々木氏の祖父は七十ばかりにて三四年前に亡くなりし人なり。",
-  "en": "",
+  "en": "Mr. Sasaki's grandfather died three or four years ago at about seventy.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "この人の青年のころといえば、嘉永の頃なるべきか。",
-  "en": "",
+  "en": "His youth would have fallen around the Kaei era (1848 to 1854).",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この人の青年のころといえば、｜嘉永《かえい》の頃なるべきか。"
  },
  {
   "jp": "海岸の地には西洋人あまた来住してありき。",
-  "en": "",
+  "en": "Many Westerners had come to live in the coastal lands.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "釜石にも山田にも西洋館あり。",
-  "en": "",
+  "en": "There were Western-style houses in Kamaishi and in Yamada too.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜釜石《かまいし》にも山田にも西洋館あり。"
  },
  {
   "jp": "船越の半島の突端にも西洋人の住みしことあり。",
-  "en": "",
+  "en": "Westerners also once lived at the tip of the Funakoshi peninsula.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜船越《ふなこし》の半島の突端にも西洋人の住みしことあり。"
  },
  {
   "jp": "耶蘇教は密々に行われ、遠野郷にてもこれを奉じて磔になりたる者あり。",
-  "en": "",
+  "en": "Christianity was practiced in secret, and in the Tono region too there were those who embraced it and were crucified.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜耶蘇《ヤソ》教は密々に行われ、遠野郷にてもこれを奉じて｜磔《はりつけ》になりたる者あり。"
  },
  {
   "jp": "浜に行きたる人の話に、異人はよく抱き合いては嘗め合う者なりなどいうことを、今でも話にする老人あり。",
-  "en": "",
+  "en": "There are old men who still repeat what people who went to the coast said, that the foreigners would often embrace and lick each other.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "浜に行きたる人の話に、異人はよく抱き合いては｜嘗《な》め合う者なりなどいうことを、今でも話にする老人あり。"
  },
  {
   "jp": "海岸地方には合の子なかなか多かりしということなり。",
-  "en": "",
+  "en": "It is said that there were a good many children of mixed blood in the coastal region.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "海岸地方には｜合《あい》の｜子《こ》なかなか多かりしということなり。"
@@ -236,33 +237,33 @@
  },
  {
   "jp": "土淵村の柏崎にては両親とも正しく日本人にして白子二人ある家あり。",
-  "en": "",
+  "en": "At Kashiwazaki in Tsuchibuchi village there is a house with two albinos, though both parents are certainly Japanese.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "土淵村の｜柏崎《かしわざき》にては両親とも｜正《まさ》しく日本人にして｜白子《しらこ》二人ある家あり。"
  },
  {
   "jp": "髪も肌も眼も西洋人の通りなり。",
-  "en": "",
+  "en": "Their hair, skin, and eyes are just like a Westerner's.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "今は二十六七ぐらいなるべし。",
-  "en": "",
+  "en": "They must be about twenty-six or twenty-seven now.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "家にて農業を営む。",
-  "en": "",
+  "en": "They farm at home.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "家にて農業を｜営《いとな》む。"
  },
  {
   "jp": "語音も土地の人とは同じからず、声細くして鋭し。",
-  "en": "",
+  "en": "Their speech, too, differs from that of the local people; their voices are thin and sharp.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "語音も土地の人とは同じからず、声細くして｜鋭《するど》し。"
@@ -277,34 +278,34 @@
  },
  {
   "jp": "土淵村の中央にて役場小学校などのあるところを字本宿という。",
-  "en": "",
+  "en": "The place in the middle of Tsuchibuchi village where the village office, the elementary school, and so on stand is the hamlet of Motojuku.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "土淵村の中央にて役場小学校などのあるところを字｜本宿《もとじゅく》という。"
  },
  {
   "jp": "此所に豆腐屋を業とする政という者、今三十六七なるべし。",
-  "en": "",
+  "en": "Here there is a man named Masa who makes tofu for a living; he must be thirty-six or thirty-seven now.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "此所に｜豆腐屋《とうふや》を業とする政という者、今三十六七なるべし。"
  },
  {
   "jp": "この人の父大病にて死なんとするころ、この村と小烏瀬川を隔てたる字下栃内に普請ありて、地固めの堂突をなすところへ、夕方に政の父ひとり来たりて人々に挨拶し、おれも堂突をなすべしとて暫時仲間に入りて仕事をなし、やや暗くなりて皆とともに帰りたり。",
-  "en": "",
+  "en": "When this man's father was gravely ill and near death, there was building work in Shimotochinai, a hamlet across the Kogarase River from this village, and to the place where they were doing the dozuki, pounding the ground firm, Masa's father came alone in the evening, greeted everyone, said \"I'll do some pounding too,\" joined in the work for a while, and when it had grown rather dark went home with the rest.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この人の父大病にて死なんとするころ、この村と｜小烏瀬《こがらせ》川を隔てたる字｜下栃内《しもとちない》に｜普請《ふしん》ありて、地固めの｜堂突《どうづき》をなすところへ、夕方に政の父ひとり来たりて人々に｜挨拶《あいさつ》し、おれも堂突をなすべしとて暫時仲間に入りて仕事をなし、やや暗くなりて皆とともに帰りたり。"
  },
  {
   "jp": "あとにて人々あの人は大病のはずなるにと少し不思議に思いしが、後に聞けばその日亡くなりたりとのことなり。",
-  "en": "",
+  "en": "Afterward the people thought it a little strange, since that man was supposed to be gravely ill, and later they heard that he had died that day.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "人々悔みに行き今日のことを語りしが、その時刻はあたかも病人が息を引き取らんとするころなりき。",
-  "en": "",
+  "en": "People went to offer their condolences and told what had happened that day, and the hour had been just when the sick man was breathing his last.",
   "para_break": false,
   "kind": "body"
  },
@@ -318,41 +319,41 @@
  },
  {
   "jp": "人の名は忘れたれど、遠野の町の豪家にて、主人大煩いして命の境に臨みしころ、ある日ふと菩提寺に訪い来たれり。",
-  "en": "",
+  "en": "I have forgotten the name, but in a wealthy house in the town of Tono, when the master was gravely ill and at the edge of death, one day he suddenly came calling at his family temple.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "人の名は忘れたれど、遠野の町の豪家にて、主人｜大煩《おおわずら》いして命の境に臨みしころ、ある日ふと｜菩提寺《ぼだいじ》に訪い来たれり。"
  },
  {
   "jp": "和尚鄭重にあしらい茶などすすめたり。",
-  "en": "",
+  "en": "The priest received him courteously and offered him tea and such.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜和尚《おしょう》｜鄭重《ていちょう》にあしらい茶などすすめたり。"
  },
  {
   "jp": "世間話をしてやがて帰らんとする様子に少々不審あれば、跡より小僧を見せに遣りしに、門を出でて家の方に向い、町の角を廻りて見えずなれり。",
-  "en": "",
+  "en": "They chatted, and as he made to leave, something about him seemed a little odd, so the priest sent the boy acolyte after him to watch, and he went out the gate, headed toward his house, turned the corner of the street, and was lost from sight.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜世間話《せけんばなし》をしてやがて帰らんとする様子に少々不審あれば、跡より小僧を見せに｜遣《や》りしに、門を出でて家の方に向い、町の｜角《かど》を廻りて見えずなれり。"
  },
  {
   "jp": "その道にてこの人に逢いたる人まだほかにもあり。",
-  "en": "",
+  "en": "There were others too who met this man on that road.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "誰にもよく挨拶して常の体なりしが、この晩に死去してもちろんその時は外出などすべき様態にてはあらざりしなり。",
-  "en": "",
+  "en": "He greeted everyone properly and seemed as usual, but he died that night, and of course at that time he had been in no condition to go out at all.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "誰にもよく挨拶して｜常《つね》の｜体《てい》なりしが、この晩に死去してもちろんその時は外出などすべき｜様態《ようだい》にてはあらざりしなり。"
  },
  {
   "jp": "後に寺にては茶は飲みたりや否やと茶椀を置きしところを改めしに、畳の敷合わせへ皆こぼしてありたり。",
-  "en": "",
+  "en": "Later at the temple they checked the place where he had set down his teacup, to see whether he had drunk the tea or not, and found it had all been spilled into the join between the tatami mats.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "後に寺にては茶は飲みたりや否やと茶椀を置きしところを改めしに、｜畳《たたみ》の｜敷合《しきあ》わせへ皆こぼしてありたり。"
@@ -367,41 +368,41 @@
  },
  {
   "jp": "これも似たる話なり。",
-  "en": "",
+  "en": "This too is a similar story.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "土淵村大字土淵の常堅寺は曹洞宗にて、遠野郷十二ヶ寺の触頭なり。",
-  "en": "",
+  "en": "Jokenji in the hamlet of Tsuchibuchi, Tsuchibuchi village, is a Soto Zen temple and the head temple (furegashira) of the twelve temples of the Tono region.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "土淵村大字土淵の｜常堅寺《じょうけんじ》は｜曹洞宗《そうとうしゅう》にて、遠野郷十二ヶ寺の｜触頭《ふれがしら》なり。"
  },
  {
   "jp": "或る日の夕方に村人何某という者、本宿より来る路にて何某という老人にあえり。",
-  "en": "",
+  "en": "One evening a villager named So-and-so met an old man named So-and-so on the road coming from Motojuku.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "或る日の夕方に村人何某という者、｜本宿《もとじゅく》より来る路にて何某という老人にあえり。"
  },
  {
   "jp": "この老人はかねて大病をして居る者なれば、いつのまによくなりしやと問うに、二三日気分も宜しければ、今日は寺へ話を聞きに行くなりとて、寺の門前にてまた言葉を掛け合いて別れたり。",
-  "en": "",
+  "en": "Since this old man had long been gravely ill, the villager asked when he had got better, and he said that for two or three days he had felt well, so today he was going to the temple to hear a sermon; at the temple gate they exchanged words again and parted.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この老人はかねて大病をして居る者なれば、いつのまによくなりしやと問うに、二三日気分も｜宜《よろ》しければ、今日は寺へ話を聞きに行くなりとて、寺の門前にてまた言葉を掛け合いて別れたり。"
  },
  {
   "jp": "常堅寺にても和尚はこの老人が訪ね来たりし故出迎え、茶を進めしばらく話をして帰る。",
-  "en": "",
+  "en": "At Jokenji the priest, since the old man had come calling, went out to greet him, offered him tea, and after they talked a while the old man went home.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "常堅寺にても和尚はこの老人が訪ね来たりし｜故《ゆえ》出迎え、茶を進めしばらく話をして帰る。"
  },
  {
   "jp": "これも小僧に見させたるに門の外にて見えずなりしかば、驚きて和尚に語り、よく見ればまた茶は畳の間にこぼしてあり、老人はその日失せたり。",
-  "en": "",
+  "en": "Here too the acolyte was sent to watch, and the old man vanished outside the gate, so the boy, astonished, told the priest; when they looked closely, the tea had again been spilled between the tatami, and the old man had died that day.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "これも小僧に見させたるに門の｜外《そと》にて見えずなりしかば、驚きて和尚に語り、よく見ればまた茶は畳の間にこぼしてあり、老人はその日｜失《う》せたり。"
@@ -416,82 +417,82 @@
  },
  {
   "jp": "山口より柏崎へ行くには愛宕山の裾を廻るなり。",
-  "en": "",
+  "en": "To go from Yamaguchi to Kashiwazaki, one goes around the foot of Mount Atago.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "山口より柏崎へ行くには｜愛宕山《あたごやま》の｜裾《すそ》を｜廻《まわ》るなり。"
  },
  {
   "jp": "田圃に続ける松林にて、柏崎の人家見ゆる辺より雑木の林となる。",
-  "en": "",
+  "en": "It is a pine wood bordering the rice fields, and from about where the houses of Kashiwazaki come into view it turns to a wood of mixed trees.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜田圃《たんぼ》に続ける松林にて、柏崎の人家見ゆる辺より｜雑木《ぞうき》の林となる。"
  },
  {
   "jp": "愛宕山の頂には小さき祠ありて、参詣の路は林の中にあり。",
-  "en": "",
+  "en": "On the summit of Mount Atago there is a small shrine, and the path for worshippers runs through the wood.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "愛宕山の｜頂《いただき》には小さき｜祠《ほこら》ありて、｜参詣《さんけい》の路は林の中にあり。"
  },
  {
   "jp": "登口に鳥居立ち、二三十本の杉の古木あり。",
-  "en": "",
+  "en": "At the foot of the climb stands a torii gate, with twenty or thirty old cedars.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜登口《のぼりくち》に｜鳥居《とりい》立ち、二三十本の杉の古木あり。"
  },
  {
   "jp": "その旁にはまた一つのがらんとしたる堂あり。",
-  "en": "",
+  "en": "Beside them stands an empty, bare hall as well.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その｜旁《かたわら》にはまた一つのがらんとしたる堂あり。"
  },
  {
   "jp": "堂の前には山神の字を刻みたる石塔を立つ。",
-  "en": "",
+  "en": "In front of the hall is set a stone pillar carved with the characters for \"mountain god.\"",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "昔より山の神出づと言い伝うるところなり。",
-  "en": "",
+  "en": "It is a place where, from olden times, the mountain god has been said to appear.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "和野の何某という若者、柏崎に用事ありて夕方堂のあたりを通りしに、愛宕山の上より降り来る丈高き人あり。",
-  "en": "",
+  "en": "A young man named So-and-so of Wano, who had business in Kashiwazaki, was passing near the hall in the evening when a tall person came down from the top of Mount Atago.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜和野《わの》の何某という若者、柏崎に用事ありて夕方堂のあたりを通りしに、愛宕山の上より｜降《くだ》り来る｜丈《たけ》高き人あり。"
  },
  {
   "jp": "誰ならんと思い林の樹木越しにその人の顔のところを目がけて歩み寄りしに、道の角にてはたと行き逢いぬ。",
-  "en": "",
+  "en": "Wondering who it could be, he walked toward him through the trees of the wood, aiming for where the person's face was, and at a bend in the path they came suddenly face to face.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "誰ならんと思い林の樹木越しにその人の顔のところを目がけて歩み寄りしに、道の｜角《かど》にてはたと行き逢いぬ。"
  },
  {
   "jp": "先方は思い掛けざりしにや大いに驚きて此方を見たる顔は非常に赤く、眼は耀きてかついかにも驚きたる顔なり。",
-  "en": "",
+  "en": "The other, perhaps not expecting him, looked at him in great surprise; his face was extremely red, his eyes shone, and he looked truly astonished.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "先方は思い掛けざりしにや大いに驚きて此方を見たる顔は非常に赤く、眼は｜耀《かがや》きてかついかにも驚きたる顔なり。"
  },
  {
   "jp": "山の神なりと知りて後をも見ずに柏崎の村に走りつきたり。",
-  "en": "",
+  "en": "Knowing it was the mountain god, the young man ran without looking back until he reached the village of Kashiwazaki.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "山の神なりと知りて｜後《あと》をも見ずに柏崎の村に走りつきたり。"
  },
  {
   "jp": "○遠野郷には山神塔多く立てり、そのところはかつて山神に逢いまたは山神の祟を受けたる場所にて神をなだむるために建てたる石なり。",
-  "en": "",
+  "en": "Note: Many mountain god pillars stand in the Tono region; they are stones set up to calm the god at places where people once met the mountain god or suffered its curse.",
   "para_break": true,
   "kind": "note"
  },
@@ -505,65 +506,65 @@
  },
  {
   "jp": "松崎村に天狗森という山あり。",
-  "en": "",
+  "en": "In Matsuzaki village there is a hill called Tengumori.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "松崎村に｜天狗森《てんぐもり》という山あり。"
  },
  {
   "jp": "その麓なる桑畠にて村の若者何某という者、働きていたりしに、頻に睡くなりたれば、しばらく畠の畔に腰掛けて居眠りせんとせしに、きわめて大なる男の顔は真赤なるが出で来たれり。",
-  "en": "",
+  "en": "A young man of the village named So-and-so was working in a mulberry field at its foot, but he grew very sleepy, so he sat down on the ridge at the edge of the field meaning to doze for a while, when an extremely large man with a bright red face appeared.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その麓なる｜桑畠《くわばたけ》にて村の若者何某という者、働きていたりしに、｜頻《しきり》に｜睡《ねむ》くなりたれば、しばらく畠の｜畔《くろ》に腰掛けて｜居眠《いねむ》りせんとせしに、きわめて大なる男の顔は｜真赤《まっか》なるが出で来たれり。"
  },
  {
   "jp": "若者は気軽にて平生相撲などの好きなる男なれば、この見馴れぬ大男が立ちはだかりて上より見下すようなるを面悪く思い、思わず立ち上りてお前はどこから来たかと問うに、何の答えもせざれば、一つ突き飛ばしてやらんと思い、力自慢のまま飛びかかり手を掛けたりと思うや否や、かえりて自分の方が飛ばされて気を失いたり。",
-  "en": "",
+  "en": "The young man was easygoing and had always liked wrestling and such, so he resented this unfamiliar giant standing over him as if looking down at him, and without thinking he stood up and asked, \"Where did you come from?\"; when there was no answer at all, he thought he would give him a shove, and, proud of his strength, he leapt at him, but no sooner did he think he had got his hands on him than he himself was thrown instead and lost consciousness.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "若者は気軽にて｜平生《へいぜ》｜相撲《すもう》などの好きなる男なれば、この｜見馴《みな》れぬ大男が立ちはだかりて上より見下すようなるを｜面悪《つらにく》く思い、思わず立ち上りてお前はどこから来たかと問うに、何の答えもせざれば、一つ突き飛ばしてやらんと思い、｜力自慢《ちからじまん》のまま飛びかかり手を掛けたりと思うや否や、かえりて自分の方が飛ばされて気を失いたり。"
  },
  {
   "jp": "夕方に正気づきてみれば無論その大男はおらず。",
-  "en": "",
+  "en": "When he came to in the evening, the big man was of course gone.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "家に帰りてのち人にこの事を話したり。",
-  "en": "",
+  "en": "After he went home he told people about this.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "その秋のことなり。",
-  "en": "",
+  "en": "It happened that autumn.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "早池峯の腰へ村人大勢とともに馬を曳きて萩を苅りに行き、さて帰らんとするころになりてこの男のみ姿見えず。",
-  "en": "",
+  "en": "He went with many villagers to the lower slopes of Mount Hayachine, leading horses, to cut bush clover, and when it was time to go home, this man alone was nowhere to be seen.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "早池峯の腰へ村人大勢とともに馬を｜曳《ひ》きて｜萩《はぎ》を苅りに行き、さて帰らんとするころになりてこの男のみ姿見えず。"
  },
  {
   "jp": "一同驚きて尋ねたれば、深き谷の奥にて手も足も一つ一つ抜き取られて死していたりという。",
-  "en": "",
+  "en": "Alarmed, they all searched for him, and it is said he was found dead deep in a ravine, his arms and legs pulled off one by one.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "今より二三十年前のことにて、この時の事をよく知れる老人今も存在せり。",
-  "en": "",
+  "en": "This was twenty or thirty years ago, and old men who know well what happened then are still alive.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "天狗森には天狗多くいるということは昔より人の知るところなり。",
-  "en": "",
+  "en": "That many tengu live on Tengumori has been known since olden times.",
   "para_break": false,
   "kind": "body"
  },
@@ -577,103 +578,103 @@
  },
  {
   "jp": "遠野の町に山々の事に明るき人あり。",
-  "en": "",
+  "en": "In the town of Tono there was a man who knew the mountains well.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "もとは南部男爵家の鷹匠なり。",
-  "en": "",
+  "en": "He had once been a falconer to the house of Baron Nanbu.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "もとは南部｜男爵《だんしゃく》家の｜鷹匠《たかじょう》なり。"
  },
  {
   "jp": "町の人綽名して鳥御前という。",
-  "en": "",
+  "en": "The townspeople nicknamed him Torigozen.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "町の人｜綽名《あだな》して｜鳥御前《とりごぜん》という。"
  },
  {
   "jp": "早池峯、六角牛の木や石や、すべてその形状と在処とを知れり。",
-  "en": "",
+  "en": "He knew the trees and rocks of Mount Hayachine and Mount Rokkoushi, every one of them, their shapes and where they were.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "早池峯、六角牛の木や石や、すべてその形状と｜在処《ありどころ》とを知れり。"
  },
  {
   "jp": "年取りてのち茸採りにとて一人の連とともに出でたり。",
-  "en": "",
+  "en": "In his old age he went out with a companion to gather mushrooms.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "年取りてのち｜茸採《きのこと》りにとて一人の｜連《つれ》とともに出でたり。"
  },
  {
   "jp": "この連の男というは水練の名人にて、藁と槌とを持ちて水の中に入り、草鞋を作りて出てくるという評判の人なり。",
-  "en": "",
+  "en": "This companion was a master swimmer, reputed to go into the water with straw and a mallet and come out having made a pair of straw sandals.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この連の男というは水練の名人にて、｜藁《わら》と｜槌《つち》とを持ちて水の中に入り、｜草鞋《わらじ》を作りて出てくるという評判の人なり。"
  },
  {
   "jp": "さて遠野の町と猿ヶ石川を隔つる向山という山より、綾織村の続石とて珍しき岩のある所の少し上の山に入り、両人別れ別れになり、鳥御前一人はまた少し山を登りしに、あたかも秋の空の日影、西の山の端より四五間ばかりなる時刻なり。",
-  "en": "",
+  "en": "They went from Mukaeyama, a hill across the Sarugaishi River from the town of Tono, into the mountains a little above Tsuzukiishi in Ayaori village, a place with a remarkable rock; there the two parted, and Torigozen alone climbed a little further, at the hour when the autumn sun stood some four or five ken (one ken is about 1.8 meters) above the rim of the western mountains.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "さて遠野の町と猿ヶ石川を隔つる｜向山《むけえやま》という山より、｜綾織《あやおり》村の｜続石《つづきいし》とて珍しき岩のある所の少し上の山に入り、両人別れ別れになり、鳥御前一人はまた少し山を登りしに、あたかも秋の空の日影、西の山の｜端《は》より四五｜間《けん》ばかりなる時刻なり。"
  },
  {
   "jp": "ふと大なる岩の陰に赭き顔の男と女とが立ちて何か話をして居るに出逢いたり。",
-  "en": "",
+  "en": "Suddenly, in the shadow of a large rock, he came upon a man and a woman with red faces standing and talking about something.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ふと大なる岩の｜陰《かげ》に｜赭《あか》き顔の男と女とが立ちて何か話をして居るに｜出逢《であ》いたり。"
  },
  {
   "jp": "彼らは鳥御前の近づくを見て、手を拡げて押し戻すようなる手つきをなし制止したれども、それにも構わず行きたるに女は男の胸に縋るようにしたり。",
-  "en": "",
+  "en": "Seeing Torigozen approach, they spread their hands as if to push him back and tried to stop him, but he went on regardless, and the woman acted as if clinging to the man's chest.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "彼らは鳥御前の近づくを見て、手を｜拡《ひろ》げて押し戻すようなる手つきをなし制止したれども、それにも｜構《かま》わず行きたるに女は男の胸に｜縋《すが》るようにしたり。"
  },
  {
   "jp": "事のさまより真の人間にてはあるまじと思いながら、鳥御前はひょうきんな人なれば戯れて遣らんとて腰なる切刃を抜き、打ちかかるようにしたれば、その色赭き男は足を挙げて蹴りたるかと思いしが、たちまちに前後を知らず。",
-  "en": "",
+  "en": "From the look of things he thought they could hardly be real human beings, but Torigozen was a playful man and meant to tease them, so he drew the short blade at his waist and made as if to strike, whereupon he thought the red-faced man raised his foot and kicked him, and at once he knew nothing more.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "事のさまより真の人間にてはあるまじと思いながら、鳥御前はひょうきんな人なれば｜戯《たわむ》れて｜遣《や》らんとて腰なる｜切刃《きりは》を抜き、打ちかかるようにしたれば、その色赭き男は足を｜挙《あ》げて｜蹴《け》りたるかと思いしが、たちまちに前後を知らず。"
  },
  {
   "jp": "連なる男はこれを探しまわりて谷底に気絶してあるを見つけ、介抱して家に帰りたれば、鳥御前は今日の一部始終を話し、かかる事は今までに更になきことなり。",
-  "en": "",
+  "en": "His companion searched all over for him and found him lying senseless at the bottom of a ravine, and he tended him and brought him home; Torigozen told the whole story of the day and said that nothing like this had ever happened before.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "連なる男はこれを｜探《さが》しまわりて谷底に気絶してあるを見つけ、介抱して家に帰りたれば、鳥御前は今日の一部始終を話し、かかる事は今までに更になきことなり。"
  },
  {
   "jp": "おのれはこのために死ぬかも知れず、ほかの者には誰にもいうなと語り、三日ほどの間病みて身まかりたり。",
-  "en": "",
+  "en": "He said he might die because of it and told them not to tell anyone else, and after being ill for about three days he passed away.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "家の者あまりにその死にようの不思議なればとて、山臥のケンコウ院というに相談せしに、その答えには、山の神たちの遊べるところを邪魔したる故、その祟をうけて死したるなりといえり。",
-  "en": "",
+  "en": "Because the manner of his death was so strange, the family consulted a yamabushi (mountain ascetic) called Kenko-in, whose answer was that he had died because he had disturbed the mountain gods where they were playing and had received their curse.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "家の者あまりにその死にようの不思議なればとて、｜山臥《やまぶし》のケンコウ院というに相談せしに、その答えには、山の神たちの遊べるところを邪魔したる故、その｜祟《たたり》をうけて死したるなりといえり。"
  },
  {
   "jp": "この人は伊能先生なども知合なりき。",
-  "en": "",
+  "en": "Mr. Ino, among others, had known this man.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この人は伊能先生なども｜知合《しりあい》なりき。"
  },
  {
   "jp": "今より十余年前の事なり。",
-  "en": "",
+  "en": "This was some ten-odd years ago.",
   "para_break": false,
   "kind": "body"
  },
@@ -687,40 +688,40 @@
  },
  {
   "jp": "昨年のことなり。",
-  "en": "",
+  "en": "This happened last year.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "土淵村の里の子十四五人にて早池峯に遊びに行き、はからず夕方近くなりたれば、急ぎて山を下り麓近くなるころ、丈の高き男の下より急ぎ足に昇りくるに逢えり。",
-  "en": "",
+  "en": "Fourteen or fifteen children from the settlements of Tsuchibuchi village went to play on Mount Hayachine, and before they knew it evening was drawing near, so they hurried down the mountain, and when they were close to the foot they met a tall man coming up from below at a quick pace.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "土淵村の里の子十四五人にて早池峯に遊びに行き、はからず夕方近くなりたれば、急ぎて山を下り｜麓《ふもと》近くなるころ、｜丈《たけ》の高き男の下より急ぎ足に昇りくるに逢えり。"
  },
  {
   "jp": "色は黒く眼はきらきらとして、肩には麻かと思わるる古き浅葱色の風呂敷にて小さき包を負いたり。",
-  "en": "",
+  "en": "He was dark-skinned, his eyes glittered, and on his shoulders he carried a small bundle wrapped in an old pale-blue furoshiki that seemed to be of hemp.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "色は黒く｜眼《まなこ》はきらきらとして、肩には麻かと思わるる古き｜浅葱色《あさぎいろ》の｜風呂敷《ふろしき》にて小さき包を負いたり。"
  },
  {
   "jp": "恐ろしかりしかども子供の中の一人、どこへ行くかと此方より声を掛けたるに、小国さ行くと答う。",
-  "en": "",
+  "en": "Though they were afraid, one of the children called out to him, \"Where are you going?\", and he answered, \"To Oguni.\"",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "恐ろしかりしかども子供の中の一人、どこへ行くかと此方より声を掛けたるに、｜小国《おぐに》さ行くと答う。"
  },
  {
   "jp": "この路は小国へ越ゆべき方角にはあらざれば、立ちとまり不審するほどに、行き過ぐると思うまもなく、はや見えずなりたり。",
-  "en": "",
+  "en": "This path did not lead in the direction one would take to cross over to Oguni, so they stopped, wondering, and no sooner had he seemed to pass them than he was already gone from sight.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "山男よと口々に言いてみなみな遁げ帰りたりといえり。",
-  "en": "",
+  "en": "They all cried out to one another, \"A mountain man!\" and fled home, it is said.",
   "para_break": false,
   "kind": "body"
  }

@@ -1,0 +1,101 @@
+[
+  {
+    "num": 1,
+    "slug": "01_preface",
+    "jp_title": "序文",
+    "en_title": "Preface",
+    "icon": "11-ripple.svg",
+    "chunk_count": 64,
+    "reading_minutes": 6
+  },
+  {
+    "num": 2,
+    "slug": "02_tales_001_011",
+    "jp_title": "遠野郷と山の人",
+    "en_title": "The Tono Region and the Mountain Folk",
+    "icon": "10-sprout.svg",
+    "chunk_count": 110,
+    "reading_minutes": 12
+  },
+  {
+    "num": 3,
+    "slug": "03_tales_012_023",
+    "jp_title": "家の神々",
+    "en_title": "The Gods of the House",
+    "icon": "06-fan.svg",
+    "chunk_count": 98,
+    "reading_minutes": 10
+  },
+  {
+    "num": 4,
+    "slug": "04_tales_024_039",
+    "jp_title": "旧家と白望の山",
+    "en_title": "Old Houses and Mount Shiromi",
+    "icon": "12-petal.svg",
+    "chunk_count": 121,
+    "reading_minutes": 11
+  },
+  {
+    "num": 5,
+    "slug": "05_tales_040_055",
+    "jp_title": "狼と猿の経立と山の鳥",
+    "en_title": "Wolves, Monkeys, and Mountain Birds",
+    "icon": "17-horizon.svg",
+    "chunk_count": 127,
+    "reading_minutes": 12
+  },
+  {
+    "num": 6,
+    "slug": "06_tales_056_068",
+    "jp_title": "河童とマヨイガ",
+    "en_title": "Kappa and the Mayoiga",
+    "icon": "11-ripple.svg",
+    "chunk_count": 121,
+    "reading_minutes": 12
+  },
+  {
+    "num": 7,
+    "slug": "07_tales_069_080",
+    "jp_title": "オシラサマと長者屋敷",
+    "en_title": "Oshira-sama and the Rich Man's Estate",
+    "icon": "10-sprout.svg",
+    "chunk_count": 119,
+    "reading_minutes": 11
+  },
+  {
+    "num": 8,
+    "slug": "08_tales_081_092",
+    "jp_title": "まぼろしと天狗",
+    "en_title": "Apparitions and Tengu",
+    "icon": "06-fan.svg",
+    "chunk_count": 106,
+    "reading_minutes": 11
+  },
+  {
+    "num": 9,
+    "slug": "09_tales_093_101",
+    "jp_title": "魂の行方",
+    "en_title": "Where the Departed Go",
+    "icon": "12-petal.svg",
+    "chunk_count": 90,
+    "reading_minutes": 11
+  },
+  {
+    "num": 10,
+    "slug": "10_tales_102_114",
+    "jp_title": "小正月とダンノハナ",
+    "en_title": "Little New Year and Dannohana",
+    "icon": "17-horizon.svg",
+    "chunk_count": 137,
+    "reading_minutes": 12
+  },
+  {
+    "num": 11,
+    "slug": "11_tales_115_119",
+    "jp_title": "昔々と獅子踊の歌",
+    "en_title": "Old Tales and the Deer Dance Songs",
+    "icon": "11-ripple.svg",
+    "chunk_count": 146,
+    "reading_minutes": 12
+  }
+]

@@ -1,10 +1,11 @@
 [
  {
-  "jp": "一〜一一",
-  "en": "Tales 1 to 11",
+  "jp": "遠野郷と山の人",
+  "en": "The Tono Region and the Mountain Folk",
   "para_break": true,
   "kind": "title",
-  "tts_jp": "第1話から第11話"
+  "tts_jp": "遠野郷と山の人。第1話から第11話。",
+  "tts_en": "The Tono Region and the Mountain Folk. Tales 1 to 11."
  },
  {
   "jp": "一",
@@ -16,76 +17,76 @@
  },
  {
   "jp": "遠野郷は今の陸中上閉伊郡の西の半分、山々にて取り囲まれたる平地なり。",
-  "en": "",
+  "en": "The Tono region is the western half of what is now Kamihei district in Rikuchu, a level plain surrounded on all sides by mountains.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜遠野郷《とおのごう》は今の陸中｜上閉伊《かみへい》郡の西の半分、山々にて取り｜囲《かこ》まれたる平地なり。"
  },
  {
   "jp": "新町村にては、遠野、土淵、附馬牛、松崎、青笹、上郷、小友、綾織、鱒沢、宮守、達曾部の一町十ヶ村に分かつ。",
-  "en": "",
+  "en": "Under the new system of towns and villages it is divided into one town and ten villages: Tono, Tsuchibuchi, Tsukumoushi, Matsuzaki, Aozasa, Kamigo, Otomo, Ayaori, Masuzawa, Miyamori, and Tassobe.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜新町村《しんちょうそん》にては、遠野、｜土淵《つちぶち》、｜附馬牛《つくもうし》、松崎、｜青笹《あおざさ》、｜上郷《かみごう》、｜小友《おとも》、｜綾織《あやおり》、｜鱒沢《ますざわ》、｜宮守《みやもり》、｜達曾部《たっそべ》の一町十ヶ村に分かつ。"
  },
  {
   "jp": "近代或いは西閉伊郡とも称し、中古にはまた遠野保とも呼べり。",
-  "en": "",
+  "en": "In recent times it was also called Nishihei district, and in the middle ages it was known as Tono-ho.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "近代或いは西閉伊郡とも称し、中古にはまた｜遠野保《とおのほ》とも呼べり。"
  },
  {
   "jp": "今日郡役所のある遠野町はすなわち一郷の町場にして、南部家一万石の城下なり。",
-  "en": "",
+  "en": "The town of Tono, where the district office stands today, is the market town of the whole region, and was the castle town of the Nanbu family, with its ten thousand koku.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "今日郡役所のある遠野町はすなわち一郷の｜町場《まちば》にして、｜南部家《なんぶけ》一万石の城下なり。"
  },
  {
   "jp": "城を横田城ともいう。",
-  "en": "",
+  "en": "The castle is also called Yokota Castle.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "城を｜横田城《よこたじょう》ともいう。"
  },
  {
   "jp": "この地へ行くには花巻の停車場にて汽車を下り、北上川を渡り、その川の支流猿ヶ石川の渓を伝いて、東の方へ入ること十三里、遠野の町に至る。",
-  "en": "",
+  "en": "To go there, you get off the train at Hanamaki station, cross the Kitakami River, and follow the valley of its tributary, the Sarugaishi River, thirteen ri to the east, until you reach the town of Tono.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この地へ行くには｜花巻《はなまき》の停車場にて汽車を｜下《お》り、｜北上川《きたかみがわ》を渡り、その川の支流｜猿《さる》ヶ｜石川《いしがわ》の｜渓《たに》を｜伝《つた》いて、東の方へ入ること十三里、遠野の町に至る。"
  },
  {
   "jp": "山奥には珍しき繁華の地なり。",
-  "en": "",
+  "en": "It is a place of unusual bustle for so deep in the mountains.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "伝えいう、遠野郷の地大昔はすべて一円の湖水なりしに、その水猿ヶ石川となりて人界に流れ出でしより、自然にかくのごとき邑落をなせしなりと。",
-  "en": "",
+  "en": "It is said that in ancient times the whole Tono region was a single lake, and that after its water flowed out into the human world as the Sarugaishi River, villages such as these formed of themselves.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "伝えいう、遠野郷の地大昔はすべて一円の湖水なりしに、その水猿ヶ石川となりて人界に流れ出でしより、自然にかくのごとき｜邑落《ゆうらく》をなせしなりと。"
  },
  {
   "jp": "されば谷川のこの猿ヶ石に落合うもの甚だ多く、俗に七内八崎ありと称す。",
-  "en": "",
+  "en": "And so a great many mountain streams flow into the Sarugaishi, and it is commonly said that there are \"seven nai and eight saki\" (nanai yasaki).",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "されば谷川のこの猿ヶ石に落合うもの｜甚《はなは》だ多く、俗に｜七内八崎《ななないやさき》ありと称す。"
  },
  {
   "jp": "内は沢または谷のことにて、奥州の地名には多くあり。",
-  "en": "",
+  "en": "Nai means a stream or a valley, and appears in many place names in Oshu.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜内《ない》は沢または谷のことにて、奥州の地名には多くあり。"
  },
  {
   "jp": "○遠野郷のトーはもとアイヌ語の湖という語より出でたるなるべし、ナイもアイヌ語なり。",
-  "en": "",
+  "en": "Note: The To of Tono probably came originally from the Ainu word for lake; nai is also an Ainu word.",
   "para_break": true,
   "kind": "note"
  },
@@ -99,76 +100,76 @@
  },
  {
   "jp": "遠野の町は南北の川の落合にあり。",
-  "en": "",
+  "en": "The town of Tono lies where rivers from the north and the south meet.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "遠野の町は南北の川の｜落合《おちあい》にあり。"
  },
  {
   "jp": "以前は七七十里とて、七つの渓谷おのおの七十里の奥より売買の貨物を聚め、その市の日は馬千匹、人千人の賑わしさなりき。",
-  "en": "",
+  "en": "In former times it was called \"seven-seven-ten ri,\" for goods for trade were gathered from seventy ri deep in each of seven valleys, and on market days the town bustled with a thousand horses and a thousand people.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "以前は｜七七十里《しちしちじゅうり》とて、七つの渓谷おのおの七十里の奥より｜売買《ばいばい》の貨物を｜聚《あつ》め、その｜市《いち》の日は馬千匹、人千人の｜賑《にぎ》わしさなりき。"
  },
  {
   "jp": "四方の山々の中に最も秀でたるを早池峯という、北の方附馬牛の奥にあり。",
-  "en": "",
+  "en": "Of the mountains on all sides, the most outstanding is called Mount Hayachine; it stands to the north, deep in Tsukumoushi.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "四方の山々の中に最も｜秀《ひい》でたるを｜早池峯《はやちね》という、北の方｜附馬牛《つくもうし》の奥にあり。"
  },
  {
   "jp": "東の方には六角牛山立てり。",
-  "en": "",
+  "en": "To the east rises Mount Rokkoushi.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "東の方には｜六角牛《ろっこうし》山立てり。"
  },
  {
   "jp": "石神という山は附馬牛と達曾部との間にありて、その高さ前の二つよりも劣れり。",
-  "en": "",
+  "en": "The mountain called Mount Ishigami lies between Tsukumoushi and Tassobe, and is lower than the other two.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜石神《いしがみ》という山は附馬牛と｜達曾部《たっそべ》との間にありて、その高さ前の二つよりも｜劣《おと》れり。"
  },
  {
   "jp": "大昔に女神あり、三人の娘を伴ないてこの高原に来たり、今の来内村の伊豆権現の社あるところに宿りし夜、今夜よき夢を見たらん娘によき山を与うべしと母の神の語りて寝たりしに、夜深く天より霊華降りて姉の姫の胸の上に止りしを、末の姫眼覚めて窃にこれを取り、わが胸の上に載せたりしかば、ついに最も美しき早池峯の山を得、姉たちは六角牛と石神とを得たり。",
-  "en": "",
+  "en": "In ancient times a goddess came to this highland with her three daughters; on the night they lodged where the shrine of Izu Gongen now stands in Rainai village, the mother goddess told them she would give a good mountain to whichever daughter had a good dream that night, and they slept; deep in the night a sacred flower fell from heaven and came to rest on the breast of an elder sister, but the youngest woke, secretly took it, and laid it on her own breast, and so she received Hayachine, the most beautiful mountain, while her elder sisters received Rokkoushi and Ishigami.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "大昔に女神あり、三人の娘を｜伴《とも》ないてこの高原に来たり、今の｜来内《らいない》村の｜伊豆権現《いずごんげん》の社あるところに｜宿《やど》りし夜、今夜よき夢を見たらん娘によき山を与うべしと母の神の語りて寝たりしに、夜深く天より｜霊華《れいか》｜降《ふ》りて姉の｜姫《ひめ》の胸の上に止りしを、末の姫｜眼覚《めさ》めて｜窃《ひそか》にこれを取り、わが胸の上に載せたりしかば、ついに最も美しき早池峯の山を得、姉たちは六角牛と石神とを得たり。"
  },
  {
   "jp": "若き三人の女神おのおの三の山に住し今もこれを領したもう故に、遠野の女どもはその妬を畏れて今もこの山には遊ばずといえり。",
-  "en": "",
+  "en": "Because the three young goddesses each dwell on one of the three mountains and rule them still, it is said that the women of Tono, fearing their jealousy, do not go to these mountains even now.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "若き三人の女神おのおの三の山に住し今もこれを領したもう｜故《ゆえ》に、遠野の女どもはその｜妬《ねたみ》を｜畏《おそ》れて今もこの山には遊ばずといえり。"
  },
  {
   "jp": "○この一里は小道すなわち坂東道なり、一里が五丁または六丁なり。",
-  "en": "",
+  "en": "Note: This ri is the short ri, that is, the Bando road measure; one ri is five or six cho.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○この一里は小道すなわち｜坂東道《ばんどうみち》なり、一里が五丁または六丁なり。"
  },
  {
   "jp": "○タッソベもアイヌ語なるべし。",
-  "en": "",
+  "en": "Note: Tassobe is probably also Ainu.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "岩手郡玉山村にも同じ大字あり。",
-  "en": "",
+  "en": "There is a hamlet of the same name in Tamayama village, Iwate district.",
   "para_break": false,
   "kind": "note",
   "jp_ruby": "岩手郡玉山村にも同じ｜大字《おおあざ》あり。"
  },
  {
   "jp": "○上郷村大字来内、ライナイもアイヌ語にてライは死のことナイは沢なり、水の静かなるよりの名か。",
-  "en": "",
+  "en": "Note: The hamlet of Rainai, Kamigo village; Rainai is also Ainu, rai meaning death and nai a stream; perhaps the name comes from the stillness of the water.",
   "para_break": true,
   "kind": "note"
  },
@@ -182,67 +183,67 @@
  },
  {
   "jp": "山々の奥には山人住めり。",
-  "en": "",
+  "en": "Deep in the mountains live yamabito (mountain folk).",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "栃内村和野の佐々木嘉兵衛という人は今も七十余にて生存せり。",
-  "en": "",
+  "en": "A man named Kahei Sasaki of Wano in Tochinai village is still alive today, at over seventy.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜栃内《とちない》村｜和野《わの》の佐々木｜嘉兵衛《かへえ》という人は今も七十余にて生存せり。"
  },
  {
   "jp": "この翁若かりしころ猟をして山奥に入りしに、遥かなる岩の上に美しき女一人ありて、長き黒髪を梳りていたり。",
-  "en": "",
+  "en": "When this old man was young, he went deep into the mountains to hunt, and on a rock far off there was a beautiful woman, combing her long black hair.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この｜翁《おきな》若かりしころ猟をして山奥に入りしに、｜遥《はる》かなる岩の上に美しき女一人ありて、長き黒髪を｜梳《くしけず》りていたり。"
  },
  {
   "jp": "顔の色きわめて白し。",
-  "en": "",
+  "en": "Her face was extremely pale.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "不敵の男なれば直に銃を差し向けて打ち放せしに弾に応じて倒れたり。",
-  "en": "",
+  "en": "Being a bold man, he at once aimed his gun and fired, and she fell at the shot.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "不敵の男なれば｜直《ただち》に｜銃《つつ》を差し向けて打ち放せしに｜弾《たま》に応じて倒れたり。"
  },
  {
   "jp": "そこに馳けつけて見れば、身のたけ高き女にて、解きたる黒髪はまたそのたけよりも長かりき。",
-  "en": "",
+  "en": "When he ran over to look, she was a tall woman, and her loosened black hair was longer even than she was tall.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "そこに｜馳《か》けつけて見れば、身のたけ高き女にて、解きたる黒髪はまたそのたけよりも長かりき。"
  },
  {
   "jp": "のちの験にせばやと思いてその髪をいささか切り取り、これを綰ねて懐に入れ、やがて家路に向いしに、道の程にて耐えがたく睡眠を催しければ、しばらく物蔭に立寄りてまどろみたり。",
-  "en": "",
+  "en": "Thinking to keep it as proof later, he cut off a little of the hair, coiled it, and put it inside the breast of his kimono; then he set off for home, but on the way he grew unbearably sleepy, so he stepped into the shade for a while and dozed.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "のちの｜験《しるし》にせばやと思いてその髪をいささか切り取り、これを｜綰《わが》ねて｜懐《ふところ》に入れ、やがて家路に向いしに、道の程にて｜耐《た》えがたく睡眠を｜催《もよお》しければ、しばらく｜物蔭《ものかげ》に立寄りてまどろみたり。"
  },
  {
   "jp": "その間夢と現との境のようなる時に、これも丈の高き男一人近よりて懐中に手を差し入れ、かの綰ねたる黒髪を取り返し立ち去ると見ればたちまち睡は覚めたり。",
-  "en": "",
+  "en": "In that time, in a state like the border between dream and waking, a man, also very tall, came near, thrust his hand into the breast of his kimono, took back the coiled black hair, and went away; and as he saw this, he woke at once.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その間｜夢《ゆめ》と｜現《うつつ》との境のようなる時に、これも｜丈《たけ》の高き男一人近よりて懐中に手を差し入れ、かの綰ねたる黒髪を取り返し立ち去ると見ればたちまち｜睡《ねむり》は覚めたり。"
  },
  {
   "jp": "山男なるべしといえり。",
-  "en": "",
+  "en": "He said it must have been a mountain man (yama-otoko).",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "○土淵村大字栃内。",
-  "en": "",
+  "en": "Note: The hamlet of Tochinai, Tsuchibuchi village.",
   "para_break": true,
   "kind": "note"
  },
@@ -256,48 +257,48 @@
  },
  {
   "jp": "山口村の吉兵衛という家の主人、根子立という山に入り、笹を苅りて束となし担ぎて立上らんとする時、笹原の上を風の吹き渡るに心づきて見れば、奥の方なる林の中より若き女の穉児を負いたるが笹原の上を歩みて此方へ来るなり。",
-  "en": "",
+  "en": "The master of the house called Kichibei in Yamaguchi village went up a mountain called Nekkodachi, cut bamboo grass and bound it into a bundle, and as he shouldered it and was about to stand, he noticed the wind sweeping over the bamboo grass and looked, and from the forest farther in, a young woman with a small child on her back was walking over the top of the bamboo grass toward him.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "山口村の吉兵衛という家の主人、｜根子立《ねっこだち》という山に入り、｜笹《ささ》を｜苅《か》りて｜束《たば》となし｜担《かつ》ぎて立上らんとする時、笹原の上を風の吹き渡るに心づきて見れば、奥の方なる林の中より若き女の｜穉児《おさなご》を｜負《お》いたるが笹原の上を歩みて此方へ来るなり。"
  },
  {
   "jp": "きわめてあでやかなる女にて、これも長き黒髪を垂れたり。",
-  "en": "",
+  "en": "She was an extremely beautiful woman, and she too let her long black hair hang down.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "児を結いつけたる紐は藤の蔓にて、着たる衣類は世の常の縞物なれど、裾のあたりぼろぼろに破れたるを、いろいろの木の葉などを添えて綴りたり。",
-  "en": "",
+  "en": "The cord that bound the child to her was wisteria vine, and the clothes she wore were of ordinary striped cloth, but around the hem they were torn to rags and patched with leaves of various trees.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "児を｜結《ゆ》いつけたる｜紐《ひも》は藤の｜蔓《つる》にて、｜着《き》たる衣類は世の常の｜縞物《しまもの》なれど、｜裾《すそ》のあたりぼろぼろに破れたるを、いろいろの木の葉などを添えて｜綴《つづ》りたり。"
  },
  {
   "jp": "足は地に着くとも覚えず。",
-  "en": "",
+  "en": "Her feet did not seem to touch the ground.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "足は地に｜着《つ》くとも覚えず。"
  },
  {
   "jp": "事もなげに此方に近より、男のすぐ前を通りて何方へか行き過ぎたり。",
-  "en": "",
+  "en": "She came toward him unconcerned, passed right in front of him, and went on somewhere.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "事もなげに此方に近より、男のすぐ前を通りて｜何方《いずかた》へか行き過ぎたり。"
  },
  {
   "jp": "この人はその折の怖ろしさより煩い始めて、久しく病みてありしが、近きころ亡せたり。",
-  "en": "",
+  "en": "From the fright of that time this man fell ill, and after a long sickness he died not long ago.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この人はその折の｜怖《おそ》ろしさより｜煩《わずら》い｜始《はじ》めて、久しく｜病《や》みてありしが、近きころ｜亡《う》せたり。"
  },
  {
   "jp": "○土淵村大字山口、吉兵衛は代々の通称なればこの主人もまた吉兵衛ならん。",
-  "en": "",
+  "en": "Note: The hamlet of Yamaguchi, Tsuchibuchi village; Kichibei is a name handed down through the generations, so this master was presumably also called Kichibei.",
   "para_break": true,
   "kind": "note"
  },
@@ -311,28 +312,28 @@
  },
  {
   "jp": "遠野郷より海岸の田ノ浜、吉利吉里などへ越ゆるには、昔より笛吹峠という山路あり。",
-  "en": "",
+  "en": "To cross from the Tono region to Tanohama, Kirikiri, and other places on the coast, there has long been a mountain road called Fuefuki Pass.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "遠野郷より海岸の｜田《た》ノ｜浜《はま》、｜吉利吉里《きりきり》などへ越ゆるには、昔より｜笛吹峠《ふえふきとうげ》という｜山路《やまみち》あり。"
  },
  {
   "jp": "山口村より六角牛の方へ入り路のりも近かりしかど、近年この峠を越ゆる者、山中にて必ず山男山女に出逢うより、誰もみな怖ろしがりて次第に往来も稀になりしかば、ついに別の路を境木峠という方に開き、和山を馬次場として今は此方ばかりを越ゆるようになれり。",
-  "en": "",
+  "en": "It went in from Yamaguchi village toward Rokkoushi and was the shorter way, but in recent years those who crossed this pass would always meet a mountain man or a mountain woman (yama-onna) in the mountains, so that everyone grew afraid and travel on it gradually dwindled, until at last another road was opened by way of Sakaige Pass, with Wayama as the place to change horses, and now people cross only by this way.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "山口村より｜六角牛《ろっこうし》の方へ入り路のりも近かりしかど、近年この峠を越ゆる者、山中にて必ず山男山女に｜出逢《であ》うより、誰もみな｜怖《おそ》ろしがりて次第に往来も｜稀《まれ》になりしかば、ついに別の路を｜境木峠《さかいげとうげ》という方に開き、｜和山《わやま》を｜馬次場《うまつぎば》として今は此方ばかりを越ゆるようになれり。"
  },
  {
   "jp": "二里以上の迂路なり。",
-  "en": "",
+  "en": "It is a detour of more than two ri.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "二里以上の｜迂路《うろ》なり。"
  },
  {
   "jp": "○山口は六角牛に登る山口なれば村の名となれるなり。",
-  "en": "",
+  "en": "Note: Yamaguchi is the mountain mouth from which one climbs Rokkoushi, and so it became the name of the village.",
   "para_break": true,
   "kind": "note"
  },
@@ -346,72 +347,72 @@
  },
  {
   "jp": "遠野郷にては豪農のことを今でも長者という。",
-  "en": "",
+  "en": "In the Tono region, a wealthy farmer is still called a rich man (choja).",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "青笹村大字糠前の長者の娘、ふと物に取り隠されて年久しくなりしに、同じ村の何某という猟師、或る日山に入りて一人の女に遭う。",
-  "en": "",
+  "en": "The daughter of the rich man of the hamlet of Nukanomae in Aozasa village was suddenly carried off and hidden by something, and many years passed; then a certain hunter of the same village went into the mountains one day and met a woman.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "青笹村大字｜糠前《ぬかのまえ》の長者の娘、ふと物に取り隠されて年久しくなりしに、同じ村の何某という｜猟師《りょうし》、｜或《あ》る日山に入りて一人の女に｜遭《あ》う。"
  },
  {
   "jp": "怖ろしくなりてこれを撃たんとせしに、何おじではないか、ぶつなという。",
-  "en": "",
+  "en": "Growing afraid, he was about to shoot her, when she said, \"Aren't you Uncle So-and-so? Don't shoot.\"",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "驚きてよく見れば彼の長者がまな娘なり。",
-  "en": "",
+  "en": "Startled, he looked closely, and it was that rich man's beloved daughter.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "驚きてよく見れば｜彼《か》の長者がまな娘なり。"
  },
  {
   "jp": "何故にこんな処にはおるぞと問えば、或る物に取られて今はその妻となれり。",
-  "en": "",
+  "en": "When he asked why she was in such a place, she said she had been taken by a certain being and was now its wife.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜何故《なにゆえ》にこんな｜処《ところ》にはおるぞと問えば、或る物に取られて今はその妻となれり。"
  },
  {
   "jp": "子もあまた生みたれど、すべて夫が食い尽して一人此のごとくあり。",
-  "en": "",
+  "en": "She had borne many children, but her husband had eaten them all, and she alone remained, as he saw.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "子もあまた｜生《う》みたれど、すべて｜夫《おっと》が食い｜尽《つく》して一人此のごとくあり。"
  },
  {
   "jp": "おのれはこの地に一生涯を送ることなるべし。",
-  "en": "",
+  "en": "She would surely spend the rest of her life in this place.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "人にも言うな。",
-  "en": "",
+  "en": "He must tell no one.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "御身も危うければ疾く帰れというままに、その在所をも問い明らめずして遁げ還れりという。",
-  "en": "",
+  "en": "He too was in danger and should go home quickly, she said, and at that he fled home without even finding out where she lived, it is said.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "御身も危うければ｜疾《と》く帰れというままに、その在所をも問い｜明《あき》らめずして｜遁《に》げ｜還《かえ》れりという。"
  },
  {
   "jp": "○糠の前は糠の森の前にある村なり、糠の森は諸国の糠塚と同じ。",
-  "en": "",
+  "en": "Note: Nukanomae is a village in front of Nukanomori; Nukanomori is the same as the nukazuka found in many provinces.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "遠野郷にも糠森・糠塚多くあり。",
-  "en": "",
+  "en": "There are also many Nukamori and Nukazuka in the Tono region.",
   "para_break": false,
   "kind": "note"
  },
@@ -425,93 +426,93 @@
  },
  {
   "jp": "上郷村の民家の娘、栗を拾いに山に入りたるまま帰り来たらず。",
-  "en": "",
+  "en": "A girl of a household in Kamigo village went into the mountains to gather chestnuts and did not come back.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "上郷村の民家の娘、｜栗《くり》を拾いに山に入りたるまま帰り｜来《き》たらず。"
  },
  {
   "jp": "家の者は死したるならんと思い、女のしたる枕を形代として葬式を執行い、さて二三年を過ぎたり。",
-  "en": "",
+  "en": "Her family thought she must be dead, and held a funeral using a pillow she had used in place of her body, and two or three years went by.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "家の者は死したるならんと思い、女のしたる｜枕《まくら》を｜形代《かたしろ》として葬式を｜執行《とりおこな》い、さて二三年を過ぎたり。"
  },
  {
   "jp": "しかるにその村の者猟をして五葉山の腰のあたりに入りしに、大なる岩の蔽いかかりて岩窟のようになれるところにて、図らずこの女に逢いたり。",
-  "en": "",
+  "en": "Then a man of that village, out hunting, went onto the lower slopes of Mount Goyo, and at a place where a great rock hung over to form a kind of cave, he unexpectedly met this woman.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "しかるにその村の者猟をして｜五葉山《ごようざん》の腰のあたりに入りしに、大なる岩の｜蔽《おお》いかかりて岩窟のようになれるところにて、｜図《はか》らずこの女に逢いたり。"
  },
  {
   "jp": "互いに打ち驚き、いかにしてかかる山にはおるかと問えば、女の曰く、山に入りて恐ろしき人にさらわれ、こんなところに来たるなり。",
-  "en": "",
+  "en": "Both were astonished, and when he asked how she came to be in such mountains, she said that she had gone into the mountains, been carried off by a fearsome person, and brought to this place.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "互いに打ち驚き、いかにしてかかる山にはおるかと問えば、女の｜曰《いわ》く、山に入りて恐ろしき人にさらわれ、こんなところに来たるなり。"
  },
  {
   "jp": "遁げて帰らんと思えど些の隙もなしとのことなり。",
-  "en": "",
+  "en": "She thought of escaping home, but there was never the slightest chance, she said.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜遁《に》げて帰らんと思えど｜些《いささか》の｜隙《すき》もなしとのことなり。"
  },
  {
   "jp": "その人はいかなる人かと問うに、自分には並の人間と見ゆれど、ただ丈きわめて高く眼の色少し凄しと思わる。",
-  "en": "",
+  "en": "When he asked what sort of person this was, she said that to her he looked like an ordinary human being, except that he was extremely tall and the look in his eyes seemed somewhat fearsome.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その人はいかなる人かと問うに、自分には｜並《なみ》の人間と見ゆれど、ただ｜丈《たけ》きわめて高く眼の色少し｜凄《すご》しと思わる。"
  },
  {
   "jp": "子供も幾人か生みたれど、我に似ざれば我子にはあらずといいて食うにや殺すにや、みないずれへか持ち去りてしまうなりという。",
-  "en": "",
+  "en": "She had borne several children, but he said they did not look like him and so were not his, and he took them all away somewhere, whether to eat them or to kill them she did not know.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "子供も幾人か生みたれど、我に似ざれば我子にはあらずといいて｜食《くら》うにや殺すにや、みないずれへか持ち去りてしまうなりという。"
  },
  {
   "jp": "まことに我々と同じ人間かと押し返して問えば、衣類なども世の常なれど、ただ眼の色少しちがえり。",
-  "en": "",
+  "en": "When he pressed her, asking whether he was truly a human being like us, she said his clothes and such were ordinary, only the color of his eyes was a little different.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "一市間に一度か二度、同じようなる人四五人集まりきて、何事か話をなし、やがて何方へか出て行くなり。",
-  "en": "",
+  "en": "Once or twice in each ichiai, four or five people like him would gather, talk of something, and then go off somewhere.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜一市間《ひといちあい》に一度か二度、同じようなる人四五人集まりきて、何事か話をなし、やがて｜何方《どちら》へか出て行くなり。"
  },
  {
   "jp": "食物など外より持ち来たるを見れば町へも出ることならん。",
-  "en": "",
+  "en": "Since he brought food and such from outside, he must go into town as well.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "かく言ううちにも今にそこへ帰って来るかも知れずという故、猟師も怖ろしくなりて帰りたりといえり。",
-  "en": "",
+  "en": "Even as they spoke he might come back at any moment, she said, so the hunter too grew afraid and went home, it is said.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "二十年ばかりも以前のことかと思わる。",
-  "en": "",
+  "en": "It was perhaps some twenty years ago.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "○一市間は遠野の町の市の日と次の市の日の間なり。",
-  "en": "",
+  "en": "Note: An ichiai is the span between one market day in the town of Tono and the next.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "月六度の市なれば一市間はすなわち五日のことなり。",
-  "en": "",
+  "en": "Since the market is held six times a month, an ichiai is five days.",
   "para_break": false,
   "kind": "note"
  },
@@ -525,41 +526,41 @@
  },
  {
   "jp": "黄昏に女や子供の家の外に出ている者はよく神隠しにあうことは他の国々と同じ。",
-  "en": "",
+  "en": "Women and children who are outside the house at dusk are often spirited away (kamikakushi), just as in other provinces.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "｜黄昏《たそがれ》に女や子供の家の外に出ている者はよく｜神隠《かみかく》しにあうことは｜他《よそ》の国々と同じ。"
  },
  {
   "jp": "松崎村の寒戸というところの民家にて、若き娘梨の樹の下に草履を脱ぎ置きたるまま行方を知らずなり、三十年あまり過ぎたりしに、或る日親類知音の人々その家に集まりてありしところへ、きわめて老いさらぼいてその女帰り来たれり。",
-  "en": "",
+  "en": "At a house in a place called Samuto in Matsuzaki village, a young girl left her straw sandals under a pear tree and vanished, and more than thirty years passed; then one day, when relatives and friends had gathered at the house, the woman came back, extremely old and withered.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "松崎村の｜寒戸《さむと》というところの民家にて、若き娘｜梨《なし》の｜樹《き》の下に｜草履《ぞうり》を｜脱《ぬ》ぎ置きたるまま｜行方《ゆくえ》を知らずなり、三十年あまり過ぎたりしに、或る日親類知音の人々その家に｜集《あつ》まりてありしところへ、きわめて老いさらぼいてその女帰り来たれり。"
  },
  {
   "jp": "いかにして帰って来たかと問えば人々に逢いたかりし故帰りしなり。",
-  "en": "",
+  "en": "When they asked how she had come back, she said she had come because she wanted to see them.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "さらばまた行かんとて、再び跡を留めず行き失せたり。",
-  "en": "",
+  "en": "Then, saying she would go again, she went off and vanished once more without a trace.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "さらばまた行かんとて、再び｜跡《あと》を｜留《とど》めず行き｜失《う》せたり。"
  },
  {
   "jp": "その日は風の烈しく吹く日なりき。",
-  "en": "",
+  "en": "That day was a day of fierce wind.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その日は風の｜烈《はげ》しく吹く日なりき。"
  },
  {
   "jp": "されば遠野郷の人は、今でも風の騒がしき日には、きょうはサムトの婆が帰って来そうな日なりという。",
-  "en": "",
+  "en": "And so the people of the Tono region, even now, on days when the wind is loud, say, \"Today is a day when the Old Woman of Samuto might come back.\"",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "されば遠野郷の人は、今でも風の騒がしき日には、きょうはサムトの｜婆《ばば》が帰って来そうな日なりという。"
@@ -574,54 +575,54 @@
  },
  {
   "jp": "菊池弥之助という老人は若きころ駄賃を業とせり。",
-  "en": "",
+  "en": "An old man named Yanosuke Kikuchi was a packhorse driver in his youth.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "菊池｜弥之助《やのすけ》という老人は若きころ｜駄賃《だちん》を業とせり。"
  },
  {
   "jp": "笛の名人にて夜通しに馬を追いて行く時などは、よく笛を吹きながら行きたり。",
-  "en": "",
+  "en": "He was a master of the flute, and when he drove his horses through the night, he would often play as he went.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "笛の名人にて｜夜通《よどお》しに馬を追いて行く時などは、よく笛を吹きながら行きたり。"
  },
  {
   "jp": "ある薄月夜に、あまたの仲間の者とともに浜へ越ゆる境木峠を行くとて、また笛を取り出して吹きすさみつつ、大谷地というところの上を過ぎたり。",
-  "en": "",
+  "en": "One night under a hazy moon, going with many companions over Sakaige Pass toward the coast, he again took out his flute and played freely as he passed above a place called Oyachi.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ある｜薄月夜《うすづきよ》に、あまたの仲間の者とともに浜へ越ゆる境木峠を行くとて、また笛を取り出して吹きすさみつつ、｜大谷地《おおやち》というところの上を過ぎたり。"
  },
  {
   "jp": "大谷地は深き谷にて白樺の林しげく、その下は葦など生じ湿りたる沢なり。",
-  "en": "",
+  "en": "Oyachi is a deep valley, thick with white birch, and below them is a wet marsh where reeds and such grow.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "大谷地は深き谷にて｜白樺《しらかんば》の林しげく、その下は｜葦《あし》など生じ｜湿《しめ》りたる沢なり。"
  },
  {
   "jp": "この時谷の底より何者か高き声にて面白いぞーと呼ばわる者あり。",
-  "en": "",
+  "en": "Just then, from the bottom of the valley, something called out in a loud voice, \"How delightful!\"",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "この時谷の底より何者か高き声にて面白いぞーと｜呼《よ》ばわる者あり。"
  },
  {
   "jp": "一同ことごとく色を失い遁げ走りたりといえり。",
-  "en": "",
+  "en": "All of them went pale and fled, it is said.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "○ヤチはアイヌ語にて湿地の義なり、内地に多くある地名なり。",
-  "en": "",
+  "en": "Note: Yachi is Ainu for a marsh, and is a common place name on the main islands.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "またヤツともヤトともヤともいう。",
-  "en": "",
+  "en": "It is also said as yatsu, yato, or ya.",
   "para_break": false,
   "kind": "note"
  },
@@ -635,14 +636,14 @@
  },
  {
   "jp": "この男ある奥山に入り、茸を採るとて小屋を掛け宿りてありしに、深夜に遠きところにてきゃーという女の叫び声聞え胸を轟かしたることあり。",
-  "en": "",
+  "en": "This man once went deep into the mountains, built a hut, and was staying there to gather mushrooms, when deep in the night he heard a woman scream \"Kyaa!\" far off, and his heart pounded.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "この男ある奥山に入り、｜茸《きのこ》を採るとて小屋を｜掛《か》け｜宿《とま》りてありしに、深夜に遠きところにてきゃーという女の叫び声聞え胸を｜轟《とどろ》かしたることあり。"
  },
  {
   "jp": "里へ帰りて見れば、その同じ夜、時も同じ刻限に、自分の妹なる女その息子のために殺されてありき。",
-  "en": "",
+  "en": "When he returned to the village, he found that on that same night, at the very same hour, his younger sister had been killed by her own son.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "里へ帰りて見れば、その同じ夜、時も同じ刻限に、自分の妹なる女その｜息子《むすこ》のために殺されてありき。"
@@ -657,94 +658,94 @@
  },
  {
   "jp": "この女というは母一人子一人の家なりしに、嫁と姑との仲悪しくなり、嫁はしばしば親里へ行きて帰り来ざることあり。",
-  "en": "",
+  "en": "This woman lived alone with her only son, and bad feeling had grown between the son's wife and her mother-in-law, so that the wife often went back to her parents' home and did not return.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "この女というは母一人子一人の家なりしに、｜嫁《よめ》と｜姑《しゅうと》との仲｜悪《あ》しくなり、嫁はしばしば親里へ行きて帰り来ざることあり。"
  },
  {
   "jp": "その日は嫁は家にありて打ち臥しておりしに、昼のころになり突然と倅のいうには、ガガはとても生かしては置かれぬ、今日はきっと殺すべしとて、大なる草苅鎌を取り出し、ごしごしと磨ぎ始めたり。",
-  "en": "",
+  "en": "That day the wife was at home lying down, when around noon the son suddenly said, \"I can't let Gaga live any longer; today I'll surely kill her,\" and he took out a large grass-cutting sickle and began to sharpen it, scrape, scrape.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その日は嫁は家にありて打ち｜臥《ふ》しておりしに、昼のころになり突然と｜倅《せがれ》のいうには、ガガはとても｜生《い》かしては置かれぬ、｜今日《きょう》はきっと殺すべしとて、大なる｜草苅鎌《くさかりがま》を取り出し、ごしごしと｜磨《と》ぎ始めたり。"
  },
  {
   "jp": "そのありさまさらに戯言とも見えざれば、母はさまざまに事を分けて詫びたれども少しも聴かず。",
-  "en": "",
+  "en": "His manner did not look at all like a joke, so his mother reasoned with him in every way and begged his pardon, but he would not listen in the least.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "そのありさまさらに｜戯言《たわむれごと》とも見えざれば、母はさまざまに事を｜分《わ》けて｜詫《わ》びたれども少しも聴かず。"
  },
  {
   "jp": "嫁も起き出でて泣きながら諫めたれど、露従う色もなく、やがて母が遁れ出でんとする様子あるを見て、前後の戸口をことごとく鎖したり。",
-  "en": "",
+  "en": "The wife too got up and pleaded with him in tears, but he showed not the least sign of yielding, and soon, seeing that his mother was trying to slip out, he shut every door, front and back.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "嫁も起き｜出《い》でて泣きながら｜諫《いさ》めたれど、｜露《つゆ》｜従《したが》う色もなく、やがて母が｜遁《のが》れ出でんとする｜様子《ようす》あるを見て、前後の戸口をことごとく｜鎖《とざ》したり。"
  },
  {
   "jp": "便用に行きたしといえば、おのれみずから外より便器を持ち来たりてこれへせよという。",
-  "en": "",
+  "en": "When she said she needed to relieve herself, he brought a chamber pot in from outside himself and told her to use it.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "夕方にもなりしかば母もついにあきらめて、大なる囲炉裡の側にうずくまりただ泣きていたり。",
-  "en": "",
+  "en": "As evening came on, the mother at last gave up, and crouched by the large hearth, only weeping.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "夕方にもなりしかば母もついにあきらめて、大なる｜囲炉裡《いろり》の｜側《かたわら》にうずくまりただ泣きていたり。"
  },
  {
   "jp": "倅はよくよく磨ぎたる大鎌を手にして近より来たり、まず左の肩口を目がけて薙ぐようにすれば、鎌の刃先炉の上の火棚に引っかかりてよく斬れず。",
-  "en": "",
+  "en": "The son came near, holding the great sickle he had sharpened so well, and first swung at her left shoulder as if mowing, but the tip of the blade caught on the rack above the hearth and did not cut well.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜倅《せがれ》はよくよく｜磨《と》ぎたる大鎌を手にして近より来たり、まず左の肩口を目がけて｜薙《な》ぐようにすれば、鎌の｜刃先《はさき》｜炉《ろ》の｜上《うえ》の｜火棚《ひだな》に｜引《ひ》っかかりてよく｜斬《き》れず。"
  },
  {
   "jp": "その時に母は深山の奥にて弥之助が聞きつけしようなる叫び声を立てたり。",
-  "en": "",
+  "en": "Then the mother let out a scream like the one Yanosuke had heard deep in the mountains.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "二度目には右の肩より切り下げたるが、これにてもなお死絶えずしてあるところへ、里人ら驚きて馳せつけ倅を取り抑え直に警察官を呼びて渡したり。",
-  "en": "",
+  "en": "The second time he cut down from her right shoulder, yet even then she did not die, and at that point the villagers, alarmed, came running, seized the son, and at once called a policeman and handed him over.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "二度目には右の肩より｜切《き》り｜下《さ》げたるが、これにてもなお｜死絶《しにた》えずしてあるところへ、｜里人《さとびと》ら驚きて｜馳《は》せつけ倅を｜取《と》り｜抑《おさ》え直に警察官を｜呼《よ》びて｜渡《わた》したり。"
  },
  {
   "jp": "警官がまだ棒を持ちてある時代のことなり。",
-  "en": "",
+  "en": "This was in the days when policemen still carried staves.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "母親は男が捕えられ引き立てられて行くを見て、滝のように血の流るる中より、おのれは恨も抱かずに死ぬるなれば、孫四郎は宥したまわれという。",
-  "en": "",
+  "en": "Seeing her son seized and led away, the mother, from amid blood flowing like a waterfall, said, \"I die holding no grudge, so please forgive Magoshiro.\"",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "母親は男が｜捕《とら》えられ引き立てられて行くを見て、滝のように血の流るる中より、おのれは｜恨《うらみ》も｜抱《いだ》かずに死ぬるなれば、孫四郎は｜宥《ゆる》したまわれという。"
  },
  {
   "jp": "これを聞きて心を動かさぬ者はなかりき。",
-  "en": "",
+  "en": "There was no one who heard this and was not moved.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "これを聞きて心を｜動《うご》かさぬ者はなかりき。"
  },
  {
   "jp": "孫四郎は途中にてもその鎌を振り上げて巡査を追い廻しなどせしが、狂人なりとて放免せられて家に帰り、今も生きて里にあり。",
-  "en": "",
+  "en": "Even on the way Magoshiro swung the sickle and chased the policeman about, but he was let off as a madman, went home, and is still alive in the village today.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "○ガガは方言にて母ということなり。",
-  "en": "",
+  "en": "Note: Gaga is dialect for mother.",
   "para_break": true,
   "kind": "note"
  }

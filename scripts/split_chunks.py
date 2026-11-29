@@ -32,6 +32,10 @@ EPISODES = [
     ("11_tales_115_119", 115, 119, "一一五〜一一九", "Tales 115 to 119"),
 ]
 
+# Episode titles chosen after translation (descriptive); the ranges above are the fallback.
+_t = ROOT / "data" / "episode-titles.json"
+TITLES = {k: tuple(v) for k, v in json.loads(_t.read_text(encoding="utf-8")).items()} if _t.exists() else {}
+
 RUBY = re.compile(r"｜(.*?)《(.*?)》")
 plain = lambda t: RUBY.sub(r"\1", t)
 
@@ -71,9 +75,11 @@ def main():
         f = OUT / f"{slug}.chunks.json"
         if f.exists() and any(c.get("en") for c in json.loads(f.read_text(encoding="utf-8"))[1:]):
             print(f"skip {f.name}: already has English"); continue
+        jp_title, en_title = TITLES.get(slug, (jp_title, en_title))
         title = {"jp": jp_title, "en": en_title, "para_break": True, "kind": "title"}
         if a is not None:
-            title["tts_jp"] = f"第{a}話から第{b}話"
+            title["tts_jp"] = f"{jp_title}。第{a}話から第{b}話。"
+            title["tts_en"] = f"{en_title}. Tales {a} to {b}."
         chunks = [title]
         if a is None:
             chunks.append(chunk(d["dedication"], "dedication", True))

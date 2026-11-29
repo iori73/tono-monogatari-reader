@@ -1,10 +1,11 @@
 [
  {
-  "jp": "一〇二〜一一四",
-  "en": "Tales 102 to 114",
+  "jp": "小正月とダンノハナ",
+  "en": "Little New Year and Dannohana",
   "para_break": true,
   "kind": "title",
-  "tts_jp": "第102話から第114話"
+  "tts_jp": "小正月とダンノハナ。第102話から第114話。",
+  "tts_en": "Little New Year and Dannohana. Tales 102 to 114."
  },
  {
   "jp": "一〇二",
@@ -16,54 +17,54 @@
  },
  {
   "jp": "正月十五日の晩を小正月という。",
-  "en": "",
+  "en": "The night of the fifteenth day of the first month is called Little New Year (Koshogatsu).",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "正月十五日の晩を｜小正月《こしょうがつ》という。"
  },
  {
   "jp": "宵のほどは子供ら福の神と称して四五人群を作り、袋を持ちて人の家に行き、明の方から福の神が舞い込んだと唱えて餅を貰う習慣あり。",
-  "en": "",
+  "en": "In the early evening it is the custom for the children to form groups of four or five, calling themselves gods of fortune, and to go to people's houses carrying bags, chanting, \"The god of fortune has come dancing in from the lucky direction,\" and to receive rice cakes.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜宵《よい》のほどは子供ら福の神と称して四五人群を作り、袋を持ちて人の家に行き、｜明《あけ》の方から福の神が舞い込んだと｜唱《とな》えて餅を｜貰《もら》う習慣あり。"
  },
  {
   "jp": "宵を過ぐればこの晩に限り人々決して戸の外に出づることなし。",
-  "en": "",
+  "en": "Once the early evening is past, on this night alone, people never go out of doors.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "小正月の夜半過ぎは山の神出でて遊ぶと言い伝えてあればなり。",
-  "en": "",
+  "en": "This is because it has been handed down that after midnight on Little New Year the mountain god comes out to play.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "小正月の夜半過ぎは山の神出でて遊ぶと｜言《い》い伝えてあればなり。"
  },
  {
   "jp": "山口の字丸古立におまさという今三十五六の女、まだ十二三の年のことなり。",
-  "en": "",
+  "en": "In the hamlet of Marukodachi in Yamaguchi there is a woman named Omasa, now thirty-five or thirty-six; this happened when she was still twelve or thirteen.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "山口の字｜丸古立《まるこだち》におまさという今三十五六の女、まだ十二三の年のことなり。"
  },
  {
   "jp": "いかなるわけにてか唯一人にて福の神に出で、ところどころをあるきて遅くなり、淋しき路を帰りしに、向うの方より丈の高き男来てすれちがいたり。",
-  "en": "",
+  "en": "For some reason she went out as a god of fortune all alone, walked from place to place until it grew late, and as she was coming home along a lonely road, a tall man came from the other direction and passed her.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "いかなるわけにてか唯一人にて福の神に出で、ところどころをあるきて遅くなり、｜淋《さび》しき路を帰りしに、向うの方より｜丈《たけ》の高き男来てすれちがいたり。"
  },
  {
   "jp": "顔はすてきに赤く眼はかがやけり。",
-  "en": "",
+  "en": "His face was strikingly red and his eyes shone.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "袋を捨てて遁げ帰り大いに煩いたりといえり。",
-  "en": "",
+  "en": "It is said that she threw down her bag, fled home, and was badly ill afterward.",
   "para_break": false,
   "kind": "body"
  },
@@ -77,32 +78,32 @@
  },
  {
   "jp": "小正月の夜、または小正月ならずとも冬の満月の夜は、雪女が出でて遊ぶともいう。",
-  "en": "",
+  "en": "It is also said that on the night of Little New Year, or even apart from Little New Year, on nights of the full moon in winter, the snow woman (yuki-onna) comes out to play.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "童子をあまた引き連れてくるといえり。",
-  "en": "",
+  "en": "It is said that she comes leading many children.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "里の子ども冬は近辺の丘に行き、橇遊びをして面白さのあまり夜になることあり。",
-  "en": "",
+  "en": "In winter the village children go to the nearby hills and sled, and sometimes they enjoy it so much that night falls.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "里の子ども冬は近辺の丘に行き、｜橇遊《そりっこあそ》びをして面白さのあまり夜になることあり。"
  },
  {
   "jp": "十五日の夜に限り、雪女が出るから早く帰れと戒めらるるは常のことなり。",
-  "en": "",
+  "en": "On the night of the fifteenth alone, it is the usual thing for them to be warned, \"The snow woman will come out, so come home early.\"",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "されど雪女を見たりという者は少なし。",
-  "en": "",
+  "en": "But few people say they have seen the snow woman.",
   "para_break": false,
   "kind": "body"
  },
@@ -116,46 +117,46 @@
  },
  {
   "jp": "小正月の晩には行事甚だ多し。",
-  "en": "",
+  "en": "On the night of Little New Year the observances are very many.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "小正月の晩には行事｜甚《はなは》だ多し。"
  },
  {
   "jp": "月見というは六つの胡桃の実を十二に割り一時に炉の火にくべて一時にこれを引き上げ、一列にして右より正月二月と数うるに、満月の夜晴なるべき月にはいつまでも赤く、曇るべき月には直に黒くなり、風ある月にはフーフーと音をたてて火が振うなり。",
-  "en": "",
+  "en": "In the one called tsukimi, six walnuts are split into twelve halves, put into the fire of the hearth all at once and taken out all at once, and set in a row and counted from the right as the first month, the second month, and so on; for a month whose full-moon night will be clear the half stays red for a long time, for a month that will be cloudy it soon turns black, and for a month that will be windy the fire shakes with a whoosh.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜月見《つきみ》というは六つの｜胡桃《くるみ》の｜実《み》を十二に割り｜一時《いっとき》に｜炉《ろ》の火にくべて一時にこれを引き上げ、一列にして右より正月二月と数うるに、満月の夜晴なるべき月にはいつまでも赤く、曇るべき月には｜直《すぐ》に黒くなり、風ある月にはフーフーと音をたてて火が｜振《ふる》うなり。"
  },
  {
   "jp": "何遍繰り返しても同じことなり。",
-  "en": "",
+  "en": "However many times it is repeated, the result is the same.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "村中いずれの家にても同じ結果を得るは妙なり。",
-  "en": "",
+  "en": "It is strange that every house in the village gets the same result.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "翌日はこの事を語り合い、例えば八月の十五夜風とあらば、その歳の稲の苅入を急ぐなり。",
-  "en": "",
+  "en": "The next day people talk this over, and if, for example, the full moon of the eighth month is to be windy, they hurry the rice harvest that year.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "翌日はこの事を語り合い、例えば八月の十五夜風とあらば、その｜歳《とし》の稲の｜苅入《かりいれ》を急ぐなり。"
  },
  {
   "jp": "○五穀の占、月の占多少のヴァリエテをもって諸国に行なわる。",
-  "en": "",
+  "en": "Note: Divinations for the five grains and for the months are practiced in the provinces with more or less variation.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "陰陽道に出でしものならん。",
-  "en": "",
+  "en": "Note: They probably came from Onmyodo.",
   "para_break": false,
   "kind": "note",
   "jp_ruby": "｜陰陽道《おんようどう》に出でしものならん。"
@@ -170,14 +171,14 @@
  },
  {
   "jp": "また世中見というは、同じく小正月の晩に、いろいろの米にて餅をこしらえて鏡となし、同種の米を膳の上に平らに敷き、鏡餅をその上に伏せ、鍋を被せ置きて翌朝これを見るなり。",
-  "en": "",
+  "en": "Again, in the one called yonakami, likewise on the night of Little New Year, rice cakes are made from various kinds of rice and shaped into round mirror cakes; rice of the same kinds is spread flat on a tray, the mirror cakes are laid face down on it, a pot is set over them, and the next morning they are looked at.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "また｜世中見《よなかみ》というは、同じく小正月の晩に、いろいろの米にて餅をこしらえて鏡となし、同種の米を｜膳《ぜん》の上に｜平《たい》らに敷き、｜鏡餅《かがみもち》をその上に伏せ、｜鍋《なべ》を｜被《かぶ》せ置きて翌朝これを見るなり。"
  },
  {
   "jp": "餅につきたる米粒の多きものその年は豊作なりとして、早中晩の種類を択び定むるなり。",
-  "en": "",
+  "en": "The kind whose cake has the most grains of rice stuck to it will give a good harvest that year, and so they choose among the early, middle and late kinds.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "餅につきたる｜米粒《こめつぶ》の多きものその年は豊作なりとして、早中晩の種類を択び定むるなり。"
@@ -192,27 +193,27 @@
  },
  {
   "jp": "海岸の山田にては蜃気楼年々見ゆ。",
-  "en": "",
+  "en": "At Yamada on the coast, a mirage is seen every year.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "海岸の山田にては｜蜃気楼《しんきろう》年々見ゆ。"
  },
  {
   "jp": "常に外国の景色なりという。",
-  "en": "",
+  "en": "It is said to be always a scene from a foreign country.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "見馴れぬ都のさまにして、路上の車馬しげく人の往来眼ざましきばかりなり。",
-  "en": "",
+  "en": "It looks like an unfamiliar city, with carriages and horses crowding the streets and people coming and going in astonishing numbers.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜見馴《みな》れぬ都のさまにして、路上の車馬しげく人の往来眼ざましきばかりなり。"
  },
  {
   "jp": "年ごとに家の形などいささかも違うことなしといえり。",
-  "en": "",
+  "en": "It is said that from year to year the shapes of the houses and so on do not differ in the least.",
   "para_break": false,
   "kind": "body"
  },
@@ -226,39 +227,39 @@
  },
  {
   "jp": "上郷村に河ぷちのうちという家あり。",
-  "en": "",
+  "en": "In Kamigo village there is a house called Kawapuchi-no-uchi.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "早瀬川の岸にあり。",
-  "en": "",
+  "en": "It stands on the bank of the Hayase River.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "この家の若き娘、ある日河原に出でて石を拾いてありしに、見馴れぬ男来たり、木の葉とか何とかを娘にくれたり。",
-  "en": "",
+  "en": "One day a young daughter of this house went out onto the riverbed and was picking up stones, when a strange man came and gave her a leaf or something of the kind.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "丈高く面朱のようなる人なり。",
-  "en": "",
+  "en": "He was a tall man, with a face like vermilion.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜丈《たけ》高く面｜朱《しゅ》のようなる人なり。"
  },
  {
   "jp": "娘はこの日より占の術を得たり。",
-  "en": "",
+  "en": "From that day on the girl gained the art of divination.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "娘はこの日より｜占《うらない》の術を得たり。"
  },
  {
   "jp": "異人は山の神にて、山の神の子になりたるなりといえり。",
-  "en": "",
+  "en": "It is said that the stranger was the mountain god, and she had become a child of the mountain god.",
   "para_break": false,
   "kind": "body"
  },
@@ -272,83 +273,83 @@
  },
  {
   "jp": "山の神の乗り移りたりとて占をなす人は所々にあり。",
-  "en": "",
+  "en": "Here and there are people who practice divination, saying the mountain god has entered into them.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "附馬牛村にもあり。",
-  "en": "",
+  "en": "There is one in Tsukumoushi village as well.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜附馬牛《つくもうし》村にもあり。"
  },
  {
   "jp": "本業は木挽なり。",
-  "en": "",
+  "en": "His real trade is sawing timber.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "本業は｜木挽《こびき》なり。"
  },
  {
   "jp": "柏崎の孫太郎もこれなり。",
-  "en": "",
+  "en": "Magotaro of Kashiwazaki is one of them too.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "以前は発狂して喪心したりしに、ある日山に入りて山の神よりその術を得たりしのちは、不思議に人の心中を読むこと驚くばかりなり。",
-  "en": "",
+  "en": "He had formerly gone mad and lost his wits, but after he went into the mountains one day and received the art from the mountain god, he could read people's minds so strangely well that it is astonishing.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "その占いの法は世間の者とは全く異なり。",
-  "en": "",
+  "en": "His method of divination is quite different from other people's.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "何の書物をも見ず、頼みにきたる人と世間話をなし、その中にふと立ちて常居の中をあちこちとあるき出すと思うほどに、その人の顔は少しも見ずして心に浮びたることをいうなり。",
-  "en": "",
+  "en": "He looks at no book at all, but chats with the person who has come to ask, and in the middle of it he suddenly stands and begins walking back and forth in the joi, and then, without looking at the person's face at all, he says whatever comes into his mind.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "何の書物をも見ず、頼みにきたる人と世間話をなし、その中にふと立ちて｜常居《じょうい》の｜中《なか》をあちこちとあるき出すと思うほどに、その人の顔は少しも見ずして心に浮びたることをいうなり。"
  },
  {
   "jp": "当らずということなし。",
-  "en": "",
+  "en": "He is never wrong.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "例えばお前のウチの板敷を取り離し、土を掘りて見よ。",
-  "en": "",
+  "en": "For example: \"Take up the floorboards of your house and dig in the earth.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "例えばお前のウチの｜板敷《いたじき》を取り離し、土を掘りて見よ。"
  },
  {
   "jp": "古き鏡または刀の折れあるべし。",
-  "en": "",
+  "en": "There should be an old mirror or a broken sword.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "それを取り出さねば近き中に死人ありとか家が焼くるとかいうなり。",
-  "en": "",
+  "en": "If you do not take it out, there will soon be a death, or the house will burn,\" he says.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "帰りて掘りて見るに必ずあり。",
-  "en": "",
+  "en": "When they go home and dig, it is always there.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "かかる例は指を屈するに勝えず。",
-  "en": "",
+  "en": "Such cases are too many to count on one's fingers.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "かかる例は指を屈するに｜勝《た》えず。"
@@ -363,60 +364,60 @@
  },
  {
   "jp": "盆のころには雨風祭とて藁にて人よりも大なる人形を作り、道の岐に送り行きて立つ。",
-  "en": "",
+  "en": "Around the time of the Bon festival there is the Rain and Wind Festival (Amekaze-matsuri), in which a straw figure larger than a person is made and carried out to a fork in the road and set up there.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "盆のころには雨風祭とて｜藁《わら》にて人よりも大なる｜人形《にんぎょう》を作り、道の｜岐《ちまた》に送り行きて立つ。"
  },
  {
   "jp": "紙にて顔を描き瓜にて陰陽の形を作り添えなどす。",
-  "en": "",
+  "en": "A face is drawn on it with paper, and the male and female parts are made from melons and attached.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "紙にて顔を｜描《えが》き｜瓜《うり》にて陰陽の形を作り添えなどす。"
  },
  {
   "jp": "虫祭の藁人形にはかかることはなくその形も小さし。",
-  "en": "",
+  "en": "The straw figures of the Mushi festival (the festival against insects) have nothing of this kind, and they are small as well.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "雨風祭の折は一部落の中にて頭屋を択び定め、里人集まりて酒を飲みてのち、一同笛太鼓にてこれを道の辻まで送り行くなり。",
-  "en": "",
+  "en": "At the Rain and Wind Festival a toya is chosen within each settlement, and after the villagers have gathered and drunk sake, all of them, with flutes and drums, carry the figure to the crossroads.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "雨風祭の折は一部落の中にて｜頭屋《とうや》を｜択《えら》び定め、｜里人《さとびと》集まりて酒を飲みてのち、一同｜笛太鼓《ふえたいこ》にてこれを道の辻まで送り行くなり。"
  },
  {
   "jp": "笛の中には桐の木にて作りたるホラなどあり。",
-  "en": "",
+  "en": "Among the flutes is a hora made of paulownia wood and the like.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "笛の中には｜桐《きり》の木にて作りたるホラなどあり。"
  },
  {
   "jp": "これを高く吹く。",
-  "en": "",
+  "en": "This is blown high and loud.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "さてその折の歌は「二百十日の雨風まつるよ、どちの方さ祭る、北の方さ祭る」という。",
-  "en": "",
+  "en": "And the song for that occasion goes: \"We celebrate the rain and wind of the two hundred and tenth day; which way do we celebrate them? We celebrate them to the north.\"",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "○『東国輿地勝覧』によれば韓国にても厲壇を必ず城の北方に作ること見ゆ。",
-  "en": "",
+  "en": "Note: According to the Tongguk Yoji Sungnam, in Korea too the altars for unappeased spirits were always built to the north of the castle.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○『東国｜輿地《よち》勝覧』によれば韓国にても｜厲壇《れいだん》を必ず城の北方に作ること見ゆ。"
  },
  {
   "jp": "ともに玄武神の信仰より来たれるなるべし。",
-  "en": "",
+  "en": "Note: Both probably come from the worship of the god Genbu.",
   "para_break": false,
   "kind": "note"
  },
@@ -430,55 +431,55 @@
  },
  {
   "jp": "ゴンゲサマというは、神楽舞の組ごとに一つずつ備われる木彫の像にして、獅子頭とよく似て少しく異なれり。",
-  "en": "",
+  "en": "Gongen-sama is a carved wooden image kept, one apiece, by each kagura dance troupe; it closely resembles a lion's head but differs a little.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "ゴンゲサマというは、｜神楽舞《かぐらまい》の組ごとに一つずつ備われる｜木彫《きぼり》の像にして、｜獅子頭《ししがしら》とよく似て少しく｜異《こと》なれり。"
  },
  {
   "jp": "甚だ御利生のあるものなり。",
-  "en": "",
+  "en": "It is a thing of great blessing.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "甚だ｜御利生《ごりしょう》のあるものなり。"
  },
  {
   "jp": "新張の八幡社の神楽組のゴンゲサマと、土淵村字五日市の神楽組のゴンゲサマと、かつて途中にて争いをなせしことあり。",
-  "en": "",
+  "en": "The Gongen-sama of the kagura troupe of the Hachiman shrine at Niibari and the Gongen-sama of the kagura troupe of the hamlet of Itsukaichi in Tsuchibuchi village once fought on the road.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜新張《にいばり》の八幡社の神楽組のゴンゲサマと、土淵村字｜五日市《いつかいち》の神楽組のゴンゲサマと、かつて途中にて争いをなせしことあり。"
  },
  {
   "jp": "新張のゴンゲサマ負けて片耳を失いたりとて今もなし。",
-  "en": "",
+  "en": "The Gongen-sama of Niibari lost and lost one ear, and it is still missing today.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "新張のゴンゲサマ負けて｜片耳《かたみみ》を失いたりとて今もなし。"
  },
  {
   "jp": "毎年村々を舞いてあるく故、これを見知らぬ者なし。",
-  "en": "",
+  "en": "Since they go dancing around the villages every year, there is no one who does not know them.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "ゴンゲサマの霊験はことに火伏にあり。",
-  "en": "",
+  "en": "The miraculous power of Gongen-sama lies above all in protecting against fire.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ゴンゲサマの｜霊験《れいげん》はことに｜火伏《ひぶせ》にあり。"
  },
  {
   "jp": "右の八幡の神楽組かつて附馬牛村に行きて日暮れ宿を取り兼ねしに、ある貧しき者の家にて快くこれを泊めて、五升桝を伏せてその上にゴンゲサマを座え置き、人々は臥したりしに、夜中にがつがつと物を噛む音のするに驚きて起きてみれば、軒端に火の燃えつきてありしを、桝の上なるゴンゲサマ飛び上り飛び上りして火を喰い消してありしなりと。",
-  "en": "",
+  "en": "It is said that the Hachiman kagura troupe mentioned above once went to Tsukumoushi village and could not find lodging at nightfall, but at the house of a certain poor man they were gladly put up; he turned a five-sho measure upside down and set the Gongen-sama on it, and the people went to sleep, but in the middle of the night they were startled by a sound of something chomping, and when they got up to look, fire had caught the eaves, and the Gongen-sama on the measure was leaping up again and again, eating up the fire and putting it out.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "右の八幡の神楽組かつて附馬牛村に行きて｜日暮《ひぐ》れ宿を取り兼ねしに、ある貧しき者の家にて｜快《こころよ》くこれを｜泊《と》めて、五升｜桝《ます》を伏せてその上にゴンゲサマを｜座《す》え置き、人々は｜臥《ふ》したりしに、夜中にがつがつと物を｜噛《か》む音のするに驚きて起きてみれば、｜軒端《のきばた》に火の燃えつきてありしを、桝の上なるゴンゲサマ飛び上り飛び上りして火を｜喰《く》い消してありしなりと。"
  },
  {
   "jp": "子どもの頭を病む者など、よくゴンゲサマを頼み、その病を噛みてもらうことあり。",
-  "en": "",
+  "en": "People with headaches, children among them, often ask Gongen-sama for help and have it bite away the illness.",
   "para_break": false,
   "kind": "body"
  },
@@ -492,60 +493,60 @@
  },
  {
   "jp": "山口、飯豊、附馬牛の字荒川東禅寺および火渡、青笹の字中沢ならびに土淵村の字土淵に、ともにダンノハナという地名あり。",
-  "en": "",
+  "en": "In Yamaguchi, in Iide, in the hamlets of Arakawa Tozenji and of Hiwatari in Tsukumoushi, in the hamlet of Nakazawa in Aozasa, and in the hamlet of Tsuchibuchi in Tsuchibuchi village, there is in each a place called Dannohana.",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "山口、飯豊、附馬牛の字荒川東禅寺および｜火渡《ひわたり》、青笹の字中沢ならびに土淵村の字土淵に、ともにダンノハナという地名あり。"
  },
  {
   "jp": "その近傍にこれと相対して必ず蓮台野という地あり。",
-  "en": "",
+  "en": "Near each, facing it, there is always a place called Rendaino.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その近傍にこれと相対して必ず｜蓮台野《れんだいの》という地あり。"
  },
  {
   "jp": "昔は六十を超えたる老人はすべてこの蓮台野へ追い遣るの習ありき。",
-  "en": "",
+  "en": "In the old days there was a custom of sending all old people over sixty away to this Rendaino.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "昔は六十を超えたる老人はすべてこの蓮台野へ追い遣るの｜習《ならい》ありき。"
  },
  {
   "jp": "老人はいたずらに死んで了うこともならぬ故に、日中は里へ下り農作して口を糊したり。",
-  "en": "",
+  "en": "Since the old people could not simply die to no purpose, in the daytime they went down to the village, worked in the fields, and so kept themselves fed.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "老人はいたずらに死んで｜了《しま》うこともならぬ故に、日中は里へ下り農作して口を｜糊《ぬら》したり。"
  },
  {
   "jp": "そのために今も山口土淵辺にては朝に野らに出づるをハカダチといい、夕方野らより帰ることをハカアガリというといえり。",
-  "en": "",
+  "en": "For this reason, it is said, around Yamaguchi and Tsuchibuchi even now going out to the fields in the morning is called hakadachi, and coming back from the fields in the evening is called hakaagari.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "そのために今も山口土淵辺にては｜朝《あした》に野らに出づるをハカダチといい、夕方野らより帰ることをハカアガリというといえり。"
  },
  {
   "jp": "○ダンノハナは壇の塙なるべし。",
-  "en": "",
+  "en": "Note: Dannohana is probably dan no hanawa, \"the mound of the altar.\"",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "すなわち丘の上にて塚を築きたる場所ならん。",
-  "en": "",
+  "en": "Note: That is, it is probably a place where a mound was built on top of a hill.",
   "para_break": false,
   "kind": "note"
  },
  {
   "jp": "境の神を祭るための塚なりと信ず。",
-  "en": "",
+  "en": "Note: I believe it was a mound for worshiping the god of boundaries.",
   "para_break": false,
   "kind": "note"
  },
  {
   "jp": "蓮台野もこの類なるべきこと『石神問答』中にいえり。",
-  "en": "",
+  "en": "Note: That Rendaino is probably of the same kind, I have said in Ishigami Mondo.",
   "para_break": false,
   "kind": "note"
  },
@@ -559,190 +560,190 @@
  },
  {
   "jp": "ダンノハナは昔館のありし時代に囚人を斬りし場所なるべしという。",
-  "en": "",
+  "en": "It is said that Dannohana was probably the place where prisoners were beheaded in the days when there were forts (tate).",
   "para_break": true,
   "kind": "body",
   "jp_ruby": "ダンノハナは昔｜館《たて》のありし時代に囚人を｜斬《き》りし場所なるべしという。"
  },
  {
   "jp": "地形は山口のも土淵飯豊のもほぼ同様にて、村境の岡の上なり。",
-  "en": "",
+  "en": "The lay of the land is much the same for the one in Yamaguchi and those in Tsuchibuchi and Iide: on top of a hill at the village boundary.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "仙台にもこの地名あり。",
-  "en": "",
+  "en": "This place name is found in Sendai too.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "山口のダンノハナは大洞へ越ゆる丘の上にて館址よりの続きなり。",
-  "en": "",
+  "en": "The Dannohana of Yamaguchi is on the hill one crosses toward Ohora, continuing from the site of the fort.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "山口のダンノハナは｜大洞《おおほら》へ越ゆる丘の上にて｜館址《たてあと》よりの続きなり。"
  },
  {
   "jp": "蓮台野はこれと山口の民居を隔てて相対す。",
-  "en": "",
+  "en": "Rendaino faces it from across the dwellings of Yamaguchi.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "蓮台野の四方はすべて沢なり。",
-  "en": "",
+  "en": "On all four sides of Rendaino there are marshy valleys.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "東はすなわちダンノハナとの間の低地、南の方を星谷という。",
-  "en": "",
+  "en": "To the east is the low ground between it and Dannohana, and the part to the south is called Hoshiya.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "此所には蝦夷屋敷という四角に凹みたるところ多くあり。",
-  "en": "",
+  "en": "Here there are many square hollows called Ezo-yashiki.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "此所には｜蝦夷屋敷《えぞやしき》という四角に｜凹《へこ》みたるところ多くあり。"
  },
  {
   "jp": "その跡きわめて明白なり。",
-  "en": "",
+  "en": "Their traces are very clear.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "その｜跡《あと》きわめて明白なり。"
  },
  {
   "jp": "あまた石器を出す。",
-  "en": "",
+  "en": "Many stone tools come out of the ground.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "石器土器の出るところ山口に二ヶ所あり。",
-  "en": "",
+  "en": "There are two places in Yamaguchi where stone tools and earthenware come out.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "他の一は小字をホウリョウという。",
-  "en": "",
+  "en": "The other is in the small hamlet called Horyo.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "他の一は｜小字《こあざ》をホウリョウという。"
  },
  {
   "jp": "ここの土器と蓮台野の土器とは様式全然殊なり。",
-  "en": "",
+  "en": "The earthenware here and the earthenware of Rendaino are entirely different in style.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ここの土器と蓮台野の土器とは様式全然｜殊《こと》なり。"
  },
  {
   "jp": "後者のは技巧いささかもなく、ホウリョウのは模様なども巧なり。",
-  "en": "",
+  "en": "That of Rendaino has no craft at all, while that of Horyo is skillful, in its patterns and so on.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "後者のは技巧いささかもなく、ホウリョウのは｜模様《もよう》なども｜巧《たくみ》なり。"
  },
  {
   "jp": "埴輪もここより出づ。",
-  "en": "",
+  "en": "Haniwa figures also come out here.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜埴輪《はにわ》もここより出づ。"
  },
  {
   "jp": "また石斧石刀の類も出づ。",
-  "en": "",
+  "en": "Stone axes, stone knives and the like come out as well.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "蓮台野には蝦夷銭とて土にて銭の形をしたる径二寸ほどの物多く出づ。",
-  "en": "",
+  "en": "At Rendaino many things called Ezo-sen come out, clay made in the shape of coins, about two sun across.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "蓮台野には｜蝦夷銭《えぞせん》とて土にて銭の形をしたる径二寸ほどの物多く出づ。"
  },
  {
   "jp": "これには単純なる渦紋などの模様あり。",
-  "en": "",
+  "en": "They bear simple patterns such as spirals.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "これには単純なる｜渦紋《うずもん》などの模様あり。"
  },
  {
   "jp": "字ホウリョウには丸玉・管玉も出づ。",
-  "en": "",
+  "en": "In the hamlet of Horyo round beads and tube beads come out as well.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "字ホウリョウには丸玉・｜管玉《くだたま》も出づ。"
  },
  {
   "jp": "ここの石器は精巧にて石の質も一致したるに、蓮台野のは原料いろいろなり。",
-  "en": "",
+  "en": "The stone tools here are finely made and of the same kind of stone, while those of Rendaino are of various materials.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "ホウリョウの方は何の跡ということもなく、狭き一町歩ほどの場所なり。",
-  "en": "",
+  "en": "The Horyo site is not said to be the remains of anything, and is a narrow place of about one cho.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "ホウリョウの方は何の跡ということもなく、狭き｜一町歩《いっちょうぶ》ほどの場所なり。"
  },
  {
   "jp": "星谷は底の方今は田となれり。",
-  "en": "",
+  "en": "The bottom of Hoshiya has now become rice fields.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "星谷は底の｜方《かた》今は田となれり。"
  },
  {
   "jp": "蝦夷屋敷はこの両側に連なりてありしなりという。",
-  "en": "",
+  "en": "It is said that the Ezo-yashiki lay in rows along both sides of it.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "このあたりに掘れば祟ありという場所二ヶ所ほどあり。",
-  "en": "",
+  "en": "Around here there are about two places where, it is said, digging brings a curse.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "このあたりに掘れば｜祟《たたり》ありという場所二ヶ所ほどあり。"
  },
  {
   "jp": "○外の村々にても二所の地形および関係これに似たりという。",
-  "en": "",
+  "en": "Note: It is said that in other villages too the lie of the two places and their relation are similar to this.",
   "para_break": true,
   "kind": "note",
   "jp_ruby": "○｜外《ほか》の村々にても二所の地形および関係これに似たりという。"
  },
  {
   "jp": "○星谷という地名も諸国にあり星を祭りしところなり。",
-  "en": "",
+  "en": "Note: The place name Hoshiya is found in many provinces too, and is a place where the stars were worshiped.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "○ホウリョウ権現は遠野をはじめ奥羽一円に祀らるる神なり。",
-  "en": "",
+  "en": "Note: Horyo Gongen is a god enshrined in Tono and throughout the Ou region.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "蛇の神なりという。",
-  "en": "",
+  "en": "Note: It is said to be a snake god.",
   "para_break": false,
   "kind": "note"
  },
  {
   "jp": "名義を知らず。",
-  "en": "",
+  "en": "Note: I do not know the meaning of the name.",
   "para_break": false,
   "kind": "note"
  },
@@ -756,63 +757,63 @@
  },
  {
   "jp": "和野にジョウヅカ森というところあり。",
-  "en": "",
+  "en": "At Wano there is a place called Jozuka-mori.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "象を埋めし場所なりといえり。",
-  "en": "",
+  "en": "It is said to be a place where an elephant was buried.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "此所だけには地震なしとて、近辺にては地震の折はジョウヅカ森へ遁げよと昔より言い伝えたり。",
-  "en": "",
+  "en": "It is said that there are no earthquakes in this one place, and in the neighborhood it has been handed down from long ago that in an earthquake one should flee to Jozuka-mori.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "これは確かに人を埋めたる墓なり。",
-  "en": "",
+  "en": "This is certainly a grave where a person was buried.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "塚のめぐりには堀あり。",
-  "en": "",
+  "en": "There is a ditch around the mound.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "塚の上には石あり。",
-  "en": "",
+  "en": "There is a stone on top of the mound.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "これを掘れば祟ありという。",
-  "en": "",
+  "en": "It is said that digging it brings a curse.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "これを掘れば｜祟《たたり》ありという。"
  },
  {
   "jp": "○ジョウズカは定塚、庄塚または塩塚などとかきて諸国にあまたあり。",
-  "en": "",
+  "en": "Note: Jozuka, written as \"fixed mound,\" \"village mound,\" \"salt mound\" and so on, is found in great numbers in the provinces.",
   "para_break": true,
   "kind": "note"
  },
  {
   "jp": "これも境の神を祀りしところにて地獄のショウツカの奪衣婆の話などと関係あること『石神問答』に詳にせり。",
-  "en": "",
+  "en": "Note: This too was a place where the god of boundaries was worshiped, and I have set out in detail in Ishigami Mondo how it is connected with such things as the tale of Datsueba, the old woman who strips the dead of their clothes at the Shozuka of hell.",
   "para_break": false,
   "kind": "note",
   "jp_ruby": "これも境の神を祀りしところにて地獄のショウツカの｜奪衣婆《だつえば》の話などと関係あること『石神問答』に｜詳《つまびらか》にせり。"
  },
  {
   "jp": "また象坪などの象頭神とも関係あれば象の伝説は由なきにあらず、塚を森ということも東国の風なり。",
-  "en": "",
+  "en": "Note: It is also connected with the elephant-headed god of places such as Zotsubo, so the elephant legend is not without grounds; calling a mound mori, \"wood,\" is also a custom of the eastern provinces.",
   "para_break": false,
   "kind": "note",
   "jp_ruby": "また象坪などの象頭神とも関係あれば象の伝説は｜由《よし》なきにあらず、塚を森ということも東国の風なり。"
@@ -827,86 +828,86 @@
  },
  {
   "jp": "山口のダンノハナは今は共同墓地なり。",
-  "en": "",
+  "en": "The Dannohana of Yamaguchi is now a communal graveyard.",
   "para_break": true,
   "kind": "body"
  },
  {
   "jp": "岡の頂上にうつ木を栽えめぐらしその口は東方に向かいて門口めきたるところあり。",
-  "en": "",
+  "en": "On the top of the hill utsugi shrubs are planted all around, and on the east side there is an opening that looks like a gateway.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "岡の頂上にうつ木を｜栽《う》えめぐらしその口は東方に向かいて｜門口《もんぐち》めきたるところあり。"
  },
  {
   "jp": "その中ほどに大なる青石あり。",
-  "en": "",
+  "en": "In the middle there is a large bluish stone.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "かつて一たびその下を掘りたる者ありしが、何ものをも発見せず。",
-  "en": "",
+  "en": "Someone once dug beneath it, but found nothing.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "のち再びこれを試みし者は大なる瓶あるを見たり。",
-  "en": "",
+  "en": "Someone who tried it again later saw a large jar.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "のち再びこれを試みし者は大なる｜瓶《かめ》あるを見たり。"
  },
  {
   "jp": "村の老人たち大いに叱りければ、またもとのままになし置きたり。",
-  "en": "",
+  "en": "The old people of the village scolded him severely, so it was left as it had been.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "村の老人たち大いに｜叱《しか》りければ、またもとのままになし置きたり。"
  },
  {
   "jp": "館の主の墓なるべしという。",
-  "en": "",
+  "en": "It is said that it is probably the grave of the lord of the fort.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "｜館《たて》の主の墓なるべしという。"
  },
  {
   "jp": "此所に近き館の名はボンシャサの館という。",
-  "en": "",
+  "en": "The fort near this place is called the Bonshasa fort.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "いくつかの山を掘り割りて水を引き、三重四重に堀を取り廻らせり。",
-  "en": "",
+  "en": "Water was led in by cutting through several hills, and the moat was dug around it three and four deep.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "いくつかの山を掘り割りて水を引き、三重四重に堀を取り｜廻《めぐ》らせり。"
  },
  {
   "jp": "寺屋敷・砥石森などいう地名あり。",
-  "en": "",
+  "en": "There are place names such as Tera-yashiki and Toishi-mori.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "寺屋敷・｜砥石森《といしもり》などいう地名あり。"
  },
  {
   "jp": "井の跡とて石垣残れり。",
-  "en": "",
+  "en": "Stone walling remains, said to be the site of a well.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "井の跡とて｜石垣《いしがき》残れり。"
  },
  {
   "jp": "山口孫左衛門の祖先ここに住めりという。",
-  "en": "",
+  "en": "It is said that the ancestors of Magozaemon Yamaguchi lived here.",
   "para_break": false,
   "kind": "body"
  },
  {
   "jp": "『遠野古事記』に詳かなり。",
-  "en": "",
+  "en": "This is described in detail in Tono Kojiki.",
   "para_break": false,
   "kind": "body",
   "jp_ruby": "『｜遠野古事記《とおのこじき》』に｜詳《つまびら》かなり。"
