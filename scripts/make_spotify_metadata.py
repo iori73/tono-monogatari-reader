@@ -5,17 +5,25 @@ for the 遠野物語 season of "Bilingual Books バイリンガルで本を聴�
 Summaries are original to this podcast (not Yanagita's words). No em/en dashes anywhere
 (Spotify descriptions follow the same rule as the other seasons).
 """
-import json
+import argparse, datetime, json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CHAPTERS = json.loads((ROOT / "data" / "chunks" / "chapters.json").read_text(encoding="utf-8"))
 SITE = "https://iori73.github.io/tono-monogatari-reader"
 
-# Mon/Wed/Fri 07:00 JST, continuing after Bushido's last episode (2026-12-02)
-SCHEDULE = ["2026-12-04 (Fri)", "2026-12-07 (Mon)", "2026-12-09 (Wed)", "2026-12-11 (Fri)",
-            "2026-12-14 (Mon)", "2026-12-16 (Wed)", "2026-12-18 (Fri)", "2026-12-21 (Mon)",
-            "2026-12-23 (Wed)", "2026-12-25 (Fri)", "2026-12-28 (Mon)"]
+# Mon/Wed/Fri 07:00 JST, 11 episodes from --start (default: first Mon/Wed/Fri after today)
+WEEKDAYS = {0: "Mon", 2: "Wed", 4: "Fri"}
+
+
+def schedule(start):
+    d, out = start, []
+    while len(out) < 11:
+        if d.weekday() in WEEKDAYS:
+            out.append(f"{d.isoformat()} ({WEEKDAYS[d.weekday()]})")
+        d += datetime.timedelta(days=1)
+    return out
+
 
 RANGES = {1: "献辞・序文", 2: "第1話〜第11話", 3: "第12話〜第23話", 4: "第24話〜第39話", 5: "第40話〜第55話",
           6: "第56話〜第68話", 7: "第69話〜第80話", 8: "第81話〜第92話", 9: "第93話〜第101話",
@@ -68,11 +76,17 @@ def html_desc(c):
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--start", help="YYYY-MM-DD (first episode on or after this Mon/Wed/Fri)")
+    a = ap.parse_args()
+    start = (datetime.date.fromisoformat(a.start) if a.start
+             else datetime.date.today() + datetime.timedelta(days=1))
+    SCHEDULE = schedule(start)
     assert len(CHAPTERS) == 11
     md = ["# 遠野物語 Spotifyエピソード メタデータ一覧", "",
           "> 2026-11-29 作成。音声のアップロードは河野が Spotify for Creators にドラッグ&ドロップ、",
           "> タイトル・説明(HTML トグルをオンにして貼る)・カバー・公開日時を Claude が入力してスケジュールする。",
-          "> 公開日時: 月・水・金 07:00 JST(武士道の最終回 12/2 の続き)。「今すぐ公開」は選ばない。", ""]
+          f"> 公開日時: 月・水・金 07:00 JST({SCHEDULE[0]} から)。「今すぐ公開」は選ばない。", ""]
     out = ROOT / "shownotes"; out.mkdir(exist_ok=True)
     for c, when in zip(CHAPTERS, SCHEDULE):
         n = c["num"]
