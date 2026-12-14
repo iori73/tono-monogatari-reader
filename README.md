@@ -3,7 +3,7 @@
 柳田国男『遠野物語』(1910)を、日本語原文→英語(新訳)の対訳チャンクで読み・聴けるバイリンガル読書サイト。
 Bilingual Books Podcast の新シーズン(2026-11-29 着手)。仕組みは S4 `nature-of-japanese-reader` を流用。
 
-## 状態(2026-11-29)
+## 状態(2026-12-14 更新)
 
 - [x] 原文の取得と確認(下記「権利の根拠」)
 - [x] 構造化: 献辞・序文・巻頭歌と全119話。ルビ・柳田の注(○)・第119話の歌を保持(`scripts/parse_aozora.py`)
@@ -12,9 +12,14 @@ Bilingual Books Podcast の新シーズン(2026-11-29 着手)。仕組みは S4 
 - [x] サイトのビルドと表示確認(SP 390px: ルビ・注・話番号、横はみ出しなし)
 - [x] Figma カバー 11枚(3000×3000、不透明 PNG、`artwork/`)
 - [x] Spotify 用タイトル・説明文(HTML)・公開日時(`spotify-episode-metadata.md`、`shownotes/`)
-- [ ] 音声合成(Google Cloud TTS。認証鍵が要る)
-- [ ] GitHub Pages 公開(説明文のリンク先)
-- [ ] Spotify へのアップロードとスケジュール(音声のドラッグは河野)
+- [x] 音声合成(2026-12-04。全11回 12〜27分・計約4.3時間、`audio_podcast/` は gitignore。鍵は `~/dev/tono-monogatari-reader/.gcp-key.json`、プロジェクト dynamic-point-509814-s5)
+- [x] アップロード用に 48kbps モノラルへ再エンコード(全11本 4.5〜9.6MB、`~/dev/ai-ops/output/instagram/bilingual-books-podcast/assets/tono-audio/`)
+- [x] GitHub Pages 公開 https://iori73.github.io/tono-monogatari-reader/ (branch `tono-s5` の /docs)
+- [ ] Spotify へのアップロードとスケジュール。**次の一手**:
+  1. 開始日を決めて `python3 scripts/make_spotify_metadata.py --start YYYY-MM-DD` で日程を作り直す(当初の 12/4 も仮の 12/7 も過ぎた)
+  2. 河野が Chrome で Spotify for Creators にログイン(2026-12-04 はログイン画面で止まった)
+  3. claude-in-chrome の file_upload で上の 48kbps 版を1本ずつ上げてみる(10MB 未満なので可能なはず。未検証。だめなら河野がドラッグ)
+  4. 各回 タイトル・説明(HTML トグル)・カバー `artwork/tono-cover-NN.png`・日付を `spotify-episode-metadata.md` どおりに入れて「スケジュール」。「今すぐ公開」は押さない
 
 ## 権利の根拠(2026-11-29 に図書カードを開いて確認)
 
