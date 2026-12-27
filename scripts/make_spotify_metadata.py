@@ -12,8 +12,9 @@ ROOT = Path(__file__).resolve().parent.parent
 CHAPTERS = json.loads((ROOT / "data" / "chunks" / "chapters.json").read_text(encoding="utf-8"))
 SITE = "https://iori73.github.io/tono-monogatari-reader"
 
-# Mon/Wed/Fri 07:00 JST, 11 episodes from --start (default: first Mon/Wed/Fri after today)
-WEEKDAYS = {0: "Mon", 2: "Wed", 4: "Fri"}
+# Every Saturday 08:00 JST (same slot as Season 4), 11 episodes from --start
+WEEKDAYS = {5: "Sat"}
+TIME = "08:00"
 
 
 def schedule(start):
@@ -77,7 +78,7 @@ def html_desc(c):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--start", help="YYYY-MM-DD (first episode on or after this Mon/Wed/Fri)")
+    ap.add_argument("--start", help="YYYY-MM-DD (first episode on the first Saturday on or after this date)")
     a = ap.parse_args()
     start = (datetime.date.fromisoformat(a.start) if a.start
              else datetime.date.today() + datetime.timedelta(days=1))
@@ -86,7 +87,7 @@ def main():
     md = ["# 遠野物語 Spotifyエピソード メタデータ一覧", "",
           "> 2026-11-29 作成。音声のアップロードは河野が Spotify for Creators にドラッグ&ドロップ、",
           "> タイトル・説明(HTML トグルをオンにして貼る)・カバー・公開日時を Claude が入力してスケジュールする。",
-          f"> 公開日時: 月・水・金 07:00 JST({SCHEDULE[0]} から)。「今すぐ公開」は選ばない。", ""]
+          f"> 公開日時: 毎週土曜 {TIME} JST({SCHEDULE[0]} から)。「今すぐ公開」は選ばない。", ""]
     out = ROOT / "shownotes"; out.mkdir(exist_ok=True)
     for c, when in zip(CHAPTERS, SCHEDULE):
         n = c["num"]
@@ -94,7 +95,7 @@ def main():
         desc = html_desc(c)
         for s in (title, desc):
             assert "—" not in s and "–" not in s, s
-        md += [f"## #{n:02d} {when} 07:00 JST", "",
+        md += [f"## #{n:02d} {when} {TIME} JST", "",
                f"- 音声: `audio_podcast/{c['slug']}.mp3`",
                f"- カバー: `artwork/tono-cover-{n:02d}.png`", "",
                f"**タイトル**: {title}", "", "**説明文(HTML)**:", "```html", desc, "```", ""]
